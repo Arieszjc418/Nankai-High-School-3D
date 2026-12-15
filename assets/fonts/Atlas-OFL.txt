@@ -1,0 +1,13 @@
+AtlasWordmark.woff2: subset of Ma Shan Zheng Regular.
+Copyright 2018 The MaShanZheng Project Authors (https://github.com/googlefonts/mashanzheng)
+
+AtlasSerif.woff2: subset of Noto Serif CJK SC SemiBold 2.003.
+© 2017-2024 Adobe (http://www.adobe.com/).
+https://github.com/notofonts/noto-cjk/tree/Serif2.003/Serif/OTC
+
+AtlasSans.woff2: subset of Noto Sans CJK SC Medium 2.004.
+© 2014-2021 Adobe (http://www.adobe.com/).
+https://github.com/notofonts/noto-cjk/tree/Sans2.004/Sans/OTC
+
+All three subsets are licensed under the SIL Open Font License, Version 1.1.
+The full license is included in MaShanZheng-OFL.txt and embedded with this notice in the single-file atlas.
