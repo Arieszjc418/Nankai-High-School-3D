@@ -1,0 +1,1 @@
+{"albedo":null,"alpha":1.0,"approximation":"依据可见光照下的色相与明度作近似；非测色、非材料检测。粗糙度与反射率仅为中性展示设定。","base_color":[0.278431,0.388235,0.447059],"claim_ids":["south-gym-finish-south-gym-glass"],"design_source":null,"id":"south-gym-glass","license":"原创观测色，无外部图像","metallic":0.0,"normal":null,"orm":null,"roughness":0.21,"schema_version":1,"surface":"暗青蓝反射窗面","use_alpha":false,"uv_m":[1.0,1.0]}

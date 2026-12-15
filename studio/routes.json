@@ -1,0 +1,8 @@
+[
+ {"id":"north","name":"北院东门 → 翔宇楼","source":"north-route","blocked":"林苑树冠遮挡中段路缘，尚不能确认全程通行宽度。"},
+ {"id":"bridge","name":"北院 → 天桥 → 南院","source":"bridge-route","blocked":"缺两端折梯与平台的连续高程，未开放过桥。"},
+ {"id":"bridge-back","name":"南院 → 天桥 → 北院","source":"bridge-route","reverse":true,"blocked":"梯脚与桥面高程未完整核实，未开放反向通行。"},
+ {"id":"south","name":"南院正门 → 传鉴楼","source":"south-route","blocked":"通道边缘及入口衔接未能连续定位。"},
+ {"id":"track","name":"运动场环线","source":"track-route","blocked":"环线尚未形成连续承托面。"},
+ {"id":"court","name":"北院篮球场近景","source":"court-route","blocked":"场内可辨通道未通过支承检测；篮架形制和支脚仍缺证。"}
+]

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.ttf binary
+*.woff2 binary
+*.jpg binary
+*.png binary
+.omp/skills/** linguist-vendored
+studio/references/raw/** -text linguist-vendored
+studio/assets/*.json linguist-generated
+studio/evidence/*.json linguist-generated
+studio/materials/*.json linguist-generated
