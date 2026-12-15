@@ -1,0 +1,946 @@
+{
+  "north-xiangyu": {
+    "pass": true,
+    "review_digest": "a848680c150334334ee1f371eb8263156659e5b4ee9e0b870be94698bed9268f",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_right.png",
+      "sheet_top.png"
+    ],
+    "sources": [
+      "north",
+      "north-yun3",
+      "gate-aerial-front",
+      "north-cel2",
+      "north-flag3",
+      "north-flag8",
+      "north-flag9",
+      "north-space17",
+      "north-space31",
+      "north-sina35"
+    ],
+    "note": "复审通过。四根通高槽柱围合金徽与楼名，门内两根小柱、宽阶、两侧底层连拱和双院均可辨。网页近景的浅石细纹已连续，原有块状拼纹不再显眼；水平鼓段接缝与原照相符，柱脚圆盘近看略显折面。题字非原手迹，缺右下落款。sheet_right 红底斜斑未在 street 或网页门廊近景复现。GLB 回读通过；6 个柱座对平台最大间隙约 0.002 mm，连同屋面、嵌饰共 15 点最大约 0.015 mm，无穿透。原始 QA 未过，289 孤岛含 210 个踏步饰片，另有 13 包围件、UV 重叠、重顶点及背靠背面。缺同机位尺度、楼高及院内地坪。"
+  },
+  "north-boling": {
+    "pass": true,
+    "review_digest": "ca0162e1391b28fb4666a8a114f9082cf5640ba91614e8aba2abd53a89a7862d",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_right.png",
+      "sheet_front.png"
+    ],
+    "sources": [
+      "north",
+      "north-yun3",
+      "north-architect1",
+      "north-cult6",
+      "north-yun1",
+      "tour24-27",
+      "tour24-29",
+      "tour24-30",
+      "tour24-31",
+      "tour24-33"
+    ],
+    "note": "可见外观通过。东侧门廊的分色大券、双柱、红色内阶与上方小冠饰可辨。校友照中背面有红色拱门及向外放宽的台阶，本次中性图也能看到，不再将背面当成单纯窗列。砖色较原照偏暖，券角雕花、地毯下踏步和背墙逐窗尺寸未核。GLB 回读通过；原始 QA 未过，7 孤岛为 5 组窗格、题字及拱边，另有 5 包围件、重顶点与背靠背面。承托零采样，柱脚及后阶落地未知。需正背同机位、门廊与阶基剖面。"
+  },
+  "north-fansun": {
+    "pass": true,
+    "review_digest": "695205ef63aa91d58d79c2d8cec53b8557e4d6ace85c2e1ccb9f23c8fc626110",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_right.png",
+      "sheet_three_quarter.png"
+    ],
+    "sources": [
+      "north",
+      "north-yun3",
+      "north-architect2",
+      "north-architect3",
+      "north-sina32",
+      "north-hk2"
+    ],
+    "note": "展示通过。沿街三层红砖立面、凸翼间浅石四柱、重檐齿饰和红匾与斜照及入口近照相符，航拍可辨南端红顶低翼。近看柱头卷纹简化，匾字并非原手迹，窗间菱形饰板偏亮。无比例线稿不证明进深。GLB 回读通过；原始 QA 未过，14 孤岛中 9 处为楼名，其余含檐线和饰边，另有 5 包围件、UV 重叠、重顶点与背靠背面。承托零采样；需同机位核台基、柱廊纵深及后侧屋顶房。"
+  },
+  "north-ruiting": {
+    "pass": true,
+    "review_digest": "04b9519e7d6ba96399e8e48d5fb82ee94a23ca9327775ce50f75150a86974001",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_top.png",
+      "sheet_three_quarter.png",
+      "sheet_right.png",
+      "sheet_left.png"
+    ],
+    "sources": [
+      "north",
+      "north-yun3",
+      "north-architect6",
+      "north-yun6",
+      "north-architect7",
+      "alumni-24-15",
+      "nk-walk-599",
+      "nk-walk-2669",
+      "nk-walk-2778",
+      "anniv24-28",
+      "tour25-25",
+      "tour25-26"
+    ],
+    "note": "复审通过。礼堂东端三樘红门和挑檐、西端五拱与短阶可辨。球场旁青瓦廊独立设于楼外，横接、斜撑、朱红底面与原照相符。网页近景未见漏顶；檐板、柱身偏暗，滴水花饰简化。GLB 回读通过，青瓦廊顶原有反向及绕序警告已消失，导出 160 个三角面与顶点法线方向一致；接缝仍有共位边，不据此认定整顶为单一封闭体。原始 QA 未过，11 孤岛为题字、窗台及窗格，另有 14 包围件、重顶点与背靠背面。最低点低于零面 75 mm，承托零采样；需廊顶、柱脚及地坪剖面和同期正照。"
+  },
+  "north-building": {
+    "pass": true,
+    "review_digest": "8dc4e7ac67dcf430bd4ff1d82b91cdaa44ccf7f0dda696838b9a29071b534509",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_front.png",
+      "sheet_right.png"
+    ],
+    "sources": [
+      "north",
+      "north-yun7",
+      "north-architect8",
+      "north-architect9",
+      "alumni-24-10",
+      "alumni-24-11",
+      "tour24-22",
+      "tour24-33",
+      "tour24-34",
+      "tour24-35",
+      "tour25-56"
+    ],
+    "note": "外观通过。北界长楼下层砖墩连券、上层半圆窗及廊内红框门扇连续。端部骑河楼在合景能看到架空通道及上层红木格窗，形态与校友近照相符，模型红色偏饱和、竖棂更密；沿廊逐门布置、背墙和连接节点尺寸推定。GLB 回读通过；原始 QA 未过，39 孤岛多为拱唇、凹饰边，另有 33 包围件及重顶点、背靠背面。承托零采样，不证明骑河楼已接触伯苓楼或柱脚落地。需接榫剖面和同机位长立面。"
+  },
+  "north-hanying": {
+    "pass": true,
+    "review_digest": "a0631fe0538399873aee5d030066ded0607e8dc164a3bf8c958a7f699026851b",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_back.png",
+      "sheet_front.png"
+    ],
+    "sources": [
+      "north",
+      "north-yun3",
+      "north-martyr-wide",
+      "north-martyr2",
+      "north-martyr7",
+      "north-sina30",
+      "prior-campus"
+    ],
+    "note": "仅按设计复原通过。俯视平顶双翼围出凹口，纪念碑背后可看到局部红砖竖带和大格窗；树木、碑体遮挡，不能由这一小段推出三层全周窗列。模型玻璃偏青，浅色分隔整齐，外机和线脚未逐一复原。原始 QA 及 GLB 回读通过，零孤岛；两处门廊与柱头接点零间隙、零穿透，不含地坪。最低点低于零面 22 mm，另有重顶点和背靠背面。需带楼名四面同机位及檐高、地坪实测。"
+  },
+  "north-dining": {
+    "pass": true,
+    "review_digest": "7a1fb9dffda0785ea37358d90fa22dd97999f870a1b590b02fed4609499df0e0",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_left.png",
+      "sheet_front.png"
+    ],
+    "sources": [
+      "prior-campus",
+      "north-yun3",
+      "north-sina30"
+    ],
+    "note": "按旧版设计复原通过，不作现状认定。俯视圆角屋面、中央蓝色顶面和两排设备可与旧总图比对，侧视弧形转角窗格和双面雨篷连贯。航拍和手绘不能独立确定楼名、层数、采光顶是否封闭或立面材质。原始 QA、GLB 回读通过，零孤岛；雨篷对柱头 4 点零间隙、零穿透，非柱脚测量。仍有 UV 重叠、重顶点与背靠背面。需含标识的同机位外照和屋顶俯拍厘清与西楼的关系。"
+  },
+  "north-xizhai": {
+    "pass": true,
+    "review_digest": "6145c46aedd5aafd009196acf46a01b3474b07d4e4e58684cfdc840eea0dfbec",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_top.png",
+      "sheet_right.png"
+    ],
+    "sources": [
+      "north",
+      "north-cnr3",
+      "north-sina36",
+      "nk-walk-2343",
+      "nk-walk-2410",
+      "nk-walk-2452",
+      "nk-walk-5210",
+      "nk-walk-5611",
+      "tour24-60",
+      "tour24-61",
+      "tour24-62",
+      "tour24-67",
+      "tour24-68"
+    ],
+    "note": "展示通过。可比两排瓦屋、砖券绿门、红窗和绿柱横廊；藤廊的镂空灰柱、棋格铺地和长凳与校友图对应，花纹及藤蔓疏密简化。独立蓝灰车棚的弧顶、支架与自行车可见，位置、构造及车数仅属推定。GLB 回读通过；梁柱、棚架、锚座及车轮等共 188 点间隙和穿透均为零，不是全地坪验收。原始 QA 未过，32 孤岛以瓦口、匾字为主，1 包围件，最低点低于零面 55.1 mm，另有重顶点及背靠背面。需同机位车棚照、两排全景及院巷标高。"
+  },
+  "south-gym": {
+    "pass": true,
+    "review_digest": "67f77f5da563cb171d7de762c22bd7412f0a2a925ab2520f02ef976220b0fb03",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "south",
+      "history-8",
+      "south-military-01",
+      "south-military-10",
+      "south-military-11",
+      "south-spring-07"
+    ],
+    "note": "展示通过。旧照与军训照可互证浅石色墙、蓝色长筒拱顶、横带和端面拱门。操场侧军事活动照可辨一组5扇高窗及一段12个小窗，GLB正投影补齐后近端合见6扇高窗、小窗带也更长，不能把补窗计作实测。须补无遮挡整面正照、东侧低翼与屋顶设备近照。105网格回读通过，东侧平台4点最大缝小于0.01毫米、无穿入；重顶点和背贴面警告未见明显外观破损。无同机位尺度核验。"
+  },
+  "south-tower": {
+    "pass": true,
+    "review_digest": "181542e97fbd227886b5209bc53cdc527c1f8d369eef0de061ed6382c71af458",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_left.png",
+      "sheet_top.png"
+    ],
+    "sources": [
+      "south",
+      "history-8",
+      "poi-s2",
+      "south-english-07",
+      "south-military-16",
+      "south-military-01",
+      "nk-flight-908"
+    ],
+    "note": "修订后展示通过。操场侧三联竖窗、上部拱洞、方塔蓝色攒尖顶与斜照相符；航拍90.8秒所见西向矩形挑檐已补，GLB局部可辨外沿、双拉杆和下方完整拱口。檐顶比航拍偏深，拉杆制式、出挑和钟体细节属推定，41米仅模型高度，需门下侧照及测高。118网格回读通过，无分离件；重顶点、背贴面有告警。未采承托点，不据此认定檐根连接或落地尺寸。"
+  },
+  "south-dining": {
+    "pass": true,
+    "review_digest": "5005b6ed2f09900531e6c9eace0e25bcd7eda114ffb71c86d3a3c1129375e622",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_left.png",
+      "sheet_top.png"
+    ],
+    "sources": [
+      "south",
+      "history-8",
+      "south-military-01",
+      "south-military-10",
+      "south-fall25-11",
+      "nk-flight-908"
+    ],
+    "note": "修订后展示通过。浅墙横带、短蓝拱顶、列窗和底层拱券有旧照及操场照支持；航拍90.8秒中的西侧蓝色曲棚已补，回读可辨扇形弧边和放射肋，未见遮断门洞。模型棚面靠墙较满，原片内弧留空更明显；军训照檐下约12扇小窗，模型13扇，非独立实测。需垂直俯照、完整正面和棚下近照核内缘、窗数及吊接。93网格回读通过，屋顶6点及连接屋面4点均零缝零穿入，不含雨棚；重顶点与背贴面告警仍在。"
+  },
+  "south-complex": {
+    "pass": true,
+    "review_digest": "68f626d8091418f390229207e9458c0547ad76aefde73165f731c89a757704ab",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_front.png"
+    ],
+    "sources": [
+      "south",
+      "south-military-01",
+      "south-spring24-06",
+      "south-fall-12",
+      "south-spring-04",
+      "nk-flight-182",
+      "nk-flight-540",
+      "sky22-600"
+    ],
+    "note": "展示通过。运动场侧可辨前后两翼、灰坡顶成排老虎窗、红墙浅色壁柱和端面通长玻璃带；航拍正门的宽阶、石门廊、三道竖玻璃和圆窗冠在GLB中可辨。山花外轮廓较航拍中的圆弧冠更尖，窗距、四拱侧廊及内院连接按设计近似，需正交近景、院内照片和量尺。199网格回读通过；最低−45毫米在花岗石铺装底，无承托采样，不能据此确认接地。重顶点及背贴面警告未见明显破面。"
+  },
+  "south-chuanjian": {
+    "pass": true,
+    "review_digest": "7e8de5ebabfb706ad1c3b72dd24e976e83f31c72b1ee476bd64659d4f5634d10",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_front.png"
+    ],
+    "sources": [
+      "south",
+      "history-6",
+      "poi-s4",
+      "south-international-08",
+      "nk-flight-635",
+      "nk-flight-908",
+      "sky22-600"
+    ],
+    "note": "按展示复原通过。旧正面照、操场斜照与航拍支持错退平顶、红白分格、端墙留白、下层拱窗、屋顶圆拱小楼和南面浅色柱廊。GLB可辨四柱三间、双侧廊与后退玻璃门；廊宽按反馈加深，净深、柱距、门额及背向窗格仍须正侧近照和量尺，非同机位实测。207网格回读通过，−45毫米低点为铺装底；无承托采样。重顶点和背贴面警告未见明显缺口。"
+  },
+  "south-stand": {
+    "pass": true,
+    "review_digest": "7f77b3ba68db60024778071afe7dbb1738b709c36a427dceebbd94e9960949eb",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "south",
+      "south-fall-24",
+      "south-fall20-01",
+      "south-military-09",
+      "south-military-13",
+      "south-military-29",
+      "south-spring24-08"
+    ],
+    "note": "展示通过。九跨连续弧棚、紫色分段阶带、浅色分道与双侧梯对应运动会及军训照；紫色取较新时相，早期黄白段不混作现状。放大GLB可读中央校徽与右侧“日新月异”，2020近照支持该位置；左侧“允公允能”按设计补全。192网格回读通过；无承托采样，柱梁等UV重叠、徽字2边绕序不齐、重顶点与背贴面仍有告警，远景未见断棚。需同期完整正面、背立面和剖面尺寸。"
+  },
+  "south-east-gate": {
+    "pass": true,
+    "review_digest": "64257a6b78d9b7c8ca38e23ff2c81008f6adb68368610236ea679a887f177429",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_front.png"
+    ],
+    "sources": [
+      "south",
+      "poi-s0",
+      "poi-s1",
+      "south-reopen-02",
+      "south-reopen-05",
+      "nk-flight-635",
+      "sky22-600"
+    ],
+    "note": "展示通过。弧形门额、校徽、叠梁格栅、双浅柱、栅门和右竖牌与门外正斜照相符；航拍支持门内双列树间的入口方向。石砖已有实体外凸，外侧分缝较实拍规整；凹凸量、字形、门房背面须近照与剖面复尺。58网格回读通过，372承托点最大缝小于0.004毫米、无穿入；其中359点随本件回读，其余13点独立落在道路GLB门下铺装上，高差为零。凹槽、分缝等包埋及背贴面、重顶点警告保留，未见遮住主牌。"
+  },
+  "south-wall": {
+    "pass": true,
+    "review_digest": "d4016e9c9eecb82df70e90b7d255d59bcec17ec8c30b88e46122178cf8c60dc4",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "south",
+      "south-fall20-03",
+      "south-fall20-11",
+      "south-spring-04",
+      "south-spring-14",
+      "sky22-125",
+      "sky22-600"
+    ],
+    "note": "仅按边界与墙绘复原展示通过。中性远景只可核折线及开口；另查GLB操场内向投影，南弯外浅墙上五环、右侧上下两排红色运动人形与航拍布局近似。人物采用重复姿态，非逐图案描摹。其余栏段、墩距与高度须连续近照及实测。25网格回读通过，无承托采样，不确认全线贴地；柱、勒脚与基座有UV重叠及背贴面告警，不能据此作独立烘焙验收。"
+  },
+  "north-ruiting-hall": {
+    "pass": true,
+    "review_digest": "4efaacf574e1cbd9f95102298a574801f2988099818ffe77870164537d6a4571",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "north-grad9",
+      "north-opening10",
+      "north-team1",
+      "north-space22",
+      "north-grad2",
+      "north-opening3"
+    ],
+    "note": "瑞廷礼堂按推定观众厅展示通过。三图只见封闭室壳；本轮 GLB 回读通过，另在 ruiting 和 ruiting-stage 双向取景。木色同心层顶、环廊栏杆、分区弧排、红额幕和绿侧幕、台前通风格栅均能辨认。后墙楼座上方做成规则小窗，原片所见中部突出体及两侧门未照录。原始 QA 未过，8 孤岛分属门件及高出台面约 6 mm 的饰层，另有包埋、重顶点和背贴面。承托采样为零；独查 950 个座脚底面四角和中心均在对应同高阶面或楼座板内。非实拍相机配准，需后墙立面和楼座剖面核定。"
+  },
+  "north-museum": {
+    "pass": true,
+    "review_digest": "d07e1e9ec4789040a9900a952e5dc2ba8225dca9e61301bb3f3700f433971f64",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "north-cns14",
+      "north-visit3",
+      "north-yun5"
+    ],
+    "note": "伯苓楼校史空间推定展示通过。外视为室壳，回读通过。另看本轮 GLB 的 museum、gallery、mirror：扇形窗棂与横拱相接，深木地面两侧设长凳，玻璃展柜可见册页。镜上棕红木额的绿字分上下两组、右起八列，排列符合镜箴近照；字体、镜面反射和展板图文非摹真。原始 QA 未过，114 孤岛中 109 为距底板约 4 mm 的木饰片，其余 5 为门件；兼有包埋、重顶点和背贴面。承托采样为零，独查 8 个凳脚及两柜底齐板顶 0.49 m。展室与川堂相对位置待平面图和连续实拍，未作同机位定量比对。"
+  },
+  "north-east-room": {
+    "pass": true,
+    "review_digest": "12a08e1b2ec43b1771cc08e7cf8b76881d7b667629be71c0784aea4e0fdc2b43",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "north-yun4",
+      "north-visit4",
+      "north-cnr2"
+    ],
+    "note": "东四讲室按展陈布局推定通过。外视室壳无内部信息，GLB 回读通过；另看 east-room，右侧连续拱窗与百叶、尽端格状文件墙、木课桌和红绳内坐像对应原片。桌间空隙较窄，坐像及文件笔画简化。原始 QA 未过：48 孤岛含 35 块木饰面、11 处百叶和 2 个门件，另有包埋、重顶点和背贴面；百叶至窗棂约 11 mm。自动承托零采样，独查 80 桌脚齐底板，40 凳脚高 1 mm，仍在高 4 mm 的木饰层以下。桌列数量、窗扇构造和实际间距需量尺及全墙正照，非相机解算。"
+  },
+  "north-yan-museum": {
+    "pass": true,
+    "review_digest": "3a1b69b3e37ca1494be93fe54aec2f4af71c91444d98886e1453ec4b2a405fe2",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "north-archives4",
+      "north-archives5"
+    ],
+    "note": "严范孙纪念馆按空间展示通过，不作人物复刻。外观三图仅见室壳，GLB 回读通过；另看 yan-museum，立像居中，窗边横柜与竖展板交替，轨道射灯朝墙布置。合影中顶悬文字、像后书法未表现，窗宽和柜面材质为推定。原始 QA 未过：门件 2 孤岛距木门约 25 mm，另有重顶点、背贴面。承托采样为零；独查四柜及像座底面在 1.14 m 地板上，像底与台顶同为 1.769 m。合影遮挡重，需无人正视、像侧视和窗间墙尺寸。"
+  },
+  "north-library": {
+    "pass": true,
+    "review_digest": "47d869174003af4ef11821ea483ea96ec1fe6752b901013ff44373f25d57bf6a",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "history-12"
+    ],
+    "note": "古籍书库仅按历史陈设推定通过。外视为封闭室壳，GLB 回读通过；library 机位见两侧木框玻璃柜、上下门扇、黄铜色把手及成组浅色函套，顶灯有格栅。史照仅能支持局部柜型，不能证明两列平行通道、尽端窗或当前用途。原始 QA 未过，2 个门件孤岛离门板约 25 mm，柜书间多处背贴面并有重顶点。自动承托零采样；独查四柜座底齐地面 5.53 m，座顶与柜身交界 5.74 m。需带日期的反向全景和原书库平面。"
+  },
+  "north-auditorium": {
+    "pass": true,
+    "review_digest": "b6b552dd29c6f5dce3c7df215522d9115214abe13b25110203858444ec43077d",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "north-classroom14",
+      "north-classroom11",
+      "north-classroom1"
+    ],
+    "note": "翔宇楼报告厅推定展示通过。外图仅能核室壳；回读通过，另看 auditorium，台口上方横向灯排、红幕与木饰墙、侧高窗和折线顶灯带可辨；未复制活动屏幕及桌椅布场。浅墙衬 UV 重叠告警约 84.62%，该视角无明显断纹，不作烘焙验收。原始 QA 未过：13 处台板饰片高出台面约 6 mm，9 处格片与顶板约隔 27 mm，合计 22 孤岛，另有包埋、重顶点、背贴面。承托采样为零；独查 182 个座脚四角及中心均在同标高阶面内。需吊挂详图、空厅反照及座位表，未标定原片。"
+  },
+  "south-arena": {
+    "pass": true,
+    "review_digest": "85857fcd39f06bf03a9a33ace02a408374dee71790e375ef5299121493fb2ed3",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "south-champs-17",
+      "south-international-05",
+      "south-tigers-05",
+      "south-teams-01",
+      "south-champs-14",
+      "south-international-06"
+    ],
+    "note": "篮球馆按运动空间推定通过。中性图可见弧顶沿长向分节，GLB 回读通过。另看 arena、arena-side，弧梁斜撑及吊灯、木地板上的白绿场线和紫色禁区、端部落地篮架及侧墙练习架可识别。对照比赛照片，端墙窗列规整化，旗帜及计分牌未表现。原始 QA 未过，13 孤岛涉及门件、紫区和木拼板；拼板离底板约 4 mm，另有包埋、重顶点、背贴面。自动承托零采样，独查两主架座底齐 6.80 m 板顶；壁挂连接与实际篮高未知，需空场量尺及支架侧照，非规格认证。"
+  },
+  "south-pool": {
+    "pass": true,
+    "review_digest": "4f0dbca586df11bcdc2026f59aa3dc25d87b7c812a612c347bcfd38f25d0d85a",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "south-hd-04",
+      "south-hd-05",
+      "south-pool-03",
+      "south-pool-ctrip",
+      "south-vendor-05",
+      "south-vendor-02"
+    ],
+    "note": "只通过泳馆池畔旧景展示，不通过实深池体验真。外视为室壳，GLB 回读通过。另看 pool、pool-gallery，蓝带格栅顶、黄砖池沿、红白浮线、T 线与廊栏接近旧照。携程图另有蓝黄浮线、出发台和深水区 2.4 米标识；模型水面至池底板顶仅 0.156 m，属视觉层。原始 QA 未过，643 孤岛含 624 条距水面约 7 mm 的光纹、17 处拼缝及 2 个门件，另有包埋、重顶点、背贴面。自动承托零采样，独查 124 根栏柱底角均在同高廊板上。需明确年代的对应全景与实测池底剖面。"
+  },
+  "south-lobby": {
+    "pass": true,
+    "review_digest": "8489fad93642acd060c2893e893011ac3c8e55f352c3d1a678a3e04a769328bf",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png"
+    ],
+    "sources": [
+      "south-chinese-02",
+      "south-english-02"
+    ],
+    "note": "国际部大厅按独立室内推定展示通过，所属楼址未知。外视仅室壳，GLB 回读通过。另看 lobby，木色横额上允公允能、日新月异分列紫色徽形两旁，左旗列、右展墙、地面环星拼花和后方蓝帘紫椅关系与原照相符。两语版本构图相同，不算独立机位；横额较平，徽形、旗面与展文简化。原始 QA 未过，3 处窗框孤岛，局部邻框约隔 3 mm，兼有包埋、重顶点、背贴面。承托采样为零，独查六椅底和两柱座齐地面 0.41 m。需从可定位入口至大厅的连续实拍及夹层侧照。"
+  },
+  "north-east-gate": {
+    "pass": true,
+    "review_digest": "c9b9795ab25c6b354af3bda04a7ea4bfd67df6eabed5aee47ebb352e1a43a023",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "sheet_right.png",
+      "sheet_front.png",
+      "street.png",
+      "photo-compare.png",
+      "photo-gate-oblique.png"
+    ],
+    "sources": [
+      "gate-east-front",
+      "gate-east-oblique",
+      "gate-marathon-booth",
+      "north-yun2"
+    ],
+    "note": "通过东门可见立面展示。正面等比对照四柱间宽窄关系、横檐两端和中跨金字，斜片复核后排回柱、柱脚及北侧岗亭出挑，主轮廓相应；横幅和活动围栏遮挡处不作测量。独立投影本版GLB左牌两组墨迹，“津”的氵及聿俱全。石球排布与照片有差异，后墙与路缘标高仍需内侧带尺照。GLB回读9张图未缺，四前脚、两后脚、两栅柱和岗亭台对铺面9点均无穿透，最大间隙约0.00151毫米。原始QA未过，102个孤岛限于侧板纹理和字边，另有内藏件、叠UV和重顶点，未见门架脱离。"
+  },
+  "north-old-gate": {
+    "pass": true,
+    "review_digest": "816648529de34d92edfba48a5d1fe79fb7508df225c8ae18f5a994286ed87b59",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_three_quarter.png",
+      "sheet_right.png"
+    ],
+    "sources": [
+      "gate-boling-thumb",
+      "north-architect1",
+      "north-sina31"
+    ],
+    "note": "通过老校门街景展示。伯苓楼前实拍可见中间浅拱配卷花、两侧窄铁门、球灯和四路桩；本版正斜角均能辨认，俯视四只瓶饰各坐落一墩。石面比实拍均匀，拱肩浮饰、侧门花纹及题牌简化，不能认定复刻；需侧面和铰链近照、墩深及地面高差。GLB回读3张图无缺，原始QA通过且零孤岛；保留重顶点、背靠背面警告。无承托采样，不认定路桩和柱脚已实测贴地。"
+  },
+  "north-stone": {
+    "pass": true,
+    "review_digest": "31ff4815741d1e684cc0ce570ae47a047a482af65fa7acd953579528d54ccc28",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_right.png"
+    ],
+    "sources": [
+      "north-cns16",
+      "north-hk3",
+      "north-yun2"
+    ],
+    "note": "校训石按设计复原通过。航拍可辨东门内的石体，正照与右视图均为平阔正面、顶缘向右升高后转圆，红字“允公允能 日新月异”未越缘。模型青灰表面斑点较多，原片偏纵向浅纹，落款与时令花带未复刻，背部切面为推定。原始QA、GLB回读通过，12张图未缺；重顶点及隐藏接面未见明显裂口。零孤岛、承托零采样；还需侧背环拍、基脚埋深和题字原迹。"
+  },
+  "north-well": {
+    "pass": true,
+    "review_digest": "ee6dfdf5dddad861d663cfa3a4af402eef8b256b4b90bb1bdfc4c2bc4709f0bf",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_front.png",
+      "sheet_left.png"
+    ],
+    "sources": [
+      "north-tour3",
+      "north-yun2"
+    ],
+    "note": "纪念井可见形制通过。八角浅石台、井口与低圈、深色分段栏和双尖立杆对应正片；正视放大弧牌主行与上部两端卷花分开，下面分列小字只作示意。航拍有树冠遮挡，未从该图独立定位或估井深。原始QA及GLB回读通过，3张图未缺，零孤岛；有叠UV、重顶点和隐藏接面。未采样承托，需井圈直径、栏脚连接和背侧带尺照。"
+  },
+  "north-bell": {
+    "pass": true,
+    "review_digest": "aae09f2ec591d40562968076687008110e5c183a660e41dddf15dd4fe0ed6a42",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_right.png",
+      "sheet_top.png"
+    ],
+    "sources": [
+      "north-spring3",
+      "north-cel2"
+    ],
+    "note": "独立钟亭展示通过。翔宇楼正面右侧可见白亭，近照及本版右视角均见拱券上额枋、深色栏杆与四柱通透上层，钟悬于横梁下。花枝遮住部分屋檐和钟体，顶面条缝、背向题额及钟体尺度不能当成实测，拱肩花饰略去。原始QA与GLB回读通过，无缺材、零孤岛，仍有叠UV、重复点与隐藏对接面警告。四脚无承托采样，需无遮挡钟架近景及各脚标高。"
+  },
+  "north-clock": {
+    "pass": true,
+    "review_digest": "de79504f1a61b3ad61ef3c3d6e7652795311b4fcb16926aba8dec31ca2b85a23",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_front.png",
+      "sheet_back.png"
+    ],
+    "sources": [
+      "gate-clock-thumb",
+      "north-space27"
+    ],
+    "note": "钟碑正面展示通过。顶球、浅方盘四个数字、题牌右起“情繫南開”和向下渐宽的棕色双腿与原图相符；合影只用于确认钟碑邻近群像墙。正背面下横板深浅不同，背面重复题字、时刻和侧厚未获独立观测。GLB回读无缺材；原始QA未过，58个孤岛全为表面斑点，另有重顶点及贴合背面，未见主框断开。承托零采样，需侧背照及双腿基脚测点。"
+  },
+  "north-relief": {
+    "pass": true,
+    "review_digest": "0a808322b9bc7544bb761ba304eb27ded1962d2caed5f57e4e707b702ba14b06",
+    "images": [
+      "neutral.png",
+      "street.png",
+      "sheet.png",
+      "sheet_back.png",
+      "sheet_right.png"
+    ],
+    "sources": [
+      "north-exam4",
+      "north-space23"
+    ],
+    "note": "院士墙按群像构图展示通过。中性图和街景朝向背板，另从sheet_back、右斜视核对前面：多排站像、窄铜边框、分块斜座与三块牌对应正片，“发扬南开精神”未出框。深浅衣色反差较原图强，姿态整齐，未核个人面貌或逐字铭文。原始QA未过：169个孤岛为119处字纹和50处分缝，另有内藏缝及隐藏面。GLB回读3张图未缺，无承托采样，需补背墙、基脚及浮雕起伏深度实测。"
+  },
+  "north-memorial": {
+    "pass": true,
+    "review_digest": "b71cb9343fcd24fd7ebcc87cce978b0d6df3da63dafffabc207a9ec65dc402b6",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_front.png",
+      "sheet_right.png"
+    ],
+    "sources": [
+      "north-martyr-wide",
+      "north-martyr2",
+      "north-martyr3",
+      "north-martyr5"
+    ],
+    "note": "英烈碑按纪念空间布局通过。白色尖顶方碑与竖题、外扩圆座位于橙色场地中，后方粉石分板墙折转围合，下有斜脚，符合正照与近景。墙纹偏粗，人物小照和生平排列为示意，62与63人口径冲突未解，不作名单依据。原始QA未过，墨线222个孤岛、558个内藏件及重顶点等未见影响碑墙轮廓。GLB回读6张图未缺。承托零采样，包围盒底高于零面1毫米不能证明悬空或贴地。需含英楼与基脚同框控制照及逐板原文。"
+  },
+  "north-statue": {
+    "pass": true,
+    "review_digest": "14245a03546d9114171138b2faa3d6036d94e721d71bcefe279e5ffe27636348",
+    "images": [
+      "neutral.png",
+      "sheet.png",
+      "street.png",
+      "sheet_front.png",
+      "sheet_left.png",
+      "sheet_right.png",
+      "sheet_three_quarter.png"
+    ],
+    "sources": [
+      "alumni-24-02",
+      "tour25-46",
+      "north-cnr6",
+      "north-exam1",
+      "north-archives3",
+      "north-visit5",
+      "north-zhou-letter",
+      "north-zhou-wall"
+    ],
+    "note": "林苑铜像本版按展示复原通过。校友正照、仰视照对应偏头、翻领长衣、背手及分足立姿；黑色叠座、三级浅圆台、前置苏铁和左高右低弧墙可辨。“青年楷模”及信首“天津市第十五中学学生会”有报刊依据，非原手迹。总装近景眼鼻及外衣偏暗，面貌、衣褶和侧背为推定，盆栽较实拍稀，需补无树影肖像、背面、墙深与座高。GLB回读15张图未缺，脸及大衣网格可见连续变化的顶点法线。原始QA通过，零孤岛，尚有重顶点、叠UV及隐藏面；双足共4点对座顶间隙、穿透均为零，不外推为整座地基接触。"
+  },
+  "north-basketball-court": {
+    "pass": true,
+    "review_digest": "01b99f8de37bc1dc3c3f0507d8b9bded95cc2cb8647b782b94b2d5ccd5f6b9fa",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "gui-court",
+      "north",
+      "nk-flight-816",
+      "gate-team-court"
+    ],
+    "note": "场形及标线展示通过。北向叠图为广场北侧单场，向东稍偏南；卫星可认中圈及成对浅黄区。2022发布航拍为蓝绿地，2025合影树后小块为紫底黄区，卫星则偏粉；模型紫色取后者中的合影线索，并非现状色测量。原始检查的30个孤岛为5段直线和25段弧，标高9、13毫米，有重复顶点但未检出同向重面。GLB回读通过，无本体承托采样。需近期无遮挡正射和色卡近照校准颜色与线位。"
+  },
+  "north-basketball-support-1": {
+    "pass": true,
+    "review_digest": "0028bce17cbc6146dac78d3e7d3641d1e98c0e1708208059676e8b95b1da3939",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "nk-flight-816",
+      "gate-team-court",
+      "gate-jw",
+      "gui-court"
+    ],
+    "note": "双架设计展示及接触通过，不确认原物型号。航拍只清楚露出一端红白色构件，合影中绿构件被树遮挡。模型深绿斜撑、矩形背板与圈心高3.05米的相向双架为推定。原始检查及GLB回读通过，篮板框、网结有重顶点，脚垫等有贴合背面。西4脚间隙0，东4脚最大约0.003815毫米，均无穿透，容差2毫米。单资产回读无跨件采样，另用本轮两份GLB逐脚核对：8个脚心及96个底缘点均落在field三角面内，双方标高0。需两端含地脚及高度标尺的近照。"
+  },
+  "south-bars": {
+    "pass": true,
+    "review_digest": "636ce632946dc9b6101a4cc79440accbd3a3b56e20d8492d8f0bc67a8690177d",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "south-fall20-11",
+      "south-spring-10"
+    ],
+    "note": "展示与接触通过。正反实拍均见夹在墙、围网之间的蓝柱红帽、黄横杆和分块垫；图中高低递变可读，五组数量和杆高未逐根标定，模型垫色比原片更青。原始检查、GLB回读均通过，无孤岛；套筒与足件有隐藏贴合面。10根柱、5块垫对pad共15点最大间隙约0.0153毫米，无穿透；另核156个不同底缘点均在地垫面内。需全排侧视与逐杆量尺补证。"
+  },
+  "south-courts": {
+    "pass": true,
+    "review_digest": "2d5b24c8567368426db4c4b920cf6f30344a3c4d4493834ce0189449f34a10fc",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "south",
+      "nk-flight-908",
+      "south-fall20-04",
+      "south-fall25-07",
+      "south-military-15"
+    ],
+    "note": "六场布局与接触通过。卫星图西侧三块篮球场南北并排，东侧两小一大；航拍可认网场但见蓝绿、红绿配色，模型粉红与浅黄取卫星版本。2025照片中网后绿色架体比早期白架更接近本版。147个孤岛全为弧线和直线，原始检查未过；标靶、网带等有重顶点及贴合背面，GLB回读通过。六架24脚及网柱6点最大间隙约0.29032毫米，无穿透；本版GLB另核24个脚心、288个脚缘点和72个网柱底点均在相应场坪内。各场最新涂层、网高与架型待同期实拍。"
+  },
+  "south-football": {
+    "pass": true,
+    "review_digest": "5f74a495b18f2dbc453c8480fcb1dc8acbc52d7c41ca2873af7297ed43f62ade",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "south-military-31",
+      "south-fall25-04",
+      "south-spring-04",
+      "nk-flight-908",
+      "south"
+    ],
+    "note": "展示通过。正俯片横条草带、中圈、禁区和两侧边线小门与主球门的方位可对照；早期航拍草色偏黄褐，采用较新俯拍的鲜绿条带合理。原始检查的两处孤岛仅为标高13毫米的白色短弧，角旗等有隐藏贴合面。GLB回读通过，报告没有承托采样，另检8根门柱底心和4根角旗底心对应标线面标高0，8处后脚低点对应草面标高0，未见肉眼可辨悬空。活动门常设位置与网深仍需同期侧照和量测。"
+  },
+  "south-jump": {
+    "pass": true,
+    "review_digest": "03bc2cc33cea5aaef3300dcc3eb20b42e5234d515fbb1ca0c01f1f5d562209cf",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "sky22-125",
+      "south-military-31",
+      "south-fall-25",
+      "south-fall25-12"
+    ],
+    "note": "展示通过。航拍可辨西侧沙坑位于南弯内、直道号码侧，正俯片见两端坑口。模型东西两坑大小不同，窄蓝道、白边、浅色横板和深边框与地面比赛照相符。原始检查、GLB回读通过，无孤岛；边框有8个重顶点，格栅与边框有背面贴合。无承托采样，两坑及道面标高均为0，是平面铺装表达而非下挖实测。需补坑深、板距和高差剖面。"
+  },
+  "south-nets": {
+    "pass": true,
+    "review_digest": "55c6a311f6fe70e47b99fecafe6b83ea67b9ec17448077ca55e8bb443b1138b8",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "south-spring-10",
+      "south-fall25-07",
+      "south-military-24",
+      "nk-flight-471",
+      "sky22-600"
+    ],
+    "note": "分段围网展示及基础接触通过。实拍可见单杠旁网面、篮架前暗绿立柱与场间横杆；弧网分段及高度属推定，远景网丝偏淡。原始检查及GLB回读通过，西侧两柱对新基座均为零间隙、零穿透，另核两柱各12个底缘点均在基座顶面。叠合本版场坪与道路GLB，73个墩和2个西网基座的底心及四角共375点至少埋入12毫米，最低标高−56毫米属有意埋设，未见悬空。东侧墩与跑道平面净距约0.29米；网丝、柱帽和基座有隐藏贴合面。实际网高、出入口及基础尺寸需沿线测量。"
+  },
+  "south-track": {
+    "pass": true,
+    "review_digest": "85e9cb754a39619bfe0f34b49bf12daf82244385132270eaab7422fc60921fea",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "sky22-125",
+      "sky22-160",
+      "sky22-600",
+      "south-military-18",
+      "south-spring24-12",
+      "south-military-31"
+    ],
+    "note": "跑道展示及灯墩接触通过。蓝色八道、西侧延长直道、浅蓝内区与南弯外绿地有俯拍支持，绿地属相邻道路件。原始检查203个孤岛均为接力标记、线和弧，标高9至21毫米；弧段重顶点及灯件背面贴合未见外露破损。GLB回读通过，报告无承托采样；另叠合邻接面查四大墩与两小灯脚底心和底缘共46点。西侧接绿带，东北、东南墩底标高−56毫米，中心分别埋入步道34毫米、院坪12毫米。东南墩跨绿地边石，剖面未见架空，收边形状仍属推定。需补塔位、边石节点及道号近照量测。"
+  },
+  "link-bridge": {
+    "pass": true,
+    "review_digest": "8200ea44b8f8751e1941018ecd2eeccea7ac99d23f62ce2ea9779df466bc7ed2",
+    "images": [
+      "neutral.png",
+      "street.png",
+      "sheet.png",
+      "sheet_left.png",
+      "sheet_right.png"
+    ],
+    "sources": [
+      "nk-flight-248",
+      "history-7",
+      "history-8",
+      "north-yun3",
+      "north",
+      "poi-s0",
+      "alumni-walk-02"
+    ],
+    "note": "展示通过。桥轴向北略偏东；航拍24.8秒可见青绿分肋拱棚、浅青双匾、褐边和跨中八角徽。两侧立面及GLB沿梁侧投影均从左至右读作‘允公允能｜開南徽｜日新月异’，无反字。校训按委托人指定替换，非2022年所摄标语；poi-s0仅比对徽形，背面匾文、漆色及安装尺寸未获实拍证实。主跨中段约34.6米长、居中3.8米宽、桥面上约2米高的模型净区未见孤柱，未检出邻树穿桥。原始检查、24件GLB回读通过，板墩与支座9点最大间隙小于0.009毫米、穿透小于0.004毫米；字面、徽底有隐藏背靠背面。缺现状双向正照和桥底高程，不能据此认定实测净空。"
+  },
+  "link-north-stairs": {
+    "pass": true,
+    "review_digest": "58e0c8b1d7f1ca08457d7e868f53dde4dbddfd27e7c0b27724385671534ddf24",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "history-7",
+      "north-yun3",
+      "north",
+      "prior-campus",
+      "alumni-walk-02"
+    ],
+    "note": "按设计复原通过。中性图可辨主跨接斜梯、上平台横分两翼，细栏沿梯段转折。去棚俯看冻结GLB，立杆沿平台与踏步边缘布置，未见中间孤柱，北院树木未与梯体相交。航拍左缘和卫星图均受树冠遮挡，校史照只能佐证棚、栏和梯梁，旧版总图不是双折梯和级数的量尺。原始检查通过；40个承托点含13个主跨接口，最大间隙小于0.001毫米、穿透小于0.008毫米；单体GLB回读24件、内部27点通过。棚及梯板有重复顶点，踏鼻等有背靠背面。需无遮挡双支梯正侧照、平台净宽与逐级标高。"
+  },
+  "link-south-stairs": {
+    "pass": true,
+    "review_digest": "fc4779ef09e600c2edb653cbd79dbdce0e7f21c1766117409036af58f457c25b",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "history-7",
+      "history-8",
+      "south",
+      "prior-campus",
+      "alumni-walk-02"
+    ],
+    "note": "按设计复原通过。馆前桥棚与旧照相符；模型两翼折返间隔明显，转台铺面顶标高约2.62、2.89米，非实测。俯视柱位沿边，未见孤柱占据梯面，亦未检出树木或南院桥下门扇穿梯。旧照部分梯段露天，卫星阴影及旧版图不能证明当前全覆棚、两翼高差或梯脚位置。原始检查通过，40点含主跨接口13点；GLB回读24件、内部27点通过，均未报间隙或穿透。棚和侧底板有重复顶点，柱座、踏鼻等有隐藏背靠背面。需两梯口现照、棚边界及踏步起止高程。"
+  },
+  "link-approach": {
+    "pass": true,
+    "review_digest": "fdbe959c6769cd40500ac8437d7a6ec2f5959f3c411b0d142b70126e0fcde8f7",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "north",
+      "south",
+      "history-8",
+      "prior-campus"
+    ],
+    "note": "按分区铺装展示通过。中性图为数块独立浅色铺地，放大南梯口GLB可辨两侧黄色肋条、横缝、收边和端部排水格栅。卫星图可认球场与馆舍间的铺地范围，桥下阴影及校史图裁切限制了边线判断，旧版仅作布置参考。原始检查未通过：场边西、中两片为孤岛，GLB顶点均在标高0；格栅和条带有背靠背面。审查报告与10件GLB回读通过，但接触0采样，不证明铺地与梯脚或场地贴合。需两端地面同框照、坡度和接缝高程。"
+  },
+  "north-south-gate": {
+    "pass": true,
+    "review_digest": "17a6f2f49fada302fd9add3c933f02b3fcd4c72ca4fbdb5cc78c6b3007a648f4",
+    "images": [
+      "neutral.png",
+      "street.png",
+      "sheet.png"
+    ],
+    "sources": [
+      "north",
+      "return",
+      "prior-campus"
+    ],
+    "note": "按设计补建通过。北图南门标记在天桥东侧，返校通知仅确认二纬路校门，旧版俯图不能说明门式。中性图和多视图可辨长实墙转透空栏段；本版GLB局部显示两灯柱间无横梁，深色双扇向内展开，侧有较窄栅门。未检出与北院树木相交。原始检查及26件GLB回读通过，无脱离孤岛；门槛至柱座4点最大间隙小于0.004毫米、无穿透，不等于已查地坪。柱、墙脚、压顶及栏杆有UV重叠，另有隐藏背靠背面，不宜直接作独立烘焙。需从二纬路向北的定位近照及主副门宽度，不能套用北院东门。"
+  },
+  "south-north-gate": {
+    "pass": true,
+    "review_digest": "a8070b17ce08c5dd3c02759122990c3bfe5fd4b572dcc6ec2584d5dcb4ae4ea2",
+    "images": [
+      "neutral.png",
+      "street.png",
+      "sheet.png"
+    ],
+    "sources": [
+      "south-admissions",
+      "south",
+      "prior-campus"
+    ],
+    "note": "按设计补建通过。招生简章明确南院二纬路门在天桥下，南图桥端很暗，球场西侧地图标签与旧版图均不足以核实门位和朝向。斜视、侧视可见石纹灯柱、紫金横额下单开口、两扇带金色端饰的深色栅门及双门槛。冻结GLB未检出门扇与南梯或邻树相交。原始检查和16件GLB回读通过，无脱离孤岛；门槛至柱座4点最大间隙小于0.008毫米、无穿透，仅验证门体内部。门钉、灯具等留有隐藏背靠背面。门式、净宽及地面高差仍需桥下内外正侧照与实测。"
+  },
+  "north-plaza": {
+    "pass": true,
+    "review_digest": "9464222f2f044cda1166a0022c3610a405bf1f6aa1a6764f31624d88a241ef21",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "nk-flight-816",
+      "north-yun3",
+      "north-flag3",
+      "north-flag10",
+      "north"
+    ],
+    "note": "展示通过。航拍可辨翔宇楼前浅色长方铺场及林苑端红旗，地面照显示宽灰带和细砖缝；新图保留深浅分格、周边铺地与独立阶座。GLB 回读与原始几何通过，无孤岛。未设承托采样，另核最低踏步底点均在同高铺面范围内。缝材 UV 重叠、旗面重顶点和阶座接合背面为告警。集会人群遮挡台基，13.08 m 为模型总高，精确杆高、踏步及铺缝需带尺近照。"
+  },
+  "north-garden": {
+    "pass": true,
+    "review_digest": "74367af630e0c52b9d95f438ca1104b45a6a10ad282f7c0658df650c1bd895aa",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "nk-flight-816",
+      "nk-drone-610",
+      "nk-walk-2669",
+      "north-visit5",
+      "north-exam4",
+      "north-flag10"
+    ],
+    "note": "按夏季景观展示通过。航拍和冬景对照可辨广场两侧林团及东门轴线开口，廊旁照片见白灰护干。修剪后 GLB 保留 245 个树干底环，距车行面、围栏、缘石最近约 1.60、0.27、0.19 m；翔宇楼 4 个绿池各一株，未见枝叶穿入楼体、北梯或桥体。伯苓楼西阶两侧低灌木贴阶，露出踏面的叶片投影约 4 cm²，未占中间通道；浮雕顶缘仍有一片叶局部相交。原始几何及回读通过，无孤岛、零承托采样；最低 -0.3654 m 为灌木下沉，枝叶、灯椅 UV 及接合背面有告警。梧桐为主属按现场反馈复原，树种、株高和季相仍需逐株实查。"
+  },
+  "north-roads": {
+    "pass": true,
+    "review_digest": "6e85c875f1bf7e04732a83ca69d2f5c4337f75cd6c2e4d503af13cd79d63715f",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "north",
+      "nk-drone-610",
+      "north-yun2",
+      "north-yun7",
+      "nk-walk-599",
+      "nk-walk-2669"
+    ],
+    "note": "分层铺地展示通过。东门内展开的前坪、绕林支路及楼前步道与冬季航拍和连拱前地面照大势一致。廊旁可见铺砖与树池；本版 4 个树池内各有 1 个树干底环，中心对齐。原始几何告警的 16 个孤岛为 12 块草面、2 段道路、前坪与入口各 1，均为分片铺装。院坪底 -44 mm、补绘步道 -22 mm、主路 0、草面 +42 mm；缘石底 -48 mm 为有意下沉。GLB 回读通过，零承托采样；缘石 UV、重顶点和树池接合背面有告警。树下转折、池宽及标高为推定，需实尺剖面。"
+  },
+  "north-boundary": {
+    "pass": true,
+    "review_digest": "26c6e6522ecb9b5c30df0f0e638c16d293d38deca8d217b7e641efd36b23bd43",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "north",
+      "nk-flight-248",
+      "nk-drone-771",
+      "north-yun3"
+    ],
+    "note": "环境展示通过。二纬路桥下航拍见分道、路侧树带，南口斜视见沿街围护与路口；中性图可辨东、南两边街面和折线围栏。复核车行面连续，白线和分隔线投影均落在路内。原始几何未通过的 135 个孤岛为 127 片白线、6 片分隔线、1 片车道和 1 片人行道；线层高于沥青 10–17 mm，底座下至 -1.36 m。GLB 回读通过，零承托采样；栏柱接面及 UV 叠用有告警。实拍隔离设施与交通箭头在模型中简化，界址、车道净宽和逐段栏杆仍需沿街实测。"
+  },
+  "south-boundary": {
+    "pass": true,
+    "review_digest": "934c767e180b52037f45f9f198115b79d105e3d2dc7a939ad2758dff75c1634a",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "south",
+      "sky22-600",
+      "nk-flight-517",
+      "nk-flight-908",
+      "south-fall20-03"
+    ],
+    "note": "环境展示通过。航拍中的西看台后两段红砖住宅、南弯外浅色高楼与东侧车道关系可辨。白楼整体南退约 0.44 m，复核邻楼与运动墙、看台、跑道及道路均无交面，地面覆盖邻楼基底；未见原窗台穿墙。原始几何未通过的 90 个孤岛为 89 片白线和车行面，另报包围的两片分隔线位于沥青上方 10 mm。底座下至 -1.36 m；底座 UV、窗框等重顶点及接合背面有告警。GLB 回读通过，无承托采样。邻楼窗列较实景规整，背面、楼高及退界非实测，需临街照片与测绘资料。"
+  },
+  "south-roads": {
+    "pass": true,
+    "review_digest": "7840e095229fbc51deeb6e937514f098b2d1928089139ddcf25a0475367069cc",
+    "images": [
+      "neutral.png"
+    ],
+    "sources": [
+      "sky22-600",
+      "nk-flight-635",
+      "nk-flight-182",
+      "sky22-125",
+      "south-fall-03",
+      "south-spring-04",
+      "south"
+    ],
+    "note": "设计展示通过。航拍见南院正门内林荫轴、两侧楼前停车划线及南弯绿色场地；各时期停车布置不同，非逐位复原。新图可辨林团和弯道外热身区。122 个树干底环距胶面、看台最近约 3.94、6.45 m，未见树冠穿门或压折梯。热身区 16 个立柱底面均在绿地内；综合楼脚局部灌木叶与铺地收边有交叠。原始几何的 7 个孤岛为北弯、步道、1 片入口及 4 组车位线，线高出入口 14 mm；另报包围的草片约 0.83 m²，在缘石内。最低 -0.4003 m 属灌木下沉。GLB 回读通过，三旗杆 6 个接触点间隙及穿透均为 0，不代表其余设施。枝叶 UV、缘石与旗面重顶点、接合背面有告警。支路、器材和车位尺度需地面复测。"
+  }
+}

@@ -1,0 +1,8613 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "gate-aerial-front": {
+      "sha256": "86be80102c23b7830ee86c5ea1452aec77e78625f5e2db9c9b148db748f0f6aa",
+      "published_at": "2021-06-03",
+      "captured_at": null,
+      "size_px": [
+        1000,
+        562
+      ]
+    },
+    "gate-boling-thumb": {
+      "sha256": "381720cf55fb098597347fad399a4c511f28ff7a5a19ef204b7d365933b6aab5",
+      "published_at": "2026-07-07",
+      "captured_at": "2026-07-07",
+      "size_px": [
+        3840,
+        2880
+      ]
+    },
+    "gate-jw": {
+      "sha256": "2f5059dcf874c3b2c821e1c5a01c8e2be849d3641761d1c0cfaf44715f31755c",
+      "published_at": "2020-07-13",
+      "captured_at": null,
+      "size_px": [
+        1072,
+        456
+      ]
+    },
+    "history-11": {
+      "sha256": "5f50fc7bf9e63e39e69c699c4c8cd8c8210b04ff2382e4fb019206a145ce3cd5",
+      "published_at": "2013-01-17",
+      "captured_at": null,
+      "size_px": [
+        464,
+        306
+      ]
+    },
+    "history-14": {
+      "sha256": "7062d8b963aa33ad1e8ab068c6aeb473b2a260372744a900c0295cf3c2d2dd91",
+      "published_at": "2013-01-17",
+      "captured_at": null,
+      "size_px": [
+        428,
+        296
+      ]
+    },
+    "north": {
+      "sha256": "f72f486b779f1f5ddaf8c9371884dad8f39ce5b334f305c5fde0c5ed59501b6e",
+      "published_at": null,
+      "captured_at": null,
+      "size_px": [
+        2519,
+        1523
+      ]
+    },
+    "north-architect": {
+      "sha256": "194b2f156810e2fc509de311babea89a3b0d8b02294a160526c7669e611cb37a",
+      "published_at": "2026-07-03",
+      "captured_at": null
+    },
+    "north-architect1": {
+      "sha256": "cafc399525a2db6410b6119963b0eae2d424f1afa8885ac7c3917ac7f4691435",
+      "published_at": "2026-07-03",
+      "captured_at": null,
+      "size_px": [
+        1080,
+        480
+      ]
+    },
+    "north-architect2": {
+      "sha256": "3b4d7ee02d3a50d7f71f410df1de42231d1134a05d6e8a6913fd01d78b2082d2",
+      "published_at": "2026-07-03",
+      "captured_at": null,
+      "size_px": [
+        1080,
+        697
+      ]
+    },
+    "north-architect3": {
+      "sha256": "70d883f0c6dd953bbb7eaea1b9f3923ba09941f4020fe49f71c7ea885b06b1c2",
+      "published_at": "2026-07-03",
+      "captured_at": null,
+      "size_px": [
+        1080,
+        449
+      ]
+    },
+    "north-architect6": {
+      "sha256": "bea8c538e0342cc2e7beeff4b830e2196f1a74ba050342ce31ea43b9c8f01258",
+      "published_at": "2026-07-03",
+      "captured_at": null,
+      "size_px": [
+        1080,
+        856
+      ]
+    },
+    "north-architect7": {
+      "sha256": "eaa226f5f84c3812a19b65963bb588cfd3a7cfad9bdde7a88322572de0f3052a",
+      "published_at": "2026-07-03",
+      "captured_at": null,
+      "size_px": [
+        1080,
+        543
+      ]
+    },
+    "north-architect8": {
+      "sha256": "e87c62b12be3d62f9a2fec41b343eb8ef0a4d543a860ee3e7bd68a48a35c3719",
+      "published_at": "2026-07-03",
+      "captured_at": null,
+      "size_px": [
+        1080,
+        866
+      ]
+    },
+    "north-architect9": {
+      "sha256": "2e72330474e9b83d88613d28160c17a78aba8236bee27c8735c934ab686ccbc3",
+      "published_at": "2026-07-03",
+      "captured_at": null,
+      "size_px": [
+        1080,
+        280
+      ]
+    },
+    "north-cel2": {
+      "sha256": "b0af5dcbd2d031178050e286d3a07dbe2976062940c2e5115df6e2a60ad61fb3",
+      "published_at": "2026-10-17",
+      "captured_at": null,
+      "size_px": [
+        830,
+        364
+      ]
+    },
+    "north-cnr": {
+      "sha256": "69ec0d5d44e158f479ae0153220f5ff13e1bca63955ac16e481d75cbdbed121e",
+      "published_at": "2026-11-11",
+      "captured_at": null
+    },
+    "north-cnr3": {
+      "sha256": "2d8324d3ddaf392e994883fab6d6cb52005815bdb3c10b59c09a805d7a7e4b79",
+      "published_at": "2026-11-11",
+      "captured_at": "2026-11-11",
+      "size_px": [
+        2000,
+        1125
+      ]
+    },
+    "north-cns15": {
+      "sha256": "cbbb1cdf73b00f25643b855357d29c31e5e25e06daa61ca08127a85695ad03a3",
+      "published_at": "2026-11-12",
+      "captured_at": "2026-11-11",
+      "size_px": [
+        700,
+        525
+      ]
+    },
+    "north-cult6": {
+      "sha256": "19f949cbca187a7943e13a6a54966cceb1c058f011c5246a432bc39999909653",
+      "published_at": "2024-08-14",
+      "captured_at": null,
+      "size_px": [
+        1080,
+        720
+      ]
+    },
+    "north-flag1": {
+      "sha256": "741244448f0f0c9822f7f3f4a40318bddb94cbe8ec5f0fe294c6b2e7c23f2ac8",
+      "published_at": "2026-09-02",
+      "captured_at": null,
+      "size_px": [
+        830,
+        554
+      ]
+    },
+    "north-flag9": {
+      "sha256": "7f8b3756e954267676d0dd58294fe3b99a92d570dfaf489525464e934ec59d49",
+      "published_at": "2026-09-02",
+      "captured_at": null,
+      "size_px": [
+        830,
+        553
+      ]
+    },
+    "north-hk1": {
+      "sha256": "ce20eed5073047913f370757cfcc37ae522c1536beda733b4481e5eed1ef2cf1",
+      "published_at": "2026-11-12",
+      "captured_at": null,
+      "size_px": [
+        830,
+        623
+      ]
+    },
+    "north-hk2": {
+      "sha256": "39ff276f715d8938d8c36d9ba990d11fe0db7d9937167ebb3fd23d30e8e7f9aa",
+      "published_at": "2026-11-12",
+      "captured_at": null,
+      "size_px": [
+        830,
+        623
+      ]
+    },
+    "north-martyr2": {
+      "sha256": "476aa77720dc7fa636e4503e5e08a076ead639b04147feb83749952ae4d91662",
+      "published_at": "2026-09-30",
+      "captured_at": "2026-09-28",
+      "size_px": [
+        830,
+        552
+      ]
+    },
+    "north-martyr7": {
+      "sha256": "964ea23a7c78b5ab9ecb8899eb952bfc418d771c2f2e23ead3a4a1b3df2830c7",
+      "published_at": "2026-09-30",
+      "captured_at": "2026-09-28",
+      "size_px": [
+        830,
+        552
+      ]
+    },
+    "north-sciencepdf": {
+      "sha256": "0ae6ebbdc5b36505762ee7afc5b8bc743a385b59b71d8d456539d8754a2eeff2",
+      "published_at": "2026-04-27",
+      "captured_at": null
+    },
+    "north-sina31": {
+      "sha256": "8cb6a3f7d085187d0c47e6439c291ef29e33ba00f27a8def49e35ad6620417c3",
+      "published_at": "2019-05-28",
+      "captured_at": null,
+      "size_px": [
+        700,
+        525
+      ]
+    },
+    "north-sina33": {
+      "sha256": "93cc675dce6134653980fab855e1d784cb75e226a114d09b3c74a344fd4404af",
+      "published_at": "2019-05-28",
+      "captured_at": null,
+      "size_px": [
+        700,
+        526
+      ]
+    },
+    "north-sina34": {
+      "sha256": "2627cc16a4379f8f8f04c0d6a6e8c49ab941c8096e4e7d2289c5625d635db8db",
+      "published_at": "2019-05-28",
+      "captured_at": null,
+      "size_px": [
+        700,
+        177
+      ]
+    },
+    "north-sina35": {
+      "sha256": "a62f1b4bd41814648d970b2ef629856db6b5d59610d41d5ff618212d24da5c94",
+      "published_at": "2019-05-28",
+      "captured_at": null,
+      "size_px": [
+        700,
+        641
+      ]
+    },
+    "north-sina36": {
+      "sha256": "0a41f188929b987edbcdb41bfcb294c523e5c16b9edf932da77d53fd825982ee",
+      "published_at": "2019-05-28",
+      "captured_at": null,
+      "size_px": [
+        700,
+        471
+      ]
+    },
+    "north-space1": {
+      "sha256": "f70aee38c1e142c12d81df54cb2a81089cd04818f58ef0413c3b1935335505d6",
+      "published_at": "2026-04-29",
+      "captured_at": "2026-04-24",
+      "size_px": [
+        830,
+        553
+      ]
+    },
+    "north-space17": {
+      "sha256": "bbdf03a86be44ece4c185a1c68ba42cd8ce9c17fa01338454eaae7a3b90f4008",
+      "published_at": "2026-04-29",
+      "captured_at": "2026-04-24",
+      "size_px": [
+        830,
+        579
+      ]
+    },
+    "north-space31": {
+      "sha256": "47c9b1d3331f7edd0a303a77be9d95d05f101255a26b6e3d3a9c1bb279d2b660",
+      "published_at": "2026-04-29",
+      "captured_at": "2026-04-24",
+      "size_px": [
+        830,
+        553
+      ]
+    },
+    "north-yun1": {
+      "sha256": "30f57c1eb111458870645387c6a736bd3ae3a8138749125e961fff65c749d726",
+      "published_at": "2021-06-03",
+      "captured_at": null,
+      "size_px": [
+        1000,
+        666
+      ]
+    },
+    "north-yun3": {
+      "sha256": "e1f198c267d9771cea2828f6227a6506aab0bc15710253d86678d1194d8c4f27",
+      "published_at": "2021-06-03",
+      "captured_at": null,
+      "size_px": [
+        1000,
+        555
+      ]
+    },
+    "north-yun6": {
+      "sha256": "113cf342d052787fa84ff444cf72a271ab38bddd86e244ab7dea1151816b13f2",
+      "published_at": "2021-06-03",
+      "captured_at": null,
+      "size_px": [
+        1000,
+        666
+      ]
+    },
+    "north-yun7": {
+      "sha256": "66a070a5483fe6fe128b1ecd23e6f9a06262a448e48793a8e966fb0af2a32616",
+      "published_at": "2021-06-03",
+      "captured_at": null,
+      "size_px": [
+        1000,
+        579
+      ]
+    },
+    "osm-map": {
+      "sha256": "6b0a649f453dd1576b9fc4827297be49366bc9fd30487779f1c3fe9d8a124129",
+      "published_at": null,
+      "captured_at": null
+    },
+    "osm-xiangyu": {
+      "sha256": "23b28bdd921dd7508a79e0a766ad13f6387261e2f2111694298b6efd92cca913",
+      "published_at": null,
+      "captured_at": null
+    },
+    "poi-n6": {
+      "sha256": "6f29f14fa365b4b769067ea10750b93ff3a816e35665b83bd2bcd4151bff4db3",
+      "published_at": null,
+      "captured_at": null,
+      "size_px": [
+        756,
+        1008
+      ]
+    },
+    "poi-n9": {
+      "sha256": "ba906de6ba673c70253f45daf6260fc676ec9662610e70b59069ac33a56fd999",
+      "published_at": null,
+      "captured_at": null,
+      "size_px": [
+        1008,
+        756
+      ]
+    },
+    "profile-1": {
+      "sha256": "6e49165075b7c5ded4c3d2d77cf48144819384c88d4ba1ed326cf1eb966a9be5",
+      "published_at": null,
+      "captured_at": null,
+      "size_px": [
+        1600,
+        1200
+      ]
+    },
+    "profile-21": {
+      "sha256": "3c3f312b734fabae520993fa82df918ecc50e21772a87f154c497b034be0b6f6",
+      "published_at": null,
+      "captured_at": null,
+      "size_px": [
+        1280,
+        706
+      ]
+    },
+    "profile-23": {
+      "sha256": "3d55bb0b617806d172473e41e7ea759cccec66a7a1ec83501fb986d5c08b91f2",
+      "published_at": null,
+      "captured_at": null,
+      "size_px": [
+        1280,
+        856
+      ]
+    }
+  },
+  "facade_constraints": {
+    "additional_sources": {
+      "north-cnr1": {
+        "sha256": "b03c637cef15d5db8335199f89d181ceb96b28e321b8d441fdc98bd99a1072f7",
+        "captured_at": "2026-11-11",
+        "published_at": "2026-11-11",
+        "size_px": [
+          798,
+          449
+        ]
+      },
+      "north-sina32": {
+        "sha256": "ab85180a303c9ec188c81f8f78906fa3ba9bf963b12794c9875601dbf9266897",
+        "captured_at": null,
+        "published_at": "2019-05-28",
+        "size_px": [
+          700,
+          470
+        ]
+      }
+    },
+    "method": "下面是较清晰图中的二次判读；原值保留为投影观测，冲突项不用于生成。x=(u−u0)·|B−A|/(u1−u0)，短段弱透视误差与相应楼栋另列。",
+    "north-xiangyu": {
+      "source_ids": [
+        "north-yun3",
+        "north-cel2",
+        "north-space17",
+        "profile-1",
+        "profile-23",
+        "osm-map"
+      ],
+      "south_arcade": {
+        "u_px": [
+          [
+            221,
+            235
+          ],
+          [
+            241,
+            255
+          ],
+          [
+            261,
+            275
+          ]
+        ],
+        "baseline_u_px": [
+          218,
+          278
+        ],
+        "baseline_endpoints_EN": [
+          [
+            -155.0793,
+            -8.7828
+          ],
+          [
+            -151.3692,
+            4.4076
+          ]
+        ],
+        "x_m": [
+          [
+            0.685,
+            3.882
+          ],
+          [
+            5.253,
+            8.45
+          ],
+          [
+            9.82,
+            13.017
+          ]
+        ],
+        "upper_z_m": [
+          [
+            6.89,
+            9.23
+          ],
+          [
+            10.23,
+            12.79
+          ]
+        ],
+        "note": "图3深玻璃上、下两排各三组；前两拱见该图，第三拱由简介23 u180..241,v304..367和简介1 u117..189,v899..982实证。三列间距×35.5/53为净拱宽图示，约±0.8m。"
+      },
+      "rear-join": {
+        "u_px": [
+          [
+            290,
+            295
+          ],
+          [
+            298,
+            303
+          ],
+          [
+            307,
+            310
+          ]
+        ],
+        "baseline_u_px": [
+          269,
+          326
+        ],
+        "baseline_endpoints_EN": [
+          [
+            -181.427162,
+            21.665205
+          ],
+          [
+            -177.01815,
+            40.272418
+          ]
+        ],
+        "x_m": [
+          [
+            7.045,
+            8.723
+          ],
+          [
+            9.729,
+            11.406
+          ],
+          [
+            12.748,
+            13.755
+          ]
+        ],
+        "z_m": [
+          17.9,
+          19.75
+        ],
+        "note": "图3西翼上缘檐下约8–13px处可辨三处窗，2.65px/m。遮挡处裁空，误差约±1.1m。"
+      },
+      "north-interior": {
+        "u_px": [
+          [
+            401,
+            404
+          ],
+          [
+            407,
+            410
+          ],
+          [
+            412,
+            415
+          ]
+        ],
+        "baseline_u_px": [
+          399,
+          425
+        ],
+        "baseline_endpoints_EN": [
+          [
+            -170.243075,
+            64.854314
+          ],
+          [
+            -148.521262,
+            59.300525
+          ]
+        ],
+        "x_m": [
+          [
+            1.725,
+            4.312
+          ],
+          [
+            6.899,
+            9.486
+          ],
+          [
+            11.21,
+            13.797
+          ]
+        ],
+        "z_m": [
+          17.9,
+          19.75
+        ],
+        "note": "北内院转角仅26px，横向不确定性约±2m。"
+      },
+      "support": {
+        "measure": "柱脚半径1.2243m为可见柱脚轮廓近似，按每根独立投影值限制在平台可支承范围，留1mm制图余量。外轴变化小于图2主墙标尺推得柱带宽与地图凸处之半差0.49m。",
+        "constrained_column_x_m": [
+          1.2253,
+          6.06,
+          14.55,
+          19.5976
+        ],
+        "datum": "W315909335节点10→11；柱后贴柱脚和头部进入表皮0.15–0.16m。"
+      },
+      "lower_center": "两内院之间橙色屋面的XY轨迹保留，仅投影；高度无证，不建。"
+    },
+    "north-fansun": {
+      "source_ids": [
+        "north-architect2",
+        "north-architect3",
+        "north-yun3",
+        "north-sina32",
+        "poi-n6"
+      ],
+      "caption": "图2 u445..516,v210..240；poi-n6 u295..446,v130..180，观察者左→右 樓孫範，重排不摹印。",
+      "door": "poi-n6 u298..432，v684..760六列两行，v777..884玻璃，v884..956实板；界线3.22/3.27m，底实板高约0.80m。",
+      "annex": "东向为节点8→7；图3u122..156对照屋顶投影W315909343南侧凹入，非9→8南面开窗。津云3 u256..284,v433..468见南向檐角。"
+    },
+    "north-boling": {
+      "source_ids": [
+        "north-architect1",
+        "north-cult6",
+        "north-cnr1"
+      ],
+      "alignment": "三短窗中轴及山花冠合于正面u约552；按门廊中点7.168/2=3.584m，取节点6→5的中垂面，校正各独立投影。窗带向右0.8482m，冠向右0.7734m。轴差为近正视影像与地图局部不符，非实地新测。"
+    },
+    "north-building": {
+      "source_ids": [
+        "north-architect8",
+        "north-yun7",
+        "north-sina33"
+      ],
+      "grid": "图8 u380..490拱下5列4行，扇形上亮两环；以图9净跨为尺，比例误差约0.13m。"
+    },
+    "north-ruiting": {
+      "source_ids": [
+        "north-architect6",
+        "north-yun6"
+      ],
+      "grid": "图6 u510..577东高窗2×4、u540 v340..482竖匾瑞廷禮堂；津云6西侧拱窗2×5，中层高窗u474..527 v209..287为2×6，中门u464..541 v389..519中下部v466..519实板。"
+    },
+    "north-hanying": {
+      "source_ids": [
+        "north",
+        "north-yun3",
+        "osm-map"
+      ],
+      "outline": "卫星[u1272,v957]→[1403,971]直檐，W682064892序号2至5间沿直檐连接；3和4投顶会落在图3阴影中。南立面未见贯通红带，仅局部竖砖，只保留檐口及能确认的东侧灰带。"
+    }
+  },
+  "secondary_measurements": {
+    "grouped_projection_holdout": [
+      {
+        "withheld": "north-fansun",
+        "n": 9,
+        "residuals_px": [
+          12.43,
+          12.32,
+          12.04,
+          11.64,
+          10.12,
+          10.42,
+          4.84,
+          6.36,
+          8.92
+        ],
+        "rms_px": 10.23
+      },
+      {
+        "withheld": "north-boling",
+        "n": 8,
+        "residuals_px": [
+          8.14,
+          5.02,
+          6.15,
+          7.45,
+          7.24,
+          9.05,
+          10.76,
+          6.7
+        ],
+        "rms_px": 7.74
+      },
+      {
+        "withheld": "north-ruiting",
+        "n": 8,
+        "residuals_px": [
+          8.43,
+          8.36,
+          5.17,
+          5.39,
+          2.36,
+          5.12,
+          3.29,
+          4.14
+        ],
+        "rms_px": 5.66
+      },
+      {
+        "withheld": "north-xiangyu",
+        "n": 7,
+        "residuals_px": [
+          14.01,
+          15.73,
+          1.5,
+          8.27,
+          8.36,
+          7.8,
+          10.52
+        ],
+        "rms_px": 10.39
+      }
+    ],
+    "method": "按建筑整组留一，余者重新求11元素投影矩阵，列出原顺序投影差。室外连接屋面透视不一致、近侧畸变和地图偏移未消除。RMS明显大于全量拟合3.92px，不能把拟合或下列近似值当独立测量。",
+    "additional_sources": {
+      "history-4": {
+        "sha256": "7e37c1cd28cd0504007ccc1a89182cc4363887ce2018fe237a19c769bb7d544d",
+        "published_at": "2013-01-17",
+        "captured_at": null,
+        "size_px": [
+          445,
+          296
+        ]
+      },
+      "history-10": {
+        "sha256": "08a809636a305d768065b184a58946dd6ff43f5d46e90d163b8109a47a7ebb21",
+        "published_at": "2013-01-17",
+        "captured_at": null,
+        "size_px": [
+          412,
+          262
+        ]
+      },
+      "north-martyr-wide": {
+        "sha256": "26e8a6c9b98c6d2d166b721df932a263610f2dcd553dce1ee11d8406e7399872",
+        "published_at": "2025-08-15",
+        "captured_at": null,
+        "size_px": [
+          1175,
+          736
+        ]
+      },
+      "north-martyr-page": {
+        "sha256": "93726e3dfbcfe2e6bc0c63557f06a4b0895c06acf5759a91d20bfb213cf73018",
+        "published_at": "2025-08-15",
+        "captured_at": null
+      }
+    },
+    "x_mapping": "两端u0,u1和地图节点A,B给出此段独立的局部横轴，x=(u-u0)|B−A|/(u1−u0)。斜视短立面只在对应平面内使用。斜照透视、裁切和端点偏差另计。",
+    "oblique_returns": {
+      "north-xiangyu-south-court": {
+        "way": 315909337,
+        "nodes": [
+          3220368461,
+          3220368258
+        ],
+        "origin_EN_m": [
+          -188.4671,
+          -4.6705
+        ],
+        "end_EN_m": [
+          -181.4272,
+          21.6652
+        ],
+        "x_unit_EN": [
+          0.258247,
+          0.966079
+        ],
+        "normal_out_EN": [
+          0.966079,
+          -0.258247
+        ],
+        "normal_azimuth_deg": 104.97,
+        "span_m": 27.2605,
+        "source_id": "north-yun3",
+        "baseline_u_px": [
+          180,
+          269
+        ],
+        "u_px": [
+          [
+            189,
+            194
+          ],
+          [
+            198,
+            204
+          ],
+          [
+            207,
+            213
+          ],
+          [
+            217,
+            222
+          ],
+          [
+            226,
+            231
+          ],
+          [
+            235,
+            240
+          ],
+          [
+            244,
+            250
+          ],
+          [
+            254,
+            259
+          ]
+        ],
+        "x_m": [
+          [
+            2.76,
+            4.29
+          ],
+          [
+            5.51,
+            7.35
+          ],
+          [
+            8.27,
+            10.11
+          ],
+          [
+            11.33,
+            12.86
+          ],
+          [
+            14.09,
+            15.62
+          ],
+          [
+            16.85,
+            18.38
+          ],
+          [
+            19.6,
+            21.44
+          ],
+          [
+            22.67,
+            24.2
+          ]
+        ],
+        "z_m": [
+          [
+            17.9,
+            19.75
+          ],
+          [
+            14.8,
+            16.57
+          ]
+        ],
+        "note": "W315909337，露出窗上沿相对亮檐约8px，窗高约5px，下一层亮暗转折约17–22px，2.65px/m，檐22.9m；第二排由砖肋间的阴影段扩边约1px。±1–2m。"
+      },
+      "north-xiangyu-north-court": {
+        "way": 315909334,
+        "nodes": [
+          3220368255,
+          3220368256
+        ],
+        "origin_EN_m": [
+          -177.0182,
+          40.2724
+        ],
+        "end_EN_m": [
+          -170.2431,
+          64.8543
+        ],
+        "x_unit_EN": [
+          0.265705,
+          0.964054
+        ],
+        "normal_out_EN": [
+          0.964054,
+          -0.265705
+        ],
+        "normal_azimuth_deg": 105.41,
+        "span_m": 25.4985,
+        "source_id": "north-yun3",
+        "baseline_u_px": [
+          326,
+          399
+        ],
+        "u_px": [
+          [
+            366,
+            371
+          ],
+          [
+            375,
+            380
+          ],
+          [
+            384,
+            389
+          ],
+          [
+            391,
+            396
+          ]
+        ],
+        "x_m": [
+          [
+            13.97,
+            15.72
+          ],
+          [
+            17.12,
+            18.86
+          ],
+          [
+            20.26,
+            22.01
+          ],
+          [
+            22.7,
+            24.45
+          ]
+        ],
+        "z_m": [
+          [
+            17.9,
+            19.75
+          ]
+        ],
+        "note": "W315909334，露出上窗；轴向与南侧内墙同，内院檐高和窗组存在约±2m误差。"
+      },
+      "north-xiangyu-wing-return": {
+        "way": 315909335,
+        "nodes": [
+          6387322229,
+          6387322226
+        ],
+        "origin_EN_m": [
+          -142.1823,
+          52.5981
+        ],
+        "end_EN_m": [
+          -135.922,
+          51.1779
+        ],
+        "x_unit_EN": [
+          0.975219,
+          -0.221241
+        ],
+        "normal_out_EN": [
+          -0.221241,
+          -0.975219
+        ],
+        "normal_azimuth_deg": 192.78,
+        "span_m": 6.4193,
+        "source_id": "gate-jw",
+        "baseline_u_px": [
+          747,
+          777
+        ],
+        "u_px": [
+          [
+            755,
+            759
+          ],
+          [
+            761,
+            765
+          ],
+          [
+            767,
+            771
+          ]
+        ],
+        "x_m": [
+          [
+            1.71,
+            2.57
+          ],
+          [
+            3.0,
+            3.85
+          ],
+          [
+            4.28,
+            5.14
+          ]
+        ],
+        "z_m": [
+          19.97,
+          18.51
+        ],
+        "note": "北端转角侧墙；仅核对三处顶窗，标高用同层延续，横向透视误差约1m。"
+      },
+      "north-fansun-south-gable": {
+        "way": 315909343,
+        "nodes": [
+          3220368538,
+          3220368533
+        ],
+        "origin_EN_m": [
+          -41.4765,
+          -58.3038
+        ],
+        "end_EN_m": [
+          -17.5659,
+          -59.9803
+        ],
+        "x_unit_EN": [
+          0.997551,
+          -0.069941
+        ],
+        "normal_out_EN": [
+          -0.069941,
+          -0.997551
+        ],
+        "normal_azimuth_deg": 184.01,
+        "span_m": 23.9693,
+        "source_id": "north-yun3",
+        "baseline_u_px": [
+          270,
+          337
+        ],
+        "u_px": [
+          [
+            276,
+            278
+          ],
+          [
+            285,
+            287
+          ],
+          [
+            294,
+            296
+          ],
+          [
+            301,
+            304
+          ],
+          [
+            310,
+            313
+          ],
+          [
+            322,
+            325
+          ],
+          [
+            330,
+            333
+          ]
+        ],
+        "x_m": [
+          [
+            2.15,
+            2.86
+          ],
+          [
+            5.37,
+            6.08
+          ],
+          [
+            8.59,
+            9.3
+          ],
+          [
+            11.09,
+            12.16
+          ],
+          [
+            14.31,
+            15.38
+          ],
+          [
+            18.6,
+            19.68
+          ],
+          [
+            21.47,
+            22.54
+          ]
+        ],
+        "z_m": [
+          10.37,
+          12.41
+        ],
+        "note": "从11号点至6号点（0起）参考全宽，低露台段底下不连通；右肩前后相对差与檐挑约1m。标高用图3对应立面明暗转折线。"
+      },
+      "north-boling-south-end": {
+        "way": 315909342,
+        "nodes": [
+          3220368526,
+          3220368525
+        ],
+        "origin_EN_m": [
+          -19.0853,
+          19.4299
+        ],
+        "end_EN_m": [
+          -7.5328,
+          16.6656
+        ],
+        "x_unit_EN": [
+          0.972545,
+          -0.232715
+        ],
+        "normal_out_EN": [
+          -0.232715,
+          -0.972545
+        ],
+        "normal_azimuth_deg": 193.46,
+        "span_m": 11.8786,
+        "source_id": "north-yun3",
+        "baseline_u_px": [
+          641,
+          676
+        ],
+        "u_px": [
+          [
+            645,
+            651.5,
+            656,
+            661,
+            666,
+            671
+          ],
+          [
+            645,
+            650,
+            655,
+            660,
+            665,
+            670
+          ]
+        ],
+        "x_m": [
+          [
+            1.36,
+            3.56,
+            5.09,
+            6.79,
+            8.48,
+            10.18
+          ],
+          [
+            1.36,
+            3.05,
+            4.75,
+            6.45,
+            8.15,
+            9.84
+          ]
+        ],
+        "z_m": [
+          [
+            6.88,
+            8.72
+          ],
+          [
+            1.35,
+            3.19
+          ]
+        ],
+        "note": "可见两排窗心；宽约3px，顶边(641,289)至(676,315)，自檐10.56m向下约7–14/28–35px，鸟瞰局部竖向约3.8px/m。差约±0.7m。"
+      },
+      "north-boling-side-arch": {
+        "way": 315909342,
+        "nodes": [
+          3220368522,
+          3220368521
+        ],
+        "origin_EN_m": [
+          -5.2337,
+          35.5687
+        ],
+        "end_EN_m": [
+          -1.4291,
+          34.6657
+        ],
+        "x_unit_EN": [
+          0.97297,
+          -0.230931
+        ],
+        "normal_out_EN": [
+          -0.230931,
+          -0.97297
+        ],
+        "normal_azimuth_deg": 193.35,
+        "span_m": 3.9104,
+        "source_id": "history-10",
+        "baseline_u_px": [
+          162,
+          235
+        ],
+        "u_px": [
+          167,
+          221
+        ],
+        "x_m": [
+          0.27,
+          3.16
+        ],
+        "z_m": [
+          0.49,
+          1.91,
+          3.42
+        ],
+        "note": "侧面拱大部仍可见，v140近冠、v173起拱，顶梁下缘v104。历史照仅参照可复核的门廊横断特征，±0.7m。"
+      },
+      "north-ruiting-south-hall": {
+        "way": 682064891,
+        "nodes": [
+          6387322223,
+          6387322222
+        ],
+        "origin_EN_m": [
+          -67.0875,
+          37.0316
+        ],
+        "end_EN_m": [
+          -35.6361,
+          28.322
+        ],
+        "x_unit_EN": [
+          0.96373,
+          -0.266879
+        ],
+        "normal_out_EN": [
+          -0.266879,
+          -0.96373
+        ],
+        "normal_azimuth_deg": 195.48,
+        "span_m": 32.6351,
+        "source_id": "north-yun3",
+        "baseline_u_px": [
+          550,
+          621
+        ],
+        "u_px": [
+          [
+            560,
+            563
+          ],
+          [
+            568,
+            571
+          ],
+          [
+            574,
+            578
+          ],
+          [
+            581,
+            584
+          ],
+          [
+            587,
+            590
+          ],
+          [
+            594,
+            597
+          ],
+          [
+            603,
+            606
+          ]
+        ],
+        "x_m": [
+          [
+            4.6,
+            5.98
+          ],
+          [
+            8.27,
+            9.65
+          ],
+          [
+            11.03,
+            12.87
+          ],
+          [
+            14.25,
+            15.63
+          ],
+          [
+            17.01,
+            18.39
+          ],
+          [
+            20.22,
+            21.6
+          ],
+          [
+            24.36,
+            25.74
+          ]
+        ],
+        "z_m": [
+          [
+            4.67,
+            10.42
+          ]
+        ],
+        "note": "檐线(550,181)至(621,233)，窗上缘下移约9px，竖向约3.4px/m，高框下端被树冠截断；截断线不是窗台。局部±1.5m。"
+      },
+      "north-ruiting-south-west": {
+        "way": 682064891,
+        "nodes": [
+          6387322225,
+          6387322224
+        ],
+        "origin_EN_m": [
+          -73.4398,
+          41.5256
+        ],
+        "end_EN_m": [
+          -66.3747,
+          39.5743
+        ],
+        "x_unit_EN": [
+          0.963909,
+          -0.266232
+        ],
+        "normal_out_EN": [
+          -0.266232,
+          -0.963909
+        ],
+        "normal_azimuth_deg": 195.44,
+        "span_m": 7.3296,
+        "source_id": "north-sina34",
+        "baseline_u_px": [
+          469,
+          518
+        ],
+        "u_px": [
+          [
+            477,
+            487
+          ],
+          [
+            494,
+            502
+          ],
+          [
+            507,
+            514
+          ]
+        ],
+        "x_m": [
+          [
+            1.2,
+            2.69
+          ],
+          [
+            3.74,
+            4.94
+          ],
+          [
+            5.68,
+            6.73
+          ]
+        ],
+        "z_m": [
+          [
+            [
+              4.2,
+              1.43
+            ],
+            [
+              9.12,
+              6.66
+            ],
+            [
+              11.78,
+              10.14
+            ]
+          ],
+          [
+            [
+              3.74,
+              0.91
+            ],
+            [
+              8.96,
+              6.35
+            ],
+            [
+              11.91,
+              10.21
+            ]
+          ],
+          [
+            [
+              3.42,
+              0.98
+            ],
+            [
+              8.55,
+              6.23
+            ],
+            [
+              11.36,
+              9.77
+            ]
+          ]
+        ],
+        "note": "各轴独立(顶,脚)v=(41,165),(50,162),(55,159)映射12.7m。三组窗v=[124,151;76,100;50,66]、[129,154;83,106;57,72]、[131,151;89,108;66,79]。斜角透视误差约1–2m。"
+      },
+      "north-hanying-east-edge": {
+        "way": 682064892,
+        "nodes": [
+          6387322250,
+          6387322251
+        ],
+        "origin_EN_m": [
+          -51.4966,
+          -37.9695
+        ],
+        "end_EN_m": [
+          -50.7627,
+          -28.0693
+        ],
+        "x_unit_EN": [
+          0.073929,
+          0.997264
+        ],
+        "normal_out_EN": [
+          0.997264,
+          -0.073929
+        ],
+        "normal_azimuth_deg": 94.24,
+        "span_m": 9.9274,
+        "source_id": "north-yun3",
+        "baseline_u_px": [
+          337,
+          376
+        ],
+        "u_px": [
+          [
+            345,
+            350
+          ],
+          [
+            357,
+            363
+          ],
+          [
+            368,
+            373
+          ]
+        ],
+        "x_m": [
+          [
+            2.04,
+            3.31
+          ],
+          [
+            5.09,
+            6.62
+          ],
+          [
+            7.89,
+            9.16
+          ]
+        ],
+        "z_m": [
+          11.03,
+          12.24
+        ],
+        "note": "不采纳：檐下6–11px对照线内外同样暗，不能把连续阴影或反光柱段拆成三窗；上述点仅作质疑样本，不作几何依据。碑后近照双端裁切，不能从局部竖砖推出全宽红带。"
+      },
+      "north-xizhai-west-1": {
+        "way": 682064896,
+        "nodes": [
+          6387322267,
+          6387322266
+        ],
+        "origin_EN_m": [
+          -159.7242,
+          -40.2635
+        ],
+        "end_EN_m": [
+          -158.0067,
+          -34.1235
+        ],
+        "x_unit_EN": [
+          0.269392,
+          0.963031
+        ],
+        "normal_out_EN": [
+          0.963031,
+          -0.269392
+        ],
+        "normal_azimuth_deg": 105.63,
+        "span_m": 6.3757,
+        "source_id": "north-yun3",
+        "west_uv_px": [
+          [
+            104,
+            203
+          ],
+          [
+            116,
+            192
+          ],
+          [
+            130,
+            194
+          ]
+        ],
+        "ratio": 0.462,
+        "eave_h_m": 3.59,
+        "ridge_rise_px": 6.85,
+        "vertical_px_per_m": 3.069,
+        "ridge_h_m": 5.82,
+        "method": "以西端两檐亮暗线在脊u线性插值得v，与脊v之差除以西端跨度中点aerial矩阵投影H+1相对H的垂直像素差。以东端瓦口作基线，两排独立。遮树与层间错位敏感，±1.5m，非实测坡率；只取大坡面。"
+      },
+      "north-xizhai-west-2": {
+        "way": 682064895,
+        "nodes": [
+          6387322263,
+          6387322262
+        ],
+        "origin_EN_m": [
+          -150.057,
+          -32.8995
+        ],
+        "end_EN_m": [
+          -148.3225,
+          -26.5819
+        ],
+        "x_unit_EN": [
+          0.264757,
+          0.964315
+        ],
+        "normal_out_EN": [
+          0.964315,
+          -0.264757
+        ],
+        "normal_azimuth_deg": 105.35,
+        "span_m": 6.5513,
+        "source_id": "north-yun3",
+        "west_uv_px": [
+          [
+            148,
+            202
+          ],
+          [
+            155,
+            191
+          ],
+          [
+            173,
+            189
+          ]
+        ],
+        "ratio": 0.28,
+        "eave_h_m": 3.3,
+        "ridge_rise_px": 7.36,
+        "vertical_px_per_m": 3.085,
+        "ridge_h_m": 5.69,
+        "method": "以西端两檐亮暗线在脊u线性插值得v，与脊v之差除以西端跨度中点aerial矩阵投影H+1相对H的垂直像素差。以东端瓦口作基线，两排独立。遮树与层间错位敏感，±1.5m，非实测坡率；只取大坡面。"
+      }
+    }
+  },
+  "coordinates": {
+    "origin": "studio/project.json 固定原点。EPSG:4326 lon,lat → pyproj EPSG:32650 always_xy=True，减原点；相对东、北、上（m），无实测海拔。",
+    "image": "原图左上像素原点，u右v下，无裁切、缩放或转码。摄影时间空值不按发布日期回填。住建图为2026-07-03所刊天津房地产图版，并非带尺寸竣工图。",
+    "facades": "nodes[0]→nodes[1]定正面从左向右局部x，d为向建筑内进深。平面EN=origin+x*x_unit_EN−d*normal_out_EN，法线方向为从北顺时针角度。z须查每个datum，不混用台面、檐顶和地面。",
+    "scale": "L=|B−A|; s=L/(u1−u0); x=(u−u0)s; z=(v0−v)s。drawing/illustration按等像素比印刷立面；front为近正视弱透视投影，非相机姿态、室内净高或檐挑深度解。taper单列公式。左右边对、上下边对给出投影窗组或剖面，非隐蔽尺寸。",
+    "satellite": "north原图20m标尺[2244,1497]→[2340,1497]，4.8px/m，只比同屋面可认长度；屋面不作地图地面配准点。地图配准见north.json，留出RMS3.44m。",
+    "uncertainty": "非测绘级。小数为换算留位，不代表精度。原图拣点及跨图差见各资产；平面绝对位置以地图约5m误差量级另计。投影受挑檐、镜头和断面影响；未知不当作零。",
+    "detail_check": "独立照片4控制点解单应，齐次归一至目标图，holdout_residuals为未参与点的欧氏距离，单位目标像素，仅核图面比例，不证明外部绝对高度或内参。"
+  },
+  "aerial": {
+    "source_id": "north-yun3",
+    "input_axes": "[E,N,H,1]→[u*w,v*w,w]; P34=1; north-yun3原图1000×555。",
+    "method": "立面图比例与近正照比例独立给出各控制点标高，以地面为局部零。各点 EN 取 osm-map 节点。以最小二乘拟合 uP3·X=P1·X, vP3·X=P2·X，非内参或相机姿态解。高度按给定EN线上代数重投影最小二乘：a=P[E,N,0,1], b=P[:,2]；q=b.xy−uv*b.w, h=dot(q,uv*a.w−a.xy)/dot(q,q)。地面或定高反解用 [P0,P1,P3+hP2] 的逆单应（列从零计）。",
+    "controls_fields": [
+      "asset",
+      "node",
+      "local_h_m",
+      "native_uv_px",
+      "fit_residual_px"
+    ],
+    "controls": [
+      [
+        "north-fansun",
+        3220368533,
+        14.54,
+        [
+          337,
+          454
+        ],
+        1.16
+      ],
+      [
+        "north-fansun",
+        3220368532,
+        14.54,
+        [
+          382,
+          433
+        ],
+        1.84
+      ],
+      [
+        "north-fansun",
+        3220368531,
+        14.54,
+        [
+          375,
+          426
+        ],
+        1.91
+      ],
+      [
+        "north-fansun",
+        3220368530,
+        14.54,
+        [
+          488,
+          372
+        ],
+        4.16
+      ],
+      [
+        "north-fansun",
+        3220368529,
+        14.54,
+        [
+          494,
+          377
+        ],
+        2.67
+      ],
+      [
+        "north-fansun",
+        3220368528,
+        14.54,
+        [
+          530,
+          360
+        ],
+        3.14
+      ],
+      [
+        "north-fansun",
+        3220368527,
+        14.54,
+        [
+          456,
+          305
+        ],
+        1.44
+      ],
+      [
+        "north-fansun",
+        3220368538,
+        14.54,
+        [
+          270,
+          383
+        ],
+        4.06
+      ],
+      [
+        "north-fansun",
+        3220368533,
+        0,
+        [
+          344,
+          521
+        ],
+        0.25
+      ],
+      [
+        "north-ruiting",
+        6387322222,
+        12.7,
+        [
+          620,
+          232
+        ],
+        6.75
+      ],
+      [
+        "north-ruiting",
+        6387322221,
+        12.7,
+        [
+          643,
+          226
+        ],
+        6.71
+      ],
+      [
+        "north-ruiting",
+        6387322218,
+        12.7,
+        [
+          705,
+          209
+        ],
+        3.02
+      ],
+      [
+        "north-ruiting",
+        6387322217,
+        12.7,
+        [
+          724,
+          203
+        ],
+        2.94
+      ],
+      [
+        "north-ruiting",
+        6387322223,
+        12.7,
+        [
+          551,
+          182
+        ],
+        0.74
+      ],
+      [
+        "north-ruiting",
+        6387322225,
+        12.7,
+        [
+          542,
+          171
+        ],
+        4.55
+      ],
+      [
+        "north-ruiting",
+        6387322220,
+        13.98,
+        [
+          644,
+          229
+        ],
+        1.48
+      ],
+      [
+        "north-ruiting",
+        6387322219,
+        13.98,
+        [
+          707,
+          210
+        ],
+        2.22
+      ],
+      [
+        "north-boling",
+        3220368526,
+        10.56,
+        [
+          640,
+          289
+        ],
+        5.03
+      ],
+      [
+        "north-boling",
+        3220368525,
+        10.56,
+        [
+          676,
+          314
+        ],
+        1.59
+      ],
+      [
+        "north-boling",
+        3220368524,
+        10.56,
+        [
+          702,
+          306
+        ],
+        2.43
+      ],
+      [
+        "north-boling",
+        3220368517,
+        10.56,
+        [
+          808,
+          270
+        ],
+        4.44
+      ],
+      [
+        "north-boling",
+        3220368516,
+        10.56,
+        [
+          839,
+          261
+        ],
+        5.22
+      ],
+      [
+        "north-boling",
+        3220368515,
+        10.56,
+        [
+          797,
+          243
+        ],
+        5.72
+      ],
+      [
+        "north-boling",
+        3220368526,
+        0,
+        [
+          640,
+          330
+        ],
+        6.23
+      ],
+      [
+        "north-boling",
+        3220368525,
+        0,
+        [
+          678,
+          357
+        ],
+        1.84
+      ],
+      [
+        "north-xiangyu",
+        6387322230,
+        28.57,
+        [
+          274,
+          83
+        ],
+        2.33
+      ],
+      [
+        "north-xiangyu",
+        6387322227,
+        28.57,
+        [
+          375,
+          66
+        ],
+        7.63
+      ],
+      [
+        "north-xiangyu",
+        6387322227,
+        0,
+        [
+          382,
+          144
+        ],
+        5.47
+      ],
+      [
+        "north-xiangyu",
+        3220368250,
+        22.9,
+        [
+          475,
+          60
+        ],
+        0.98
+      ],
+      [
+        "north-xiangyu",
+        6387322226,
+        22.9,
+        [
+          431,
+          68
+        ],
+        2.15
+      ],
+      [
+        "north-xiangyu",
+        3220368250,
+        0,
+        [
+          480,
+          121
+        ],
+        2.52
+      ],
+      [
+        "north-xiangyu",
+        6387322226,
+        0,
+        [
+          438,
+          129
+        ],
+        5.74
+      ]
+    ],
+    "matrix": [
+      [
+        1.7292386730251916,
+        5.384441841904242,
+        -0.6823844295768563,
+        652.9831308632569
+      ],
+      [
+        1.0466497065638085,
+        -1.0685284261253352,
+        -4.470231625936274,
+        407.9360520312334
+      ],
+      [
+        -0.0032593868013384153,
+        0.0031032280159923875,
+        -0.0009452152857268858,
+        1.0
+      ]
+    ],
+    "fit_rms_px": 3.92,
+    "fit_max_px": 7.63,
+    "limitations": "高度作为绘图量级使用。OSM平面、檐挑、柱面前后差、地块之间高程差和航拍畸变不能分离，控制点不能再称为独立复测；各地块局部零为制图约定而非同一实测平面。独立建筑测试及逐楼留一敏感度仅检内部一致性。相同影像的跨图标尺反算有相关误差。",
+    "control_heights": "范孙楼14.54取栏板顶；伯苓楼10.56取端墙顶；瑞廷礼堂12.7取两肩、13.98取中段高缘，东端高缘从西端线图作同层对应；翔宇楼28.57主檐、22.90端翼，按校庆照跨平台到广场投影。0为相应墙脚制图基准。",
+    "source_ids": [
+      "osm-map",
+      "north-yun3",
+      "north-cel2",
+      "north-architect1",
+      "north-architect3",
+      "north-architect6",
+      "north-architect7"
+    ]
+  },
+  "assets": {
+    "north-fansun": {
+      "source_ids": [
+        "osm-map",
+        "north",
+        "north-architect",
+        "north-architect2",
+        "north-architect3",
+        "north-yun3",
+        "north-hk2",
+        "poi-n6",
+        "history-11"
+      ],
+      "orientation_evidence": "东立面朝四马路，南端附翼在正视图左；津云航拍[257,304]–[540,523]可核红色低露台、两端凸墙和屋顶房。",
+      "unknown": "侧后开口、地下室范围、檐下出挑、柱廊深度、屋顶设备、楼板绝对标高。",
+      "facades": {
+        "east": {
+          "way": 315909343,
+          "nodes": [
+            3220368533,
+            3220368528
+          ],
+          "origin_EN_m": [
+            -17.5659,
+            -59.9803
+          ],
+          "end_EN_m": [
+            -14.1992,
+            -19.8681
+          ],
+          "x_unit_EN": [
+            0.083639,
+            0.996496
+          ],
+          "normal_out_EN": [
+            0.996496,
+            -0.083639
+          ],
+          "normal_azimuth_deg": 94.8,
+          "span_m": 40.2532,
+          "source_id": "north-architect3",
+          "method": "drawing",
+          "baseline_u_px": [
+            191,
+            1041
+          ],
+          "v0_px": 411,
+          "datum": "绘图室外地坪",
+          "m_per_px": 0.0473567,
+          "locator": "按三层外墙而非二层左附翼或挑檐取宽；左端x191、右端x1041，入口横轴618。",
+          "features": {
+            "silhouette": {
+              "uv_px": [
+                [
+                  78,
+                  192
+                ],
+                [
+                  191,
+                  192
+                ],
+                [
+                  191,
+                  104
+                ],
+                [
+                  554,
+                  104
+                ],
+                [
+                  554,
+                  87
+                ],
+                [
+                  682,
+                  87
+                ],
+                [
+                  682,
+                  104
+                ],
+                [
+                  1041,
+                  104
+                ],
+                [
+                  1041,
+                  192
+                ],
+                [
+                  1041,
+                  411
+                ]
+              ],
+              "xz_m": [
+                [
+                  -5.35,
+                  10.37
+                ],
+                [
+                  0.0,
+                  10.37
+                ],
+                [
+                  0.0,
+                  14.54
+                ],
+                [
+                  17.19,
+                  14.54
+                ],
+                [
+                  17.19,
+                  15.34
+                ],
+                [
+                  23.25,
+                  15.34
+                ],
+                [
+                  23.25,
+                  14.54
+                ],
+                [
+                  40.25,
+                  14.54
+                ],
+                [
+                  40.25,
+                  10.37
+                ],
+                [
+                  40.25,
+                  -0.0
+                ]
+              ],
+              "note": "投影，不代表共面；附翼底下有退进。屋面小房另列。"
+            },
+            "levels": {
+              "v_px": [
+                411,
+                387,
+                374,
+                318,
+                280,
+                229,
+                209,
+                192,
+                149,
+                131,
+                104,
+                87
+              ],
+              "z_m": [
+                0.0,
+                1.14,
+                1.75,
+                4.4,
+                6.2,
+                8.62,
+                9.57,
+                10.37,
+                12.41,
+                13.26,
+                14.54,
+                15.34
+              ],
+              "labels": [
+                "地线",
+                "入口平台",
+                "窗下基座顶",
+                "一层窗楣",
+                "窗台挑线",
+                "二层窗楣",
+                "檐带底",
+                "主挑檐顶",
+                "三层窗楣",
+                "上层水平檐线",
+                "栏板顶",
+                "楼名台顶"
+              ]
+            },
+            "main_stair": {
+              "u_px": [
+                556,
+                680
+              ],
+              "x_m": [
+                17.29,
+                23.16
+              ],
+              "v_px": [
+                411,
+                406,
+                401,
+                395,
+                391,
+                387
+              ],
+              "z_m": [
+                0.0,
+                0.24,
+                0.47,
+                0.76,
+                0.95,
+                1.14
+              ],
+              "note": "图中浅色阶缘，包括平台、底线，非逐阶真实踏深。"
+            },
+            "portico": {
+              "u_px": [
+                520,
+                573,
+                664,
+                718
+              ],
+              "x_m": [
+                15.58,
+                18.09,
+                22.4,
+                24.96
+              ],
+              "v_px": [
+                377,
+                371,
+                241,
+                229
+              ],
+              "z_m": [
+                1.61,
+                1.89,
+                8.05,
+                8.62
+              ],
+              "labels": [
+                "底边",
+                "柱身下缘",
+                "柱头下缘",
+                "柱头上缘"
+              ],
+              "shaft_edges_u_px": [
+                [
+                  514,
+                  526
+                ],
+                [
+                  567,
+                  579
+                ],
+                [
+                  658,
+                  670
+                ],
+                [
+                  712,
+                  724
+                ]
+              ],
+              "shaft_width_m": 0.57,
+              "note": "四根爱奥尼克圆柱，侧柱部分遮窗；槽纹切勿由光影推深度。"
+            },
+            "entry": {
+              "u_px": [
+                [
+                  591,
+                  645
+                ],
+                [
+                  597,
+                  639
+                ]
+              ],
+              "x_m": [
+                [
+                  18.94,
+                  21.5
+                ],
+                [
+                  19.23,
+                  21.22
+                ]
+              ],
+              "v_px": [
+                [
+                  311,
+                  385
+                ],
+                [
+                  316,
+                  342
+                ],
+                [
+                  343,
+                  385
+                ]
+              ],
+              "z_m": [
+                [
+                  4.74,
+                  1.23
+                ],
+                [
+                  4.5,
+                  3.27
+                ],
+                [
+                  3.22,
+                  1.23
+                ]
+              ],
+              "note": "外框、内框；总框、上亮、门扇。"
+            },
+            "pilasters": {
+              "u_px": [
+                [
+                  80,
+                  95
+                ],
+                [
+                  190,
+                  209
+                ],
+                [
+                  367,
+                  385
+                ],
+                [
+                  853,
+                  871
+                ],
+                [
+                  1030,
+                  1046
+                ]
+              ],
+              "x_m": [
+                [
+                  -5.26,
+                  -4.55
+                ],
+                [
+                  -0.05,
+                  0.85
+                ],
+                [
+                  8.33,
+                  9.19
+                ],
+                [
+                  31.35,
+                  32.2
+                ],
+                [
+                  39.73,
+                  40.49
+                ]
+              ],
+              "v_px": [
+                374,
+                233
+              ],
+              "z_m": [
+                1.75,
+                8.43
+              ],
+              "note": "附壁柱投影；最左为南附翼。"
+            },
+            "lower_two_rows_unobscured": {
+              "u_px": [
+                [
+                  122,
+                  156
+                ],
+                [
+                  236,
+                  256
+                ],
+                [
+                  267,
+                  309
+                ],
+                [
+                  320,
+                  340
+                ],
+                [
+                  392,
+                  421
+                ],
+                [
+                  431,
+                  460
+                ],
+                [
+                  484,
+                  512
+                ],
+                [
+                  722,
+                  751
+                ],
+                [
+                  776,
+                  805
+                ],
+                [
+                  815,
+                  844
+                ],
+                [
+                  896,
+                  917
+                ],
+                [
+                  928,
+                  969
+                ],
+                [
+                  981,
+                  1000
+                ]
+              ],
+              "x_m": [
+                [
+                  -3.27,
+                  -1.66
+                ],
+                [
+                  2.13,
+                  3.08
+                ],
+                [
+                  3.6,
+                  5.59
+                ],
+                [
+                  6.11,
+                  7.06
+                ],
+                [
+                  9.52,
+                  10.89
+                ],
+                [
+                  11.37,
+                  12.74
+                ],
+                [
+                  13.88,
+                  15.2
+                ],
+                [
+                  25.15,
+                  26.52
+                ],
+                [
+                  27.7,
+                  29.08
+                ],
+                [
+                  29.55,
+                  30.92
+                ],
+                [
+                  33.39,
+                  34.38
+                ],
+                [
+                  34.9,
+                  36.84
+                ],
+                [
+                  37.41,
+                  38.31
+                ]
+              ],
+              "v_px": [
+                [
+                  370,
+                  319
+                ],
+                [
+                  275,
+                  230
+                ]
+              ],
+              "z_m": [
+                [
+                  1.94,
+                  4.36
+                ],
+                [
+                  6.44,
+                  8.57
+                ]
+              ],
+              "note": "各窗组外框，复合格窗不按扇计；首列仅二层完整可见，一层左侧外框x122–156局部。近柱处为可读边界，不填柱后未知区。"
+            },
+            "upper_central_clear": {
+              "u_px": [
+                [
+                  526,
+                  553
+                ],
+                [
+                  583,
+                  611
+                ],
+                [
+                  623,
+                  651
+                ],
+                [
+                  684,
+                  710
+                ]
+              ],
+              "x_m": [
+                [
+                  15.86,
+                  17.14
+                ],
+                [
+                  18.56,
+                  19.89
+                ],
+                [
+                  20.46,
+                  21.78
+                ],
+                [
+                  23.35,
+                  24.58
+                ]
+              ],
+              "v_px": [
+                [
+                  275,
+                  230
+                ]
+              ],
+              "z_m": [
+                [
+                  6.44,
+                  8.57
+                ]
+              ],
+              "note": "柱间可见二层窗段。"
+            },
+            "third_row": {
+              "u_px": [
+                [
+                  236,
+                  256
+                ],
+                [
+                  267,
+                  309
+                ],
+                [
+                  320,
+                  340
+                ],
+                [
+                  392,
+                  421
+                ],
+                [
+                  431,
+                  460
+                ],
+                [
+                  484,
+                  512
+                ],
+                [
+                  524,
+                  553
+                ],
+                [
+                  583,
+                  611
+                ],
+                [
+                  623,
+                  651
+                ],
+                [
+                  683,
+                  711
+                ],
+                [
+                  723,
+                  751
+                ],
+                [
+                  776,
+                  805
+                ],
+                [
+                  816,
+                  844
+                ],
+                [
+                  897,
+                  917
+                ],
+                [
+                  928,
+                  969
+                ],
+                [
+                  981,
+                  1000
+                ]
+              ],
+              "x_m": [
+                [
+                  2.13,
+                  3.08
+                ],
+                [
+                  3.6,
+                  5.59
+                ],
+                [
+                  6.11,
+                  7.06
+                ],
+                [
+                  9.52,
+                  10.89
+                ],
+                [
+                  11.37,
+                  12.74
+                ],
+                [
+                  13.88,
+                  15.2
+                ],
+                [
+                  15.77,
+                  17.14
+                ],
+                [
+                  18.56,
+                  19.89
+                ],
+                [
+                  20.46,
+                  21.78
+                ],
+                [
+                  23.3,
+                  24.63
+                ],
+                [
+                  25.19,
+                  26.52
+                ],
+                [
+                  27.7,
+                  29.08
+                ],
+                [
+                  29.6,
+                  30.92
+                ],
+                [
+                  33.43,
+                  34.38
+                ],
+                [
+                  34.9,
+                  36.84
+                ],
+                [
+                  37.41,
+                  38.31
+                ]
+              ],
+              "v_px": [
+                192,
+                149
+              ],
+              "z_m": [
+                10.37,
+                12.41
+              ]
+            },
+            "rooftop_projection": {
+              "u_px": [
+                [
+                  252,
+                  518
+                ],
+                [
+                  718,
+                  864
+                ]
+              ],
+              "x_m": [
+                [
+                  2.89,
+                  15.49
+                ],
+                [
+                  24.96,
+                  31.87
+                ]
+              ],
+              "v_px": [
+                [
+                  104,
+                  66
+                ],
+                [
+                  104,
+                  60
+                ]
+              ],
+              "z_m": [
+                [
+                  14.54,
+                  16.34
+                ],
+                [
+                  14.54,
+                  16.62
+                ]
+              ],
+              "note": "左框为两间前后错开的合投影，并非单个长方盒；房底低于栏板上沿，未知。"
+            }
+          },
+          "spans_check": [
+            {
+              "source_id": "north",
+              "uv_px": [
+                [
+                  1502,
+                  1127
+                ],
+                [
+                  1518,
+                  935
+                ]
+              ],
+              "length_px": 192.67,
+              "length_m": 40.14,
+              "compared_osm_length_m": 40.25,
+              "difference_m": -0.11,
+              "locator": "西侧屋面两端，不含南附翼"
+            },
+            {
+              "source_id": "north",
+              "uv_px": [
+                [
+                  1502,
+                  1127
+                ],
+                [
+                  1616,
+                  1139
+                ]
+              ],
+              "length_px": 114.63,
+              "length_m": 23.88,
+              "compared_osm_length_m": 23.97,
+              "difference_m": -0.09,
+              "locator": "南端屋面横宽"
+            }
+          ],
+          "break_check": {
+            "u_px": [
+              381,
+              852
+            ],
+            "x_m": [
+              9.0,
+              31.3
+            ],
+            "osm_x_m": [
+              8.23,
+              31.87
+            ],
+            "offset_m": [
+              0.77,
+              -0.57
+            ],
+            "note": "翼柱附近转折。按地图折线落墙，以图面定位开间；附翼图投影宽5.35 m，地图伸出4.6 m，不按图面扩大地基。"
+          },
+          "detail_check": {
+            "control_source_px": [
+              [
+                744,
+                218
+              ],
+              [
+                884,
+                202
+              ],
+              [
+                746,
+                507
+              ],
+              [
+                890,
+                510
+              ]
+            ],
+            "control_target": [
+              [
+                896,
+                149
+              ],
+              [
+                1000,
+                149
+              ],
+              [
+                896,
+                370
+              ],
+              [
+                1000,
+                370
+              ]
+            ],
+            "holdout_source_px": [
+              [
+                746,
+                326
+              ],
+              [
+                889,
+                316
+              ],
+              [
+                749,
+                384
+              ],
+              [
+                888,
+                380
+              ],
+              [
+                788,
+                437
+              ],
+              [
+                842,
+                437
+              ]
+            ],
+            "holdout_target": [
+              [
+                896,
+                229
+              ],
+              [
+                1000,
+                229
+              ],
+              [
+                896,
+                275
+              ],
+              [
+                1000,
+                275
+              ],
+              [
+                928,
+                319
+              ],
+              [
+                968,
+                319
+              ]
+            ],
+            "target_units": "architect3 u,v",
+            "holdout_residuals": [
+              4.09,
+              3.84,
+              3.85,
+              3.22,
+              1.17,
+              0.78
+            ],
+            "rms": 3.13,
+            "source_id": "north-architect2",
+            "rms_m_on_target": 0.148,
+            "features": "北凸翼三、首层窗组外角控制；依次二层左右上角、下角、首层中组上角。"
+          },
+          "uncertainty": {
+            "pick_px": 2,
+            "scale_sensitivity": "三层墙取值±3px，南附翼若纳入则45.10/963，比40.25/850小约1%；未印比例，纵横比不能外部标定。",
+            "detail_m": "角点偏差约0.2，转角横向约0.8；檐顶量级±0.5，不包含OSM整体定位偏差。"
+          }
+        }
+      },
+      "roof": {
+        "source_id": "north",
+        "direction_uv_px": [
+          [
+            1616,
+            1139
+          ],
+          [
+            1632,
+            946
+          ]
+        ],
+        "origin_uv_px": [
+          1616,
+          1139
+        ],
+        "formula": "D=unit(p1-p0), T=(D.v,-D.u); [x,d]=[(uv-p0)·D,(uv-p0)·T]/4.8. Orient along front left→right, d positive into building. Roof-local only, overhang and satellite parallax not removed.",
+        "traces": {
+          "south_front": {
+            "uv_px": [
+              [
+                1538,
+                1121
+              ],
+              [
+                1568,
+                1123
+              ],
+              [
+                1571,
+                1090
+              ],
+              [
+                1541,
+                1087
+              ]
+            ],
+            "xd_m": [
+              [
+                2.39,
+                16.5
+              ],
+              [
+                2.5,
+                10.24
+              ],
+              [
+                9.4,
+                10.19
+              ],
+              [
+                9.51,
+                16.47
+              ]
+            ]
+          },
+          "south_back": {
+            "uv_px": [
+              [
+                1518,
+                1081
+              ],
+              [
+                1550,
+                1080
+              ],
+              [
+                1556,
+                1050
+              ],
+              [
+                1520,
+                1045
+              ]
+            ],
+            "xd_m": [
+              [
+                10.36,
+                21.35
+              ],
+              [
+                11.11,
+                14.72
+              ],
+              [
+                17.45,
+                13.99
+              ],
+              [
+                17.86,
+                21.55
+              ]
+            ]
+          },
+          "north_back": {
+            "uv_px": [
+              [
+                1531,
+                1005
+              ],
+              [
+                1561,
+                1011
+              ],
+              [
+                1564,
+                977
+              ],
+              [
+                1534,
+                972
+              ]
+            ],
+            "xd_m": [
+              [
+                26.36,
+                19.95
+              ],
+              [
+                25.63,
+                13.62
+              ],
+              [
+                32.74,
+                13.58
+              ],
+              [
+                33.26,
+                19.9
+              ]
+            ]
+          },
+          "low_terrace": {
+            "uv_px": [
+              [
+                1538,
+                1154
+              ],
+              [
+                1577,
+                1158
+              ],
+              [
+                1580,
+                1136
+              ],
+              [
+                1540,
+                1131
+              ]
+            ],
+            "xd_m": [
+              [
+                -4.46,
+                15.94
+              ],
+              [
+                -4.62,
+                7.77
+              ],
+              [
+                0.0,
+                7.53
+              ],
+              [
+                0.35,
+                15.92
+              ]
+            ]
+          }
+        },
+        "uncertainty": "主面平顶。卫星片上三处房顶边缘混合遮挡、阴影和檐缘，南侧两房交角重叠；单点约±5px即±1.04m，不能用投影顶边当落墙边。天台房前缘以航拍檐下落点另核。",
+        "aerial": {
+          "source_id": "north-yun3",
+          "control_uv_px": [
+            [
+              337,
+              454
+            ],
+            [
+              530,
+              360
+            ],
+            [
+              456,
+              305
+            ],
+            [
+              270,
+              383
+            ]
+          ],
+          "control_node_ids": [
+            3220368533,
+            3220368528,
+            3220368527,
+            3220368538
+          ],
+          "control_xd_m": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              40.25321,
+              0.0
+            ],
+            [
+              39.97703,
+              23.73722
+            ],
+            [
+              -0.32929,
+              23.96701
+            ]
+          ],
+          "matrix_uv_to_xd": [
+            [
+              0.301197266,
+              -0.274196958,
+              22.981940458
+            ],
+            [
+              -0.243631643,
+              -0.500222416,
+              309.20484054
+            ],
+            [
+              -3.1332e-05,
+              0.003058475,
+              1.0
+            ]
+          ],
+          "holdout_uv_px": [
+            [
+              382,
+              433
+            ],
+            [
+              375,
+              426
+            ],
+            [
+              488,
+              372
+            ],
+            [
+              494,
+              377
+            ],
+            [
+              314,
+              365
+            ],
+            [
+              421,
+              319
+            ]
+          ],
+          "holdout_node_ids": [
+            3220368532,
+            3220368531,
+            3220368530,
+            3220368529,
+            3220368539,
+            3220368553
+          ],
+          "holdout_osm_xd_m": [
+            [
+              8.23,
+              0.04
+            ],
+            [
+              8.27,
+              2.45
+            ],
+            [
+              31.87,
+              2.34
+            ],
+            [
+              31.87,
+              -0.04
+            ],
+            [
+              8.25,
+              23.81
+            ],
+            [
+              31.38,
+              23.72
+            ]
+          ],
+          "holdout_m": [
+            0.27,
+            0.39,
+            0.38,
+            0.21,
+            0.05,
+            0.46
+          ],
+          "rms_m": 0.32,
+          "front_base_segments_uv_px": [
+            [
+              321,
+              422
+            ],
+            [
+              356,
+              407
+            ],
+            [
+              341,
+              402
+            ],
+            [
+              373,
+              388
+            ],
+            [
+              421,
+              359
+            ],
+            [
+              451,
+              346
+            ]
+          ],
+          "front_base_segments_xd_m": [
+            [
+              1.73,
+              8.73
+            ],
+            [
+              8.33,
+              8.45
+            ],
+            [
+              6.97,
+              11.28
+            ],
+            [
+              13.31,
+              11.15
+            ],
+            [
+              24.63,
+              12.98
+            ],
+            [
+              31.29,
+              12.84
+            ]
+          ],
+          "note": "仅在主屋面平面作单应映射，用三层屋顶外转角配准；前后翼折点留出。每相邻两点为一房近檐下可见底边端点，南前、南后、北后。±3px选点约0.6–1.0m，屋面边沿高差另有偏差，不能用屋顶抬高线反求深度。"
+        }
+      }
+    },
+    "north-building": {
+      "source_ids": [
+        "osm-map",
+        "north",
+        "north-architect",
+        "north-architect8",
+        "north-architect9",
+        "north-yun7",
+        "north-sina33",
+        "history-14"
+      ],
+      "orientation_evidence": "沿北界长轴，南向偏西外廊；住建图8朝东看至伯苓楼端，津云图7反看向西侧红墙，与地图北侧边界及南侧道路位置相符。",
+      "unknown": "背面及屋面剖面、廊深、每一扇后墙门窗和北侧附属空间。不可把伯苓楼坡顶投给北楼。",
+      "facades": {
+        "south": {
+          "way": 682064893,
+          "nodes": [
+            6387322255,
+            6387322256
+          ],
+          "origin_EN_m": [
+            -74.0314,
+            81.6306
+          ],
+          "end_EN_m": [
+            -7.7228,
+            63.8181
+          ],
+          "x_unit_EN": [
+            0.965761,
+            -0.259432
+          ],
+          "normal_out_EN": [
+            -0.259432,
+            -0.965761
+          ],
+          "normal_azimuth_deg": 195.04,
+          "span_m": 68.6594,
+          "source_id": "north-architect9",
+          "method": "illustration",
+          "baseline_u_px": [
+            10,
+            1067
+          ],
+          "v0_px": 253,
+          "datum": "图下黑色地线顶",
+          "m_per_px": 0.0649569,
+          "locator": "两端外墙，檐线不取外挑。",
+          "features": {
+            "axes": {
+              "u_px": [
+                36.58,
+                80.17,
+                123.75,
+                167.34,
+                210.93,
+                254.51,
+                298.1,
+                341.69,
+                385.27,
+                428.86,
+                472.45,
+                516.03,
+                559.62,
+                603.21,
+                646.79,
+                690.38,
+                733.97,
+                777.56,
+                821.14,
+                864.73,
+                908.32,
+                951.9,
+                995.49,
+                1039.08
+              ],
+              "x_m": [
+                1.73,
+                4.56,
+                7.39,
+                10.22,
+                13.05,
+                15.88,
+                18.71,
+                21.55,
+                24.38,
+                27.21,
+                30.04,
+                32.87,
+                35.7,
+                38.53,
+                41.36,
+                44.2,
+                47.03,
+                49.86,
+                52.69,
+                55.52,
+                58.35,
+                61.18,
+                64.01,
+                66.85
+              ],
+              "lower_crowns_u_px": [
+                36.8,
+                79.9,
+                124.1,
+                167.2,
+                210.5,
+                254.3,
+                298.4,
+                342.1,
+                385.4,
+                428.6,
+                472.2,
+                516.0,
+                559.6,
+                603.3,
+                646.5,
+                690.7,
+                733.9,
+                777.8,
+                820.7,
+                864.5,
+                909.0,
+                952.2,
+                995.3,
+                1038.7
+              ],
+              "upper_crowns_u_px": [
+                36.8,
+                81.3,
+                124.3,
+                168.0,
+                211.1,
+                254.5,
+                298.2,
+                341.6,
+                385.9,
+                429.8,
+                473.0,
+                516.9,
+                560.4,
+                603.0,
+                646.7,
+                690.6,
+                734.4,
+                777.9,
+                822.0,
+                864.6,
+                908.4,
+                951.6,
+                995.0,
+                1038.6
+              ],
+              "formula": "在图9灰度(y=189:194;122:128)作列均值；i=0..23，以j=floor(36.5+43.65*i)为心±20px，权重max(局部85百分位−列均值,0)取质心。下层一元最小二乘拟合等距轴，以上层独立核轴；不用水印区推断后墙。",
+              "pitch_px": 43.587,
+              "pitch_m": 2.831,
+              "fit_rms_px": 0.3,
+              "upper_rms_px": 0.53
+            },
+            "arcade": {
+              "u_px": [
+                [
+                  20,
+                  53
+                ],
+                [
+                  64,
+                  97
+                ],
+                [
+                  107,
+                  141
+                ]
+              ],
+              "x_m": [
+                [
+                  0.65,
+                  2.79
+                ],
+                [
+                  3.51,
+                  5.65
+                ],
+                [
+                  6.3,
+                  8.51
+                ]
+              ],
+              "v_px": [
+                243,
+                207,
+                190,
+                187
+              ],
+              "z_m": [
+                0.65,
+                2.99,
+                4.09,
+                4.29
+              ],
+              "labels": [
+                "廊地面",
+                "起拱",
+                "净拱顶",
+                "拱圈顶"
+              ],
+              "clear_width_px": [
+                33,
+                33,
+                34
+              ],
+              "clear_width_m": [
+                2.14,
+                2.14,
+                2.21
+              ],
+              "note": "首三间抽样净宽；下层通廊，前面不能填窗。"
+            },
+            "upper_arch": {
+              "u_px": [
+                [
+                  21,
+                  53
+                ],
+                [
+                  64,
+                  97
+                ],
+                [
+                  108,
+                  141
+                ]
+              ],
+              "x_m": [
+                [
+                  0.71,
+                  2.79
+                ],
+                [
+                  3.51,
+                  5.65
+                ],
+                [
+                  6.37,
+                  8.51
+                ]
+              ],
+              "v_px": [
+                165,
+                143,
+                126,
+                122
+              ],
+              "z_m": [
+                5.72,
+                7.15,
+                8.25,
+                8.51
+              ],
+              "labels": [
+                "窗台",
+                "起拱横枋",
+                "净拱顶",
+                "拱圈顶"
+              ],
+              "note": "放射状上亮，下部深色格扇。"
+            },
+            "piers": {
+              "u_px": [
+                [
+                  54,
+                  63
+                ],
+                [
+                  98,
+                  107
+                ],
+                [
+                  142,
+                  150
+                ]
+              ],
+              "x_m": [
+                [
+                  2.86,
+                  3.44
+                ],
+                [
+                  5.72,
+                  6.3
+                ],
+                [
+                  8.57,
+                  9.09
+                ]
+              ],
+              "v_px": [
+                243,
+                238,
+                214,
+                207
+              ],
+              "z_m": [
+                0.65,
+                0.97,
+                2.53,
+                2.99
+              ],
+              "note": "方墩柱身，脚与挑头另记高程。"
+            },
+            "belt": {
+              "v_px": [
+                253,
+                243,
+                181,
+                178,
+                175,
+                169,
+                165,
+                116,
+                112,
+                102,
+                97
+              ],
+              "z_m": [
+                0.0,
+                0.65,
+                4.68,
+                4.87,
+                5.07,
+                5.46,
+                5.72,
+                8.9,
+                9.16,
+                9.81,
+                10.13
+              ],
+              "labels": [
+                "地线",
+                "廊台顶",
+                "腰线下",
+                "腰线上",
+                "窗下凹格底",
+                "凹格顶",
+                "窗台",
+                "檐带下",
+                "檐带上",
+                "压顶下",
+                "压顶上"
+              ]
+            }
+          },
+          "detail_check": {
+            "control_source_px": [
+              [
+                367,
+                384
+              ],
+              [
+                772,
+                403
+              ],
+              [
+                367,
+                164
+              ],
+              [
+                772,
+                285
+              ]
+            ],
+            "control_target": [
+              [
+                0,
+                207
+              ],
+              [
+                174.4,
+                207
+              ],
+              [
+                0,
+                165
+              ],
+              [
+                174.4,
+                165
+              ]
+            ],
+            "holdout_source_px": [
+              [
+                526,
+                390
+              ],
+              [
+                636,
+                396
+              ],
+              [
+                712,
+                400
+              ],
+              [
+                447,
+                280
+              ],
+              [
+                581,
+                308
+              ],
+              [
+                673,
+                330
+              ],
+              [
+                741,
+                342
+              ],
+              [
+                371,
+                558
+              ],
+              [
+                774,
+                490
+              ]
+            ],
+            "holdout_target": [
+              [
+                43.6,
+                207
+              ],
+              [
+                87.2,
+                207
+              ],
+              [
+                130.8,
+                207
+              ],
+              [
+                21.8,
+                188
+              ],
+              [
+                65.4,
+                188
+              ],
+              [
+                109,
+                188
+              ],
+              [
+                152.6,
+                188
+              ],
+              [
+                0,
+                243
+              ],
+              [
+                174.4,
+                243
+              ]
+            ],
+            "target_units": "architect9 local u,v (u=0 at control pier)",
+            "holdout_residuals": [
+              1.34,
+              2.58,
+              0.9,
+              3.93,
+              2.76,
+              1.11,
+              1.78,
+              2.82,
+              5.19
+            ],
+            "rms": 2.82,
+            "source_id": "north-architect8",
+            "rms_m_on_target": 0.183,
+            "features": "图8连续四跨：以左、右柱帽和上层窗台延长线为控制，查中间柱帽、四拱环最高处、两端柱脚（末一处绿篱遮挡），仅验证局部节奏。"
+          },
+          "uncertainty": {
+            "pick_px": 2,
+            "details_m": "约0.13选边；实拍留出点偏差另见detail_check。按首3间33–34px，净宽2.14–2.21m。",
+            "height_m": "仅绘图比例，图上边、基线各±2px合计±0.26m，另有OSM长度误差和表现图未标轴比，不能当竣工测量。"
+          },
+          "map_control": {
+            "opposite_edge_m": 68.67,
+            "note": "同图反面复核，非独立实测；卫星深色长条树荫遮挡无足够端角，不作独立标尺。"
+          }
+        }
+      }
+    },
+    "north-ruiting": {
+      "source_ids": [
+        "osm-map",
+        "north",
+        "north-architect",
+        "north-architect6",
+        "north-architect7",
+        "north-yun6",
+        "north-yun3",
+        "north-sina34"
+      ],
+      "orientation_evidence": "津云图3[540,147]–[727,291]近端东偏南面清楚见三间门和独立雨篷，中间前凸。W682064891东端6.20+19.03+6.09m，西端收窄为26.59m。图7五拱端对应津云图6，不能置换。",
+      "unknown": "两端室外地坪差、雨篷挑深、横断坡率、侧廊通行、舞台后构造和屋面设备。",
+      "facades": {
+        "west": {
+          "way": 682064891,
+          "nodes": [
+            6387322214,
+            6387322225
+          ],
+          "origin_EN_m": [
+            -66.2953,
+            67.1403
+          ],
+          "end_EN_m": [
+            -73.4398,
+            41.5256
+          ],
+          "x_unit_EN": [
+            -0.268668,
+            -0.963233
+          ],
+          "normal_out_EN": [
+            -0.963233,
+            0.268668
+          ],
+          "normal_azimuth_deg": 285.58,
+          "span_m": 26.5924,
+          "source_id": "north-architect7",
+          "method": "drawing",
+          "baseline_u_px": [
+            121,
+            952
+          ],
+          "v0_px": 495,
+          "datum": "图中西端地坪",
+          "m_per_px": 0.0320005,
+          "locator": "近乎全宽的五拱端，西端向东看，左北右南。",
+          "features": {
+            "parapet": {
+              "uv_px": [
+                [
+                  125,
+                  122
+                ],
+                [
+                  125,
+                  86
+                ],
+                [
+                  136,
+                  86
+                ],
+                [
+                  136,
+                  98
+                ],
+                [
+                  319,
+                  98
+                ],
+                [
+                  319,
+                  89
+                ],
+                [
+                  324,
+                  89
+                ],
+                [
+                  324,
+                  58
+                ],
+                [
+                  335,
+                  58
+                ],
+                [
+                  335,
+                  63
+                ],
+                [
+                  738,
+                  63
+                ],
+                [
+                  738,
+                  58
+                ],
+                [
+                  750,
+                  58
+                ],
+                [
+                  750,
+                  89
+                ],
+                [
+                  755,
+                  89
+                ],
+                [
+                  755,
+                  98
+                ],
+                [
+                  938,
+                  98
+                ],
+                [
+                  938,
+                  86
+                ],
+                [
+                  949,
+                  86
+                ],
+                [
+                  949,
+                  122
+                ]
+              ],
+              "xz_m": [
+                [
+                  0.13,
+                  11.94
+                ],
+                [
+                  0.13,
+                  13.09
+                ],
+                [
+                  0.48,
+                  13.09
+                ],
+                [
+                  0.48,
+                  12.7
+                ],
+                [
+                  6.34,
+                  12.7
+                ],
+                [
+                  6.34,
+                  12.99
+                ],
+                [
+                  6.5,
+                  12.99
+                ],
+                [
+                  6.5,
+                  13.98
+                ],
+                [
+                  6.85,
+                  13.98
+                ],
+                [
+                  6.85,
+                  13.82
+                ],
+                [
+                  19.74,
+                  13.82
+                ],
+                [
+                  19.74,
+                  13.98
+                ],
+                [
+                  20.13,
+                  13.98
+                ],
+                [
+                  20.13,
+                  12.99
+                ],
+                [
+                  20.29,
+                  12.99
+                ],
+                [
+                  20.29,
+                  12.7
+                ],
+                [
+                  26.14,
+                  12.7
+                ],
+                [
+                  26.14,
+                  13.09
+                ],
+                [
+                  26.5,
+                  13.09
+                ],
+                [
+                  26.5,
+                  11.94
+                ]
+              ],
+              "note": "端墙上缘，不据此拉满纵深。"
+            },
+            "relief": {
+              "u_px": [
+                121,
+                139,
+                174,
+                336,
+                736,
+                900,
+                935,
+                952
+              ],
+              "x_m": [
+                0.0,
+                0.58,
+                1.7,
+                6.88,
+                19.68,
+                24.93,
+                26.05,
+                26.59
+              ],
+              "v_px": [
+                449,
+                354,
+                333,
+                205,
+                176,
+                151,
+                122
+              ],
+              "z_m": [
+                1.47,
+                4.51,
+                5.18,
+                9.28,
+                10.21,
+                11.01,
+                11.94
+              ],
+              "note": "墙段与凹面可见分界；非承重柱表。"
+            },
+            "arched_surrounds": {
+              "u_px": [
+                [
+                  342,
+                  405
+                ],
+                [
+                  424,
+                  487
+                ],
+                [
+                  505,
+                  568
+                ],
+                [
+                  587,
+                  650
+                ],
+                [
+                  668,
+                  731
+                ]
+              ],
+              "x_m": [
+                [
+                  7.07,
+                  9.09
+                ],
+                [
+                  9.7,
+                  11.71
+                ],
+                [
+                  12.29,
+                  14.3
+                ],
+                [
+                  14.91,
+                  16.93
+                ],
+                [
+                  17.5,
+                  19.52
+                ]
+              ],
+              "v_px": [
+                449,
+                395,
+                362
+              ],
+              "z_m": [
+                1.47,
+                3.2,
+                4.26
+              ],
+              "labels": [
+                "窗下基线",
+                "环起拱",
+                "环冠"
+              ],
+              "note": "中央为门，底边另见arched_lights。"
+            },
+            "arched_lights": {
+              "u_px": [
+                [
+                  353,
+                  393
+                ],
+                [
+                  435,
+                  475
+                ],
+                [
+                  517,
+                  556
+                ],
+                [
+                  598,
+                  638
+                ],
+                [
+                  680,
+                  720
+                ]
+              ],
+              "x_m": [
+                [
+                  7.42,
+                  8.7
+                ],
+                [
+                  10.05,
+                  11.33
+                ],
+                [
+                  12.67,
+                  13.92
+                ],
+                [
+                  15.26,
+                  16.54
+                ],
+                [
+                  17.89,
+                  19.17
+                ]
+              ],
+              "v_px": [
+                461,
+                449,
+                398,
+                368
+              ],
+              "z_m": [
+                1.09,
+                1.47,
+                3.1,
+                4.06
+              ],
+              "labels": [
+                "中门槛",
+                "两侧窗台",
+                "横枋",
+                "内拱冠"
+              ],
+              "note": "木框边线，门槛转折和细窗格较淡。津云图6门框红色、两边各二窗。"
+            },
+            "rear_stair": {
+              "u_px": [
+                493,
+                503,
+                569,
+                572
+              ],
+              "x_m": [
+                11.9,
+                12.22,
+                14.34,
+                14.43
+              ],
+              "v_px": [
+                495,
+                487,
+                481,
+                475,
+                468,
+                461
+              ],
+              "z_m": [
+                0.0,
+                0.26,
+                0.45,
+                0.64,
+                0.86,
+                1.09
+              ],
+              "note": "图面简化；津云照片有更多级差。不可将线数直接作为台阶数量。"
+            },
+            "lower_sides": {
+              "u_px": [
+                [
+                  240,
+                  270
+                ],
+                [
+                  802,
+                  833
+                ]
+              ],
+              "x_m": [
+                [
+                  3.81,
+                  4.77
+                ],
+                [
+                  21.79,
+                  22.78
+                ]
+              ],
+              "v_px": [
+                449,
+                384
+              ],
+              "z_m": [
+                1.47,
+                3.55
+              ]
+            },
+            "middle": {
+              "u_px": [
+                [
+                  240,
+                  270
+                ],
+                [
+                  359,
+                  390
+                ],
+                [
+                  439,
+                  470
+                ],
+                [
+                  521,
+                  552
+                ],
+                [
+                  603,
+                  634
+                ],
+                [
+                  686,
+                  716
+                ],
+                [
+                  802,
+                  833
+                ]
+              ],
+              "x_m": [
+                [
+                  3.81,
+                  4.77
+                ],
+                [
+                  7.62,
+                  8.61
+                ],
+                [
+                  10.18,
+                  11.17
+                ],
+                [
+                  12.8,
+                  13.79
+                ],
+                [
+                  15.42,
+                  16.42
+                ],
+                [
+                  18.08,
+                  19.04
+                ],
+                [
+                  21.79,
+                  22.78
+                ]
+              ],
+              "v_px": [
+                333,
+                270
+              ],
+              "z_m": [
+                5.18,
+                7.2
+              ]
+            },
+            "upper": {
+              "u_px": [
+                [
+                  243,
+                  267
+                ],
+                [
+                  362,
+                  386
+                ],
+                [
+                  443,
+                  467
+                ],
+                [
+                  525,
+                  549
+                ],
+                [
+                  607,
+                  631
+                ],
+                [
+                  689,
+                  713
+                ],
+                [
+                  806,
+                  830
+                ]
+              ],
+              "x_m": [
+                [
+                  3.9,
+                  4.67
+                ],
+                [
+                  7.71,
+                  8.48
+                ],
+                [
+                  10.3,
+                  11.07
+                ],
+                [
+                  12.93,
+                  13.7
+                ],
+                [
+                  15.55,
+                  16.32
+                ],
+                [
+                  18.18,
+                  18.94
+                ],
+                [
+                  21.92,
+                  22.69
+                ]
+              ],
+              "v_px": [
+                240,
+                205
+              ],
+              "z_m": [
+                8.16,
+                9.28
+              ]
+            }
+          },
+          "detail_check": {
+            "control_source_px": [
+              [
+                196,
+                488
+              ],
+              [
+                811,
+                488
+              ],
+              [
+                266,
+                118
+              ],
+              [
+                738,
+                118
+              ]
+            ],
+            "control_target": [
+              [
+                373,
+                449
+              ],
+              [
+                700,
+                449
+              ],
+              [
+                373,
+                205
+              ],
+              [
+                700,
+                205
+              ]
+            ],
+            "holdout_source_px": [
+              [
+                503,
+                353
+              ],
+              [
+                503,
+                518
+              ],
+              [
+                236,
+                286
+              ],
+              [
+                764,
+                286
+              ],
+              [
+                502,
+                286
+              ],
+              [
+                648,
+                353
+              ],
+              [
+                357,
+                353
+              ]
+            ],
+            "holdout_target": [
+              [
+                536,
+                366
+              ],
+              [
+                536,
+                461
+              ],
+              [
+                373,
+                333
+              ],
+              [
+                700,
+                333
+              ],
+              [
+                536,
+                333
+              ],
+              [
+                618,
+                366
+              ],
+              [
+                455,
+                366
+              ]
+            ],
+            "target_units": "north-architect7 u,v",
+            "holdout_residuals": [
+              8.36,
+              2.91,
+              1.55,
+              4.49,
+              1.11,
+              8.79,
+              8.97
+            ],
+            "rms": 6.09,
+            "source_id": "north-yun6",
+            "rms_m_on_target": 0.195,
+            "features": "西端最外两拱窗台中心、最上排五窗的两端窗顶心控制；留出中门冠与槛，次排左、中、右窗台和两内侧拱顶。"
+          },
+          "spans_check": [
+            {
+              "source_id": "north",
+              "uv_px": [
+                [
+                  1350,
+                  643
+                ],
+                [
+                  1383,
+                  522
+                ]
+              ],
+              "length_px": 125.42,
+              "length_m": 26.13,
+              "compared_osm_length_m": 26.59,
+              "difference_m": -0.46,
+              "locator": "西南及西北端白色屋顶线"
+            }
+          ],
+          "uncertainty": {
+            "pick_px": 3,
+            "detail_m": "像素读数约0.10，实拍检查最大约0.29；西端独立屋面宽差传播至最高点约0.25，未计轴比误差。"
+          }
+        },
+        "east_center": {
+          "way": 682064891,
+          "nodes": [
+            6387322220,
+            6387322219
+          ],
+          "origin_EN_m": [
+            -32.3531,
+            33.8545
+          ],
+          "end_EN_m": [
+            -27.2352,
+            52.1857
+          ],
+          "x_unit_EN": [
+            0.268908,
+            0.963166
+          ],
+          "normal_out_EN": [
+            0.963166,
+            -0.268908
+          ],
+          "normal_azimuth_deg": 105.6,
+          "span_m": 19.0322,
+          "source_id": "north-architect6",
+          "method": "front",
+          "baseline_u_px": [
+            146,
+            942
+          ],
+          "v0_px": 706,
+          "datum": "东端门廊落地处的平台，不是前路面",
+          "m_per_px": 0.0239098,
+          "locator": "仅中部浅凸三门段，门柱脚和雨篷不在同一平面。屋顶左右外角148、937，平台两侧146、944。",
+          "features": {
+            "doors": {
+              "u_px": [
+                [
+                  257,
+                  346
+                ],
+                [
+                  502,
+                  590
+                ],
+                [
+                  745,
+                  826
+                ]
+              ],
+              "x_m": [
+                [
+                  2.65,
+                  4.78
+                ],
+                [
+                  8.51,
+                  10.62
+                ],
+                [
+                  14.32,
+                  16.26
+                ]
+              ],
+              "v_px": [
+                699,
+                556
+              ],
+              "z_m": [
+                0.17,
+                3.59
+              ],
+              "note": "暗门洞两侧墙内缘；檐影遮门楣，记录可见暗部高度，不作门扇加工尺寸。"
+            },
+            "canopy": {
+              "u_px": [
+                [
+                  231,
+                  362
+                ],
+                [
+                  481,
+                  612
+                ],
+                [
+                  728,
+                  859
+                ]
+              ],
+              "x_m": [
+                [
+                  2.03,
+                  5.16
+                ],
+                [
+                  8.01,
+                  11.14
+                ],
+                [
+                  13.92,
+                  17.05
+                ]
+              ],
+              "v_px": [
+                556,
+                543,
+                521,
+                508
+              ],
+              "z_m": [
+                3.59,
+                3.9,
+                4.42,
+                4.73
+              ],
+              "labels": [
+                "板底",
+                "板顶",
+                "边饰",
+                "浮雕高点"
+              ],
+              "note": "投影包含前挑透视，中央均有凸起。"
+            },
+            "lights": {
+              "u_px": [
+                [
+                  265,
+                  335
+                ],
+                [
+                  510,
+                  580
+                ],
+                [
+                  752,
+                  821
+                ]
+              ],
+              "x_m": [
+                [
+                  2.85,
+                  4.52
+                ],
+                [
+                  8.7,
+                  10.38
+                ],
+                [
+                  14.49,
+                  16.14
+                ]
+              ],
+              "v_px": [
+                333,
+                271
+              ],
+              "z_m": [
+                8.92,
+                10.4
+              ]
+            },
+            "relief": {
+              "u_px": [
+                [
+                  164,
+                  182
+                ],
+                [
+                  413,
+                  431
+                ],
+                [
+                  663,
+                  681
+                ],
+                [
+                  907,
+                  925
+                ]
+              ],
+              "x_m": [
+                [
+                  0.43,
+                  0.86
+                ],
+                [
+                  6.38,
+                  6.81
+                ],
+                [
+                  12.36,
+                  12.79
+                ],
+                [
+                  18.2,
+                  18.63
+                ]
+              ],
+              "v_px": [
+                258,
+                247,
+                237,
+                224
+              ],
+              "z_m": [
+                10.71,
+                10.97,
+                11.21,
+                11.52
+              ]
+            },
+            "bays": {
+              "u_px": [
+                206,
+                218,
+                243,
+                452,
+                463,
+                488,
+                698,
+                710,
+                734,
+                845,
+                883
+              ],
+              "x_m": [
+                1.43,
+                1.72,
+                2.32,
+                7.32,
+                7.58,
+                8.18,
+                13.2,
+                13.49,
+                14.06,
+                16.71,
+                17.62
+              ],
+              "v_px": [
+                706,
+                661,
+                333,
+                258,
+                217,
+                185,
+                139
+              ],
+              "z_m": [
+                0.0,
+                1.08,
+                8.92,
+                10.71,
+                11.69,
+                12.46,
+                13.56
+              ],
+              "note": "可见竖向台阶线和横带，不代表进深。"
+            },
+            "side_parapet_projection": {
+              "v_px": [
+                159
+              ],
+              "z_m": [
+                13.08
+              ],
+              "note": "位于三门段后方，投影参照。"
+            }
+          },
+          "steps": {
+            "edge_v_px": [
+              739,
+              754,
+              769,
+              785
+            ],
+            "interpretation": "平台前缘向镜头伸出；各级前后有进深，不能按正立面比例将785−706px换算高差。"
+          },
+          "uncertainty": {
+            "pick_px": 4,
+            "scale_sensitivity": "上下边789与798px，宽差1.1%；顶对平台13.56m，端点取值变化约0.16m。东端室外地坪至平台高度未知，不强行与后端同步。"
+          }
+        }
+      },
+      "roof": {
+        "source_id": "north",
+        "direction_uv_px": [
+          [
+            1532,
+            709
+          ],
+          [
+            1576,
+            562
+          ]
+        ],
+        "origin_uv_px": [
+          1532,
+          709
+        ],
+        "formula": "D=unit(p1-p0), T=(D.v,-D.u); [x,d]=[(uv-p0)·D,(uv-p0)·T]/4.8. Orient along front left→right, d positive into building. Roof-local only, overhang and satellite parallax not removed.",
+        "traces": {
+          "west_edge": {
+            "uv_px": [
+              [
+                1350,
+                643
+              ],
+              [
+                1383,
+                522
+              ]
+            ],
+            "xd_m": [
+              [
+                2.3,
+                40.27
+              ],
+              [
+                28.42,
+                40.91
+              ]
+            ]
+          },
+          "west_cross_light_band": {
+            "uv_px": [
+              [
+                1428,
+                665
+              ],
+              [
+                1460,
+                540
+              ]
+            ],
+            "xd_m": [
+              [
+                2.57,
+                23.39
+              ],
+              [
+                29.43,
+                24.47
+              ]
+            ]
+          },
+          "east_shoulders": {
+            "uv_px": [
+              [
+                1532,
+                709
+              ],
+              [
+                1576,
+                562
+              ]
+            ],
+            "xd_m": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                31.97,
+                0.0
+              ]
+            ]
+          }
+        },
+        "spans_check": [
+          {
+            "source_id": "north",
+            "uv_px": [
+              [
+                1532,
+                709
+              ],
+              [
+                1576,
+                562
+              ]
+            ],
+            "length_px": 153.44,
+            "length_m": 31.97,
+            "compared_osm_length_m": 31.33,
+            "difference_m": 0.64,
+            "locator": "东两外肩投影"
+          }
+        ],
+        "profile": {
+          "source_id": "north-yun3",
+          "band_uv_px": [
+            [
+              577,
+              197
+            ],
+            [
+              680,
+              172
+            ]
+          ],
+          "raised_edge_uv_px": [
+            [
+              578,
+              171
+            ],
+            [
+              632,
+              158
+            ]
+          ],
+          "note": "浅色横带和西段深色抬高区可辨，东段见分坡。高处边线不能和女儿墙作同面射线转换。",
+          "projection": {
+            "axis": {
+              "way": 682064891,
+              "nodes": [
+                6387322222,
+                6387322217
+              ],
+              "origin_EN_m": [
+                -35.6361,
+                28.322
+              ],
+              "end_EN_m": [
+                -27.7051,
+                58.6324
+              ],
+              "x_unit_EN": [
+                0.253138,
+                0.96743
+              ],
+              "normal_out_EN": [
+                0.96743,
+                -0.253138
+              ],
+              "normal_azimuth_deg": 104.66,
+              "span_m": 31.3308
+            },
+            "reference_z_m": 13,
+            "uv_px": [
+              [
+                578,
+                197
+              ],
+              [
+                681,
+                172
+              ],
+              [
+                632,
+                158
+              ],
+              [
+                577,
+                171
+              ]
+            ],
+            "xd_m": [
+              [
+                2.29,
+                21.73
+              ],
+              [
+                32.92,
+                20.22
+              ],
+              [
+                26.46,
+                33.86
+              ],
+              [
+                9.54,
+                34.55
+              ]
+            ],
+            "note": "上表沿立面高程近13m作投影，同面误差约2m；西段深色抬起区斜面以图7中段突起抬升差约1.12m为高差参照，构件截面、设备未知。"
+          }
+        }
+      }
+    },
+    "north-boling": {
+      "source_ids": [
+        "osm-map",
+        "north",
+        "north-architect",
+        "north-architect1",
+        "north-yun3",
+        "north-cult6",
+        "north-yun1",
+        "north-hk1",
+        "north-sina31",
+        "gate-boling-thumb",
+        "poi-n9"
+      ],
+      "orientation_evidence": "东面朝街：图1两端凸墙各四拱，中心山花、横匾和门廊近景与津云图3右下灰瓦纵脊楼相合；仅测伯苓楼，不含前景围墙。",
+      "unknown": "首层窗列被遮，侧墙及背墙其余开口、屋面坡率、椽瓦和屋檐实际出挑、旗杆顶高、门后内梯高差。",
+      "facades": {
+        "east": {
+          "way": 315909342,
+          "nodes": [
+            3220368525,
+            3220368516
+          ],
+          "origin_EN_m": [
+            -7.5328,
+            16.6656
+          ],
+          "end_EN_m": [
+            3.5141,
+            58.7006
+          ],
+          "x_unit_EN": [
+            0.254173,
+            0.967159
+          ],
+          "normal_out_EN": [
+            0.967159,
+            -0.254173
+          ],
+          "normal_azimuth_deg": 104.72,
+          "span_m": 43.4623,
+          "source_id": "north-architect1",
+          "method": "front",
+          "baseline_u_px": [
+            89,
+            1015
+          ],
+          "v0_px": 405,
+          "datum": "正中浅色外梯最下阶缘，仅作近似地坪",
+          "m_per_px": 0.0469356,
+          "locator": "左右前凸墙外缘，中心外梯上沿v395、最下缘405；街边墙脚v425不作楼基。",
+          "features": {
+            "top": {
+              "v_px": [
+                405,
+                395,
+                272,
+                264,
+                198,
+                185,
+                180,
+                170,
+                150
+              ],
+              "z_m": [
+                0.0,
+                0.47,
+                6.24,
+                6.62,
+                9.72,
+                10.33,
+                10.56,
+                11.03,
+                11.97
+              ],
+              "labels": [
+                "外梯底",
+                "门廊平台",
+                "中段二楼窗台",
+                "两翼窗台/门廊压顶投影",
+                "中段檐口",
+                "可见瓦脊线",
+                "两翼平顶外缘",
+                "山花弧基",
+                "两段弧顶"
+              ]
+            },
+            "end_arch_centers": {
+              "u_px": [
+                116,
+                149,
+                182,
+                215,
+                889,
+                922,
+                955,
+                988
+              ],
+              "x_m": [
+                1.27,
+                2.82,
+                4.37,
+                5.91,
+                37.55,
+                39.1,
+                40.65,
+                42.2
+              ],
+              "v_px": [
+                264,
+                232,
+                218
+              ],
+              "z_m": [
+                6.62,
+                8.12,
+                8.78
+              ],
+              "labels": [
+                "台",
+                "起拱",
+                "净冠"
+              ],
+              "clear_u_px": [
+                [
+                  104,
+                  127
+                ],
+                [
+                  137,
+                  160
+                ],
+                [
+                  170,
+                  193
+                ],
+                [
+                  203,
+                  226
+                ],
+                [
+                  877,
+                  900
+                ],
+                [
+                  910,
+                  933
+                ],
+                [
+                  943,
+                  966
+                ],
+                [
+                  976,
+                  999
+                ]
+              ],
+              "clear_width_m": 1.08
+            },
+            "recessed_arch_centers": {
+              "u_px": [
+                318,
+                347,
+                405,
+                435,
+                464,
+                494,
+                610,
+                640,
+                669,
+                728,
+                757,
+                786
+              ],
+              "x_m": [
+                10.75,
+                12.11,
+                14.83,
+                16.24,
+                17.6,
+                19.01,
+                24.45,
+                25.86,
+                27.22,
+                29.99,
+                31.35,
+                32.71
+              ],
+              "v_px": [
+                272,
+                242,
+                230
+              ],
+              "z_m": [
+                6.24,
+                7.65,
+                8.21
+              ],
+              "labels": [
+                "台",
+                "起拱",
+                "冠"
+              ],
+              "clear_u_px": [
+                [
+                  424,
+                  445
+                ],
+                [
+                  453,
+                  474
+                ],
+                [
+                  483,
+                  505
+                ]
+              ],
+              "clear_width_m": [
+                0.99,
+                0.99,
+                1.03
+              ],
+              "note": "仅列可见或局部辨认中心；树后不按节距补齐。退后约2.7m导致与端翼尺度不同。"
+            },
+            "shorter_center_arch": {
+              "u_px": [
+                524,
+                552,
+                580
+              ],
+              "x_m": [
+                20.42,
+                21.73,
+                23.05
+              ],
+              "v_px": [
+                251,
+                239
+              ],
+              "z_m": [
+                7.23,
+                7.79
+              ],
+              "labels": [
+                "起拱",
+                "冠"
+              ],
+              "note": "下部遮挡；上方校名横匾。"
+            },
+            "crest": {
+              "uv_px": [
+                [
+                  518,
+                  195
+                ],
+                [
+                  523,
+                  185
+                ],
+                [
+                  523,
+                  170
+                ],
+                [
+                  535,
+                  154
+                ],
+                [
+                  545,
+                  150
+                ],
+                [
+                  547,
+                  154
+                ],
+                [
+                  540,
+                  168
+                ],
+                [
+                  565,
+                  168
+                ],
+                [
+                  559,
+                  154
+                ],
+                [
+                  561,
+                  150
+                ],
+                [
+                  571,
+                  154
+                ],
+                [
+                  582,
+                  170
+                ],
+                [
+                  582,
+                  185
+                ],
+                [
+                  589,
+                  195
+                ]
+              ],
+              "xz_m": [
+                [
+                  20.14,
+                  9.86
+                ],
+                [
+                  20.37,
+                  10.33
+                ],
+                [
+                  20.37,
+                  11.03
+                ],
+                [
+                  20.93,
+                  11.78
+                ],
+                [
+                  21.4,
+                  11.97
+                ],
+                [
+                  21.5,
+                  11.78
+                ],
+                [
+                  21.17,
+                  11.12
+                ],
+                [
+                  22.34,
+                  11.12
+                ],
+                [
+                  22.06,
+                  11.78
+                ],
+                [
+                  22.15,
+                  11.97
+                ],
+                [
+                  22.62,
+                  11.78
+                ],
+                [
+                  23.14,
+                  11.03
+                ],
+                [
+                  23.14,
+                  10.33
+                ],
+                [
+                  23.47,
+                  9.86
+                ]
+              ],
+              "note": "照片中心装饰外形取点；圆弧分断中间为立杆，不应封成实心三角。"
+            }
+          },
+          "spans_check": [
+            {
+              "source_id": "north",
+              "uv_px": [
+                [
+                  1610,
+                  757
+                ],
+                [
+                  1664,
+                  556
+                ]
+              ],
+              "length_px": 208.13,
+              "length_m": 43.36,
+              "compared_osm_length_m": 43.46,
+              "difference_m": -0.1,
+              "locator": "西后墙屋面两角"
+            }
+          ],
+          "uncertainty": {
+            "pick_px": 3,
+            "datum_px": 6,
+            "sensitivity": "前凸两翼投影宽约156px及151px，对应7.32、7.09m，地图6.86、6.64m；中心轴x552→21.73m，地图门廊中轴22.54m，相差0.81m。遮挡、后退和平面简化的影响大于像素误差，整面高程建议仅取±0.9m量级。"
+          }
+        },
+        "east_portico": {
+          "way": 315909342,
+          "nodes": [
+            3220368521,
+            3220368520
+          ],
+          "origin_EN_m": [
+            -1.4291,
+            34.6657
+          ],
+          "end_EN_m": [
+            0.4512,
+            41.5828
+          ],
+          "x_unit_EN": [
+            0.262303,
+            0.964986
+          ],
+          "normal_out_EN": [
+            0.964986,
+            -0.262303
+          ],
+          "normal_azimuth_deg": 105.21,
+          "span_m": 7.1681,
+          "source_id": "gate-boling-thumb",
+          "method": "front",
+          "baseline_u_px": [
+            1454,
+            2337
+          ],
+          "v0_px": 2070,
+          "datum": "伯苓楼外梯脚，非场地统一高程",
+          "m_per_px": 0.0081179,
+          "locator": "仅取门廊本体；v1294为廊顶，u1454与2337为廊墙两侧砖边，柱脚台v2010。",
+          "features": {
+            "roof_and_base": {
+              "v_px": [
+                2070,
+                2010,
+                1415,
+                1394,
+                1294
+              ],
+              "z_m": [
+                0.0,
+                0.49,
+                5.32,
+                5.49,
+                6.3
+              ],
+              "labels": [
+                "外梯脚",
+                "外平台",
+                "斗齿下端",
+                "檐带",
+                "压顶"
+              ]
+            },
+            "columns": {
+              "u_px": [
+                1737,
+                2050
+              ],
+              "x_m": [
+                2.3,
+                4.84
+              ],
+              "v_px": [
+                2010,
+                1985,
+                1972,
+                1680
+              ],
+              "z_m": [
+                0.49,
+                0.69,
+                0.8,
+                3.17
+              ],
+              "shaft_u_px": [
+                [
+                  1719,
+                  1754
+                ],
+                [
+                  2032,
+                  2067
+                ]
+              ],
+              "shaft_diameter_m": 0.28,
+              "note": "柱身直边下部投影；柱头受遮挡，以另图核。"
+            }
+          },
+          "rear_wall_reference_px": {
+            "box": [
+              1726,
+              1124,
+              2062,
+              1185
+            ],
+            "note": "校名匾在退后的主墙，并非廊墙，以上仅供照片对位；不按这一平面转换为真实尺寸。"
+          },
+          "uncertainty": {
+            "pick_px": 10,
+            "sensitivity": "廊宽地图7.17m；图1由外轮廓u473–634折算7.56m，相差5.4%。廊顶两图量得差约0.32m。高程与柱距按约±0.5m看待。"
+          }
+        },
+        "portico_detail": {
+          "way": 315909342,
+          "nodes": [
+            3220368521,
+            3220368520
+          ],
+          "origin_EN_m": [
+            -1.4291,
+            34.6657
+          ],
+          "end_EN_m": [
+            0.4512,
+            41.5828
+          ],
+          "x_unit_EN": [
+            0.262303,
+            0.964986
+          ],
+          "normal_out_EN": [
+            0.964986,
+            -0.262303
+          ],
+          "normal_azimuth_deg": 105.21,
+          "span_m": 7.1681,
+          "source_id": "north-cult6",
+          "method": "taper",
+          "baseline_u_px": [
+            263,
+            812
+          ],
+          "v0_px": 656,
+          "datum": "门廊柱脚平台",
+          "m_per_px": 0.0130567,
+          "locator": "近照以墙面下段u263..812、v600定宽；顶段u303..774、v305，左右边有收敛。",
+          "baseline_top_u_px": [
+            303,
+            774
+          ],
+          "width_v_px": [
+            600,
+            305
+          ],
+          "formula": "w(v)=549+78*(v-600)/295; left(v)=263-40*(v-600)/295; x=(u-left(v))*W/w(v); z=(656-v)*W/w(v)。按门廊立面等宽作收敛一阶校正，不是相机解。",
+          "features": {
+            "inner_arch": {
+              "uv_px": [
+                [
+                  338,
+                  605
+                ],
+                [
+                  343,
+                  571
+                ],
+                [
+                  356,
+                  528
+                ],
+                [
+                  380,
+                  480
+                ],
+                [
+                  410,
+                  442
+                ],
+                [
+                  450,
+                  413
+                ],
+                [
+                  492,
+                  394
+                ],
+                [
+                  539,
+                  385
+                ],
+                [
+                  588,
+                  393
+                ],
+                [
+                  632,
+                  410
+                ],
+                [
+                  674,
+                  440
+                ],
+                [
+                  703,
+                  474
+                ],
+                [
+                  728,
+                  524
+                ],
+                [
+                  743,
+                  567
+                ],
+                [
+                  748,
+                  603
+                ]
+              ],
+              "xz_m": [
+                [
+                  0.99,
+                  0.66
+                ],
+                [
+                  1.01,
+                  1.13
+                ],
+                [
+                  1.13,
+                  1.73
+                ],
+                [
+                  1.4,
+                  2.44
+                ],
+                [
+                  1.77,
+                  3.02
+                ],
+                [
+                  2.32,
+                  3.49
+                ],
+                [
+                  2.91,
+                  3.8
+                ],
+                [
+                  3.6,
+                  3.95
+                ],
+                [
+                  4.31,
+                  3.81
+                ],
+                [
+                  4.93,
+                  3.54
+                ],
+                [
+                  5.51,
+                  3.06
+                ],
+                [
+                  5.88,
+                  2.53
+                ],
+                [
+                  6.16,
+                  1.79
+                ],
+                [
+                  6.31,
+                  1.18
+                ],
+                [
+                  6.33,
+                  0.69
+                ]
+              ],
+              "note": "内券折线近似，柱头遮挡处按可见边缘取点。"
+            },
+            "columns": {
+              "uv_px": [
+                [
+                  440,
+                  656
+                ],
+                [
+                  443,
+                  628
+                ],
+                [
+                  450,
+                  430
+                ],
+                [
+                  639,
+                  656
+                ],
+                [
+                  637,
+                  628
+                ],
+                [
+                  630,
+                  429
+                ]
+              ],
+              "xz_m": [
+                [
+                  2.35,
+                  0.0
+                ],
+                [
+                  2.37,
+                  0.36
+                ],
+                [
+                  2.33,
+                  3.21
+                ],
+                [
+                  4.88,
+                  0.0
+                ],
+                [
+                  4.87,
+                  0.36
+                ],
+                [
+                  4.89,
+                  3.23
+                ]
+              ],
+              "note": "左、右柱各取柱脚底、柱身起始、涡卷头中心，不以影像倾斜作为柱子倾斜。"
+            },
+            "letters": {
+              "uv_px": [
+                [
+                  359,
+                  355
+                ],
+                [
+                  730,
+                  348
+                ]
+              ],
+              "xz_m": [
+                [
+                  0.93,
+                  4.46
+                ],
+                [
+                  6.43,
+                  4.58
+                ]
+              ],
+              "note": "左開右南，浅色八角框中心。"
+            }
+          },
+          "detail_check": {
+            "control_source_px": [
+              [
+                303,
+                308
+              ],
+              [
+                778,
+                302
+              ],
+              [
+                266,
+                602
+              ],
+              [
+                806,
+                598
+              ]
+            ],
+            "control_target": [
+              [
+                153,
+                108
+              ],
+              [
+                873,
+                100
+              ],
+              [
+                135,
+                521
+              ],
+              [
+                892,
+                517
+              ]
+            ],
+            "holdout_source_px": [
+              [
+                368,
+                352
+              ],
+              [
+                727,
+                347
+              ],
+              [
+                540,
+                385
+              ],
+              [
+                449,
+                425
+              ],
+              [
+                634,
+                425
+              ]
+            ],
+            "holdout_target": [
+              [
+                217,
+                152
+              ],
+              [
+                805,
+                152
+              ],
+              [
+                510,
+                205
+              ],
+              [
+                376,
+                250
+              ],
+              [
+                646,
+                250
+              ]
+            ],
+            "target_units": "north-yun1 u,v",
+            "holdout_residuals": [
+              44.6,
+              19.52,
+              18.5,
+              30.96,
+              31.67
+            ],
+            "rms": 30.58,
+            "source_id": "north-yun1",
+            "features": "两侧砖边与柱脚檐口控制，检左右字框、拱冠、柱头。斜视、砖边遮挡及柱深导致偏差；像素误差属津云目标图。"
+          },
+          "uncertainty": {
+            "sensitivity": "收敛上、下宽差14%；廊上构件对位偏差约0.3–0.5m，勿用于精确雕刻。"
+          }
+        }
+      },
+      "roof": {
+        "source_id": "north-yun3",
+        "ridge_uv_px": [
+          [
+            655,
+            295
+          ],
+          [
+            798,
+            245
+          ]
+        ],
+        "porch_top_uv_px": [
+          [
+            737,
+            303
+          ],
+          [
+            763,
+            294
+          ],
+          [
+            774,
+            300
+          ],
+          [
+            746,
+            312
+          ]
+        ],
+        "note": "图中长向灰瓦屋脊和坡面，东西两端仅按可见轮廓。前凸廊单列平顶；无人机斜照不直接量坡度。"
+      }
+    },
+    "north-xiangyu": {
+      "source_ids": [
+        "osm-map",
+        "north",
+        "osm-xiangyu",
+        "north-cel2",
+        "north-flag1",
+        "north-flag9",
+        "north-space1",
+        "north-space17",
+        "north-space31",
+        "north-yun3",
+        "profile-1",
+        "profile-21",
+        "profile-23",
+        "north-sciencepdf",
+        "north-sina35",
+        "gate-jw",
+        "gate-aerial-front",
+        "north-architect1",
+        "north-architect3",
+        "north-architect6",
+        "north-architect7"
+      ],
+      "orientation_evidence": "东偏南面朝广场，朝楼看左南右北。津云图3左上两道浅红廊顶低于中段及端翼，与卫星双院次序一致；R4250696含两内环。正面特征以校方2026原图配对。",
+      "unknown": "主段后退层/顶房内外标高，后楼各段实际层数、背墙和两院全部开口；楼面板高与门廊、墙面、柱轴的真实前后距离；广场高程、踏深和台阶净升高。机房在五楼不等于全楼五层。",
+      "facades": {
+        "east_center": {
+          "way": 315909335,
+          "nodes": [
+            6387322230,
+            6387322227
+          ],
+          "origin_EN_m": [
+            -146.942,
+            3.3836
+          ],
+          "end_EN_m": [
+            -139.9058,
+            36.4444
+          ],
+          "x_unit_EN": [
+            0.208165,
+            0.978094
+          ],
+          "normal_out_EN": [
+            0.978094,
+            -0.208165
+          ],
+          "normal_azimuth_deg": 102.01,
+          "span_m": 33.8013,
+          "source_id": "north-cel2",
+          "method": "front",
+          "baseline_u_px": [
+            263,
+            567
+          ],
+          "v0_px": 284,
+          "datum": "中央入口顶平台水平投影（非广场面）",
+          "m_per_px": 0.1111884,
+          "locator": "两外侧竖墙中截，避开飘檐和柱脚，裁图外缘近垂直。u263左角受树遮，参照高处可见段。",
+          "features": {
+            "silhouette": {
+              "v_px": [
+                303,
+                284,
+                250,
+                241,
+                213,
+                202,
+                176,
+                165,
+                146,
+                136,
+                126,
+                120,
+                86,
+                60,
+                46,
+                36
+              ],
+              "z_m": [
+                -2.11,
+                0.0,
+                3.78,
+                4.78,
+                7.89,
+                9.12,
+                12.01,
+                13.23,
+                15.34,
+                16.46,
+                17.57,
+                18.23,
+                22.02,
+                24.91,
+                26.46,
+                27.57
+              ],
+              "labels": [
+                "前场视地线*",
+                "平台",
+                "首排窗顶",
+                "二排窗底",
+                "二排窗顶",
+                "三排窗底",
+                "三排窗顶",
+                "四排窗底",
+                "四排窗顶",
+                "下檐带下",
+                "下檐带顶",
+                "大柱顶承梁底*",
+                "上水平檐",
+                "顶檐底",
+                "主檐顶",
+                "局部高台顶*"
+              ],
+              "note": "星号属邻面投影。v303到v284的2.11m为视高差，受阶梯纵深影响，不能代替实高；本面正射近似量取。"
+            },
+            "eave_ranges": {
+              "u_px": [
+                [
+                  252,
+                  578
+                ],
+                [
+                  255,
+                  576
+                ],
+                [
+                  262,
+                  567
+                ],
+                [
+                  300,
+                  531
+                ]
+              ],
+              "x_m": [
+                [
+                  -1.22,
+                  35.02
+                ],
+                [
+                  -0.89,
+                  34.8
+                ],
+                [
+                  -0.11,
+                  33.8
+                ],
+                [
+                  4.11,
+                  29.8
+                ]
+              ],
+              "v_px": [
+                [
+                  46,
+                  60
+                ],
+                [
+                  86,
+                  97
+                ],
+                [
+                  126,
+                  136
+                ],
+                [
+                  72,
+                  82
+                ]
+              ],
+              "z_m": [
+                [
+                  26.46,
+                  24.91
+                ],
+                [
+                  22.02,
+                  20.79
+                ],
+                [
+                  17.57,
+                  16.46
+                ],
+                [
+                  23.57,
+                  22.46
+                ]
+              ],
+              "note": "上层主檐、第二檐、下檐线、门廊顶外挑。悬挑进深未知。"
+            },
+            "roof_ends": {
+              "u_px": [
+                [
+                  271,
+                  344
+                ],
+                [
+                  487,
+                  559
+                ]
+              ],
+              "x_m": [
+                [
+                  0.89,
+                  9.01
+                ],
+                [
+                  24.91,
+                  32.91
+                ]
+              ],
+              "v_px": [
+                46,
+                36
+              ],
+              "z_m": [
+                26.46,
+                27.57
+              ],
+              "note": "顶面两端有矩形凸起，立杆不计入高度。"
+            },
+            "high_side_lights": {
+              "u_px": [
+                [
+                  288,
+                  318
+                ],
+                [
+                  514,
+                  543
+                ]
+              ],
+              "x_m": [
+                [
+                  2.78,
+                  6.12
+                ],
+                [
+                  27.91,
+                  31.13
+                ]
+              ],
+              "v_px": [
+                120,
+                106
+              ],
+              "z_m": [
+                18.23,
+                19.79
+              ],
+              "note": "上层在门廊两边露出的窗带；后方另有更高一排方窗，见津云航拍。"
+            },
+            "peripheral_projection": {
+              "v_px": [
+                303,
+                264,
+                252,
+                241,
+                220,
+                211,
+                188,
+                171,
+                97
+              ],
+              "z_m": [
+                -2.11,
+                2.22,
+                3.56,
+                4.78,
+                7.12,
+                8.12,
+                10.67,
+                12.56,
+                20.79
+              ],
+              "labels": [
+                "视地线",
+                "廊拱内缘",
+                "拱上带",
+                "低廊下排窗底",
+                "下排顶",
+                "上排底",
+                "上排顶",
+                "低廊顶",
+                "右端翼檐"
+              ],
+              "note": "中央面比例投影，右廊约u566–635，右翼角约u716，地线不等于翼楼地坪。"
+            }
+          },
+          "spans_check": [
+            {
+              "source_id": "north",
+              "uv_px": [
+                [
+                  1002,
+                  802
+                ],
+                [
+                  1041,
+                  649
+                ]
+              ],
+              "length_px": 157.89,
+              "length_m": 32.89,
+              "compared_osm_length_m": 33.8,
+              "difference_m": -0.91,
+              "locator": "中段平顶纵向边缘"
+            },
+            {
+              "source_id": "north",
+              "uv_px": [
+                [
+                  735,
+                  891
+                ],
+                [
+                  849,
+                  436
+                ]
+              ],
+              "length_px": 469.06,
+              "length_m": 97.72,
+              "compared_osm_length_m": 96.93,
+              "difference_m": 0.79,
+              "locator": "西后翼两角"
+            },
+            {
+              "source_id": "north",
+              "uv_px": [
+                [
+                  849,
+                  436
+                ],
+                [
+                  1066,
+                  493
+                ]
+              ],
+              "length_px": 224.36,
+              "length_m": 46.74,
+              "compared_osm_length_m": 49.86,
+              "difference_m": -3.12,
+              "locator": "北端横向屋面；西北角略有阴影"
+            }
+          ],
+          "checks": [
+            {
+              "source_id": "north-cel2",
+              "body_u_px": [
+                263,
+                567
+              ],
+              "landing_v_px": 284,
+              "main_eave_v_px": 46,
+              "beam_soffit_v_px": 120,
+              "above_landing_m": [
+                26.46,
+                18.23
+              ]
+            },
+            {
+              "source_id": "north-flag1",
+              "body_u_px": [
+                173,
+                650
+              ],
+              "landing_v_px": 415,
+              "main_eave_v_px": 38,
+              "beam_soffit_v_px": 134,
+              "above_landing_m": [
+                26.72,
+                19.91
+              ]
+            },
+            {
+              "source_id": "north-sina35",
+              "body_u_px": [
+                98,
+                568
+              ],
+              "landing_v_px": 560,
+              "main_eave_v_px": 199,
+              "beam_soffit_v_px": 305,
+              "above_landing_m": [
+                25.96,
+                18.34
+              ]
+            }
+          ],
+          "uncertainty": {
+            "pick_px": 3,
+            "sensitivity": "用墙身中央截宽求弱透视比例，三图对平台主檐投影约26.0–26.7m，外伸梁底约18–20m。后两张有明显收敛，仅作敏感度；同一OSM尺度并非三次独立测高。卫星宽差约3%，三像素约0.33m；总高量级±1.5m，凸构件更大。"
+          }
+        },
+        "portico": {
+          "way": 315909335,
+          "nodes": [
+            6387322237,
+            6387322235
+          ],
+          "origin_EN_m": [
+            -142.0437,
+            9.4849
+          ],
+          "end_EN_m": [
+            -137.0586,
+            29.7023
+          ],
+          "x_unit_EN": [
+            0.239405,
+            0.97092
+          ],
+          "normal_out_EN": [
+            0.97092,
+            -0.239405
+          ],
+          "normal_azimuth_deg": 103.85,
+          "span_m": 20.8229,
+          "source_id": "north-cel2",
+          "method": "front",
+          "baseline_u_px": [
+            318,
+            514
+          ],
+          "v0_px": 284,
+          "datum": "柱脚平台",
+          "m_per_px": 0.1062395,
+          "locator": "正面突出的八窗白带两侧边，非大檐挑出，此处把地图约20.82m凸段与白带对应。",
+          "features": {
+            "eight_lights": {
+              "u_px": [
+                [
+                  330,
+                  340
+                ],
+                [
+                  354,
+                  363
+                ],
+                [
+                  377,
+                  386
+                ],
+                [
+                  400,
+                  410
+                ],
+                [
+                  423,
+                  433
+                ],
+                [
+                  446,
+                  456
+                ],
+                [
+                  469,
+                  479
+                ],
+                [
+                  492,
+                  502
+                ]
+              ],
+              "x_m": [
+                [
+                  1.27,
+                  2.34
+                ],
+                [
+                  3.82,
+                  4.78
+                ],
+                [
+                  6.27,
+                  7.22
+                ],
+                [
+                  8.71,
+                  9.77
+                ],
+                [
+                  11.16,
+                  12.22
+                ],
+                [
+                  13.6,
+                  14.66
+                ],
+                [
+                  16.04,
+                  17.1
+                ],
+                [
+                  18.49,
+                  19.55
+                ]
+              ],
+              "v_px": [
+                107,
+                93
+              ],
+              "z_m": [
+                18.8,
+                20.29
+              ],
+              "note": "按八个窄窗外框取，右侧在强光处与校方旗仪第1图互核。"
+            },
+            "column_axes": {
+              "u_px": [
+                326,
+                375,
+                455,
+                503
+              ],
+              "x_m": [
+                0.85,
+                6.06,
+                14.55,
+                19.65
+              ],
+              "v_px": [
+                284,
+                280,
+                271,
+                131,
+                126,
+                120
+              ],
+              "z_m": [
+                0.0,
+                0.42,
+                1.38,
+                16.25,
+                16.79,
+                17.42
+              ],
+              "labels": [
+                "平台",
+                "脚座顶",
+                "脚线段",
+                "柱身顶",
+                "柱头线",
+                "承梁底"
+              ],
+              "shaft_edges_u_px": [
+                [
+                  318,
+                  333
+                ],
+                [
+                  368,
+                  383
+                ],
+                [
+                  448,
+                  463
+                ],
+                [
+                  496,
+                  511
+                ]
+              ],
+              "shaft_diameter_m": 1.59,
+              "note": "柱轴取柱身中线；凹槽和圆脚不作截面实测。"
+            },
+            "beam": {
+              "u_px": [
+                [
+                  318,
+                  514
+                ],
+                [
+                  301,
+                  530
+                ]
+              ],
+              "x_m": [
+                [
+                  0.0,
+                  20.82
+                ],
+                [
+                  -1.81,
+                  22.52
+                ]
+              ],
+              "v_px": [
+                [
+                  120,
+                  109
+                ],
+                [
+                  82,
+                  72
+                ]
+              ],
+              "z_m": [
+                [
+                  17.42,
+                  18.59
+                ],
+                [
+                  21.46,
+                  22.52
+                ]
+              ],
+              "note": "白带及门廊上挑檐。"
+            }
+          },
+          "uncertainty": {
+            "pick_px": 2,
+            "span_test": "按主墙比例折算白带宽21.79m，较地图凸段20.82m大0.97m；前后景别和檐宽影响，不能把柱心直接贴地图边。以柱宽15±2px计直径约1.6±0.25m。",
+            "check": {
+              "source_id": "profile-23",
+              "axes_u_px": [
+                367,
+                476,
+                657,
+                766
+              ],
+              "normalized_intervals": [
+                0.273,
+                0.454,
+                0.273
+              ],
+              "compared_normalized_intervals": [
+                0.277,
+                0.452,
+                0.271
+              ]
+            }
+          }
+        },
+        "east_detail": {
+          "way": 315909335,
+          "nodes": [
+            6387322230,
+            6387322227
+          ],
+          "origin_EN_m": [
+            -146.942,
+            3.3836
+          ],
+          "end_EN_m": [
+            -139.9058,
+            36.4444
+          ],
+          "x_unit_EN": [
+            0.208165,
+            0.978094
+          ],
+          "normal_out_EN": [
+            0.978094,
+            -0.208165
+          ],
+          "normal_azimuth_deg": 102.01,
+          "span_m": 33.8013,
+          "source_id": "profile-23",
+          "method": "front",
+          "baseline_u_px": [
+            242,
+            908
+          ],
+          "v0_px": 383,
+          "datum": "入口平台",
+          "m_per_px": 0.0507527,
+          "locator": "外侧白墙，不含两端低廊。按可见窗框，中心轴约570；柱后框线仅列露出段。",
+          "features": {
+            "visible_banks": {
+              "u_px": [
+                [
+                  290,
+                  349
+                ],
+                [
+                  389,
+                  457
+                ],
+                [
+                  685,
+                  746
+                ],
+                [
+                  790,
+                  860
+                ]
+              ],
+              "x_m": [
+                [
+                  2.44,
+                  5.43
+                ],
+                [
+                  7.46,
+                  10.91
+                ],
+                [
+                  22.48,
+                  25.58
+                ],
+                [
+                  27.81,
+                  31.37
+                ]
+              ],
+              "v_px": [
+                [
+                  382,
+                  301
+                ],
+                [
+                  278,
+                  217
+                ],
+                [
+                  193,
+                  134
+                ],
+                [
+                  111,
+                  66
+                ]
+              ],
+              "z_m": [
+                [
+                  0.05,
+                  4.16
+                ],
+                [
+                  5.33,
+                  8.42
+                ],
+                [
+                  9.64,
+                  12.64
+                ],
+                [
+                  13.8,
+                  16.09
+                ]
+              ],
+              "note": "四列外露窗带；左右中排被柱遮住的边缘是可见界而非真实开口终点。四行由底至顶，各层裙墙及材色见原图。"
+            },
+            "red_centre": {
+              "u_px": [
+                [
+                  530,
+                  614
+                ],
+                [
+                  552,
+                  592
+                ]
+              ],
+              "x_m": [
+                [
+                  14.62,
+                  18.88
+                ],
+                [
+                  15.73,
+                  17.76
+                ]
+              ],
+              "v_px": [
+                [
+                  253,
+                  66
+                ],
+                [
+                  110,
+                  66
+                ]
+              ],
+              "z_m": [
+                [
+                  6.6,
+                  16.09
+                ],
+                [
+                  13.86,
+                  16.09
+                ]
+              ],
+              "note": "红砖段及其最高一排独立中窗；下方题字和八角徽不是窗。"
+            },
+            "plaques": {
+              "uv_px": [
+                [
+                  573,
+                  160
+                ],
+                [
+                  571,
+                  215
+                ]
+              ],
+              "xz_m": [
+                [
+                  16.8,
+                  11.32
+                ],
+                [
+                  16.7,
+                  8.53
+                ]
+              ],
+              "note": "徽、横题中心。字样为翔宇楼，不是字形许可。"
+            },
+            "side_bands": {
+              "u_px": [
+                [
+                  272,
+                  287
+                ],
+                [
+                  863,
+                  878
+                ]
+              ],
+              "x_m": [
+                [
+                  1.52,
+                  2.28
+                ],
+                [
+                  31.52,
+                  32.28
+                ]
+              ],
+              "v_px": [
+                [
+                  270,
+                  68
+                ],
+                [
+                  379,
+                  302
+                ]
+              ],
+              "z_m": [
+                [
+                  5.74,
+                  15.99
+                ],
+                [
+                  0.2,
+                  4.11
+                ]
+              ],
+              "note": "两侧竖向砖色段。"
+            },
+            "arched_doors": {
+              "u_px": [
+                509,
+                570,
+                631
+              ],
+              "x_m": [
+                13.55,
+                16.65,
+                19.74
+              ],
+              "v_px": [
+                383,
+                320,
+                302
+              ],
+              "z_m": [
+                0.0,
+                3.2,
+                4.11
+              ],
+              "labels": [
+                "平台",
+                "起拱横枋",
+                "内冠"
+              ],
+              "middle_clear_u_px": [
+                552,
+                587
+              ],
+              "middle_clear_width_m": 1.78,
+              "note": "左右外缘分别被巨柱挡住，仅中扇可整量；另见航天日第31图。"
+            },
+            "short_columns": {
+              "u_px": [
+                [
+                  531,
+                  544
+                ],
+                [
+                  595,
+                  609
+                ]
+              ],
+              "x_m": [
+                [
+                  14.67,
+                  15.33
+                ],
+                [
+                  17.92,
+                  18.63
+                ]
+              ],
+              "v_px": [
+                382,
+                369,
+                286,
+                277
+              ],
+              "z_m": [
+                0.05,
+                0.71,
+                4.92,
+                5.38
+              ],
+              "labels": [
+                "基脚",
+                "柱身下缘",
+                "柱头下缘",
+                "挑梁"
+              ],
+              "note": "平台前两小柱。"
+            },
+            "door_belt": {
+              "v_px": [
+                277,
+                263,
+                253
+              ],
+              "z_m": [
+                5.38,
+                6.09,
+                6.6
+              ]
+            }
+          },
+          "detail_check": {
+            "control_source_px": [
+              [
+                271,
+                171
+              ],
+              [
+                583,
+                170
+              ],
+              [
+                269,
+                298
+              ],
+              [
+                587,
+                298
+              ]
+            ],
+            "control_target": [
+              [
+                290,
+                66
+              ],
+              [
+                861,
+                66
+              ],
+              [
+                289,
+                301
+              ],
+              [
+                861,
+                301
+              ]
+            ],
+            "holdout_source_px": [
+              [
+                427,
+                170
+              ],
+              [
+                427,
+                194
+              ],
+              [
+                426,
+                298
+              ],
+              [
+                392,
+                299
+              ],
+              [
+                460,
+                299
+              ],
+              [
+                409,
+                287
+              ],
+              [
+                443,
+                287
+              ],
+              [
+                404,
+                206
+              ],
+              [
+                450,
+                206
+              ]
+            ],
+            "holdout_target": [
+              [
+                573,
+                66
+              ],
+              [
+                573,
+                110
+              ],
+              [
+                569,
+                302
+              ],
+              [
+                509,
+                302
+              ],
+              [
+                631,
+                302
+              ],
+              [
+                538,
+                277
+              ],
+              [
+                602,
+                277
+              ],
+              [
+                530,
+                133
+              ],
+              [
+                613,
+                133
+              ]
+            ],
+            "target_units": "profile-23 u,v",
+            "holdout_residuals": [
+              3.75,
+              3.2,
+              3.68,
+              2.46,
+              2.75,
+              5.75,
+              4.27,
+              4.15,
+              4.89
+            ],
+            "rms": 4.0,
+            "source_id": "north-space1",
+            "rms_m_on_target": 0.203,
+            "features": "以外侧窗带首、四排窗楣四角为控制，留出中窗两点、三内拱顶、短柱顶与红墙两侧。"
+          },
+          "uncertainty": {
+            "pick_px": 3,
+            "sensitivity": "窗框约0.15m选边误差，交叉投影偏差见detail_check。照片树、活动人物和学位帽遮挡边缘不补全；近柱、背后齿带与门未必共面。"
+          }
+        },
+        "upper": {
+          "way": 315909335,
+          "nodes": [
+            6387322230,
+            6387322227
+          ],
+          "origin_EN_m": [
+            -146.942,
+            3.3836
+          ],
+          "end_EN_m": [
+            -139.9058,
+            36.4444
+          ],
+          "x_unit_EN": [
+            0.208165,
+            0.978094
+          ],
+          "normal_out_EN": [
+            0.978094,
+            -0.208165
+          ],
+          "normal_azimuth_deg": 102.01,
+          "span_m": 33.8013,
+          "source_id": "gate-aerial-front",
+          "method": "front",
+          "baseline_u_px": [
+            498,
+            646
+          ],
+          "v0_px": 13,
+          "datum": "最高主檐投影，以下为负",
+          "m_per_px": 0.228387,
+          "locator": "顶层退台。顶部主体宽约148px，灰侧窗2、中心5。",
+          "features": {
+            "lights": {
+              "u_px": [
+                [
+                  513,
+                  521
+                ],
+                [
+                  538,
+                  546
+                ],
+                [
+                  552,
+                  560
+                ],
+                [
+                  567,
+                  575
+                ],
+                [
+                  582,
+                  590
+                ],
+                [
+                  596,
+                  604
+                ],
+                [
+                  621,
+                  630
+                ]
+              ],
+              "x_m": [
+                [
+                  3.43,
+                  5.25
+                ],
+                [
+                  9.14,
+                  10.96
+                ],
+                [
+                  12.33,
+                  14.16
+                ],
+                [
+                  15.76,
+                  17.59
+                ],
+                [
+                  19.18,
+                  21.01
+                ],
+                [
+                  22.38,
+                  24.21
+                ],
+                [
+                  28.09,
+                  30.15
+                ]
+              ],
+              "v_px": [
+                33,
+                25
+              ],
+              "z_m": [
+                -4.57,
+                -2.74
+              ]
+            }
+          },
+          "uncertainty": {
+            "pick_px": 2,
+            "sensitivity": "7–9px窗宽，约0.45m边界误差，退台不在柱前。"
+          }
+        },
+        "north_end": {
+          "way": 315909335,
+          "nodes": [
+            6387322226,
+            3220368250
+          ],
+          "origin_EN_m": [
+            -135.922,
+            51.1779
+          ],
+          "end_EN_m": [
+            -132.3541,
+            66.4543
+          ],
+          "x_unit_EN": [
+            0.227434,
+            0.973794
+          ],
+          "normal_out_EN": [
+            0.973794,
+            -0.227434
+          ],
+          "normal_azimuth_deg": 103.15,
+          "span_m": 15.6876,
+          "source_id": "north-yun3",
+          "method": "front",
+          "baseline_u_px": [
+            432,
+            475
+          ],
+          "v0_px": 0,
+          "datum": "翼檐顶局部零，v需先减去u所在檐顶v",
+          "m_per_px": 0.3648281,
+          "locator": "北翼顶边左[432,68]右[475,60]。",
+          "uncertainty": {
+            "pick_px": 2,
+            "sensitivity": "窄幅斜照；用图17右侧窗列的纵向归一值，不以上述斜照计算高度。"
+          },
+          "features": {
+            "top": {
+              "u_px": [
+                [
+                  438,
+                  443
+                ],
+                [
+                  447,
+                  460
+                ],
+                [
+                  463,
+                  468
+                ]
+              ],
+              "x_m": [
+                [
+                  2.19,
+                  4.01
+                ],
+                [
+                  5.47,
+                  10.22
+                ],
+                [
+                  11.31,
+                  13.13
+                ]
+              ]
+            },
+            "main": {
+              "u_px": [
+                [
+                  438,
+                  445
+                ],
+                [
+                  448,
+                  458
+                ],
+                [
+                  461,
+                  469
+                ]
+              ],
+              "x_m": [
+                [
+                  2.19,
+                  4.74
+                ],
+                [
+                  5.84,
+                  9.49
+                ],
+                [
+                  10.58,
+                  13.5
+                ]
+              ]
+            }
+          }
+        },
+        "south_end": {
+          "way": 315909335,
+          "nodes": [
+            3220368253,
+            12803378651
+          ],
+          "origin_EN_m": [
+            -155.7539,
+            -27.6274
+          ],
+          "end_EN_m": [
+            -151.2831,
+            -9.7414
+          ],
+          "x_unit_EN": [
+            0.242499,
+            0.970152
+          ],
+          "normal_out_EN": [
+            0.970152,
+            -0.242499
+          ],
+          "normal_azimuth_deg": 104.03,
+          "span_m": 18.4363,
+          "source_id": "north-yun3",
+          "method": "front",
+          "baseline_u_px": [
+            159,
+            216
+          ],
+          "v0_px": 0,
+          "datum": "左翼上檐局部零，v沿檐线校正",
+          "m_per_px": 0.3234439,
+          "locator": "左翼檐顶[159,117]至[216,110]",
+          "uncertainty": {
+            "pick_px": 3,
+            "sensitivity": "树冠和台标掩映，南翼只取有据可见部分。"
+          },
+          "features": {
+            "top": {
+              "u_px": [
+                [
+                  170,
+                  178
+                ],
+                [
+                  181,
+                  196
+                ],
+                [
+                  201,
+                  207
+                ]
+              ],
+              "x_m": [
+                [
+                  3.56,
+                  6.15
+                ],
+                [
+                  7.12,
+                  11.97
+                ],
+                [
+                  13.58,
+                  15.53
+                ]
+              ]
+            },
+            "main": {
+              "u_px": [
+                [
+                  168,
+                  180
+                ],
+                [
+                  184,
+                  203
+                ],
+                [
+                  205,
+                  214
+                ]
+              ],
+              "x_m": [
+                [
+                  2.91,
+                  6.79
+                ],
+                [
+                  8.09,
+                  14.23
+                ],
+                [
+                  14.88,
+                  17.79
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "stair": {
+        "source_ids": [
+          "profile-1",
+          "north-flag9"
+        ],
+        "samples": [
+          {
+            "source_id": "profile-1",
+            "u_half_open_px": [
+              615,
+              665
+            ],
+            "v_px": [
+              1030,
+              1036,
+              1042,
+              1048,
+              1054,
+              1061,
+              1067,
+              1074,
+              1081,
+              1088,
+              1095,
+              1102,
+              1109,
+              1117
+            ]
+          },
+          {
+            "source_id": "north-flag9",
+            "u_half_open_px": [
+              4,
+              13
+            ],
+            "v_px": [
+              307,
+              316,
+              327,
+              337,
+              348,
+              360,
+              373,
+              385,
+              399,
+              413,
+              428,
+              444,
+              462,
+              481
+            ]
+          }
+        ],
+        "method": "按列带灰度均值局部极小取下缘暗线，profile-1区间[1025,1120)阈值120、旗仪图9[305,485)阈值80，两图各14条；不计上沿和柱座。台阶斜向镜头，不按可见暗线间距换算踏深/升高。",
+        "resection": {
+          "profile_id": "north-cel2",
+          "run_source_id": "north-yun3",
+          "top_u_px": [
+            318,
+            514
+          ],
+          "foot_u_px": [
+            303,
+            533
+          ],
+          "rise_weak_m": 2.11,
+          "width_m": [
+            20.82,
+            24.44
+          ],
+          "uv_top_foot_px": [
+            [
+              341,
+              158
+            ],
+            [
+              360,
+              154
+            ],
+            [
+              373,
+              151
+            ],
+            [
+              341,
+              173
+            ],
+            [
+              360,
+              169
+            ],
+            [
+              373,
+              166
+            ]
+          ],
+          "formula": "先按cel2外侧窗底平台v284和地线v303求视差升高2.11m，再北院津云图3近缘明暗交线三点H=0与柱前平台线三点H=2.11反算，沿W315909335门廊外法向点积求两线间距。",
+          "signed_outward_from_midpoint_m": [
+            3.38,
+            3.67,
+            3.7,
+            8.97,
+            9.33,
+            9.41
+          ],
+          "difference_m": [
+            5.59,
+            5.66,
+            5.71
+          ],
+          "run_m": 5.65,
+          "uncertainty": "首末点约±2px，共用控制会抵消一部分偏差；约±2m总水平长，约±0.5m升高；楼前投影可能包含阴影或平台。地图左小段深3.26、右侧4.37m作为门廊，梯首边贴门廊而非按带偏差的绝对投点。14条独立下缘作均分曲线近似，非逐阶实测。"
+        }
+      },
+      "roof": {
+        "source_id": "north",
+        "direction_uv_px": [
+          [
+            1002,
+            802
+          ],
+          [
+            1041,
+            649
+          ]
+        ],
+        "origin_uv_px": [
+          1002,
+          802
+        ],
+        "formula": "D=unit(p1-p0), T=(D.v,-D.u); [x,d]=[(uv-p0)·D,(uv-p0)·T]/4.8. Orient along front left→right, d positive into building. Roof-local only, overhang and satellite parallax not removed.",
+        "traces": {
+          "south_cap": {
+            "uv_px": [
+              [
+                986,
+                803
+              ],
+              [
+                997,
+                765
+              ],
+              [
+                940,
+                754
+              ],
+              [
+                925,
+                786
+              ]
+            ],
+            "xd_m": [
+              [
+                -1.03,
+                3.18
+              ],
+              [
+                7.21,
+                2.91
+              ],
+              [
+                6.5,
+                14.99
+              ],
+              [
+                -0.73,
+                16.37
+              ]
+            ]
+          },
+          "north_cap": {
+            "uv_px": [
+              [
+                1017,
+                698
+              ],
+              [
+                1026,
+                658
+              ],
+              [
+                963,
+                644
+              ],
+              [
+                953,
+                684
+              ]
+            ],
+            "xd_m": [
+              [
+                21.77,
+                2.32
+              ],
+              [
+                30.31,
+                2.57
+              ],
+              [
+                29.89,
+                16.0
+              ],
+              [
+                21.3,
+                15.96
+              ]
+            ]
+          },
+          "lower_center": {
+            "uv_px": [
+              [
+                916,
+                749
+              ],
+              [
+                939,
+                661
+              ],
+              [
+                854,
+                641
+              ],
+              [
+                830,
+                724
+              ]
+            ],
+            "xd_m": [
+              [
+                6.27,
+                20.09
+              ],
+              [
+                25.22,
+                19.97
+              ],
+              [
+                24.89,
+                38.16
+              ],
+              [
+                6.9,
+                38.74
+              ]
+            ]
+          }
+        },
+        "note": "中段顶面对应东西向两端凸台；檐缘、落墙与卫星倾斜有系统差，端部超界为观测值，不能扩大建筑。橙色内院连接顶低于各翼，不能用主塔高度。",
+        "terminal_check": {
+          "source_id": "north-yun3",
+          "node_ids": [
+            3220368251,
+            3220368253,
+            12803378651
+          ],
+          "uv_px": [
+            [
+              412,
+              21
+            ],
+            [
+              158,
+              117
+            ],
+            [
+              216,
+              110
+            ]
+          ],
+          "h_m": [
+            21.68,
+            24.71,
+            22.99
+          ],
+          "residual_uv_px": [
+            0.98,
+            -2.11,
+            8.29
+          ],
+          "omit_each_control_building_m": {
+            "fansun": [
+              21.41,
+              24.77,
+              22.9
+            ],
+            "boling": [
+              22.42,
+              24.85,
+              23.18
+            ],
+            "ruiting": [
+              21.49,
+              24.58,
+              22.89
+            ],
+            "xiangyu": [
+              19.4,
+              21.44,
+              20.31
+            ]
+          },
+          "median_m": 22.99
+        },
+        "connector_check": {
+          "source_id": "north-yun3",
+          "node_ids": [
+            12803378650,
+            6387322232,
+            6387322228,
+            6387322229
+          ],
+          "uv_px": [
+            [
+              218,
+              126
+            ],
+            [
+              272,
+              115
+            ],
+            [
+              380,
+              92
+            ],
+            [
+              429,
+              85
+            ]
+          ],
+          "h_m": [
+            15.99,
+            16.35,
+            15.52,
+            14.56
+          ],
+          "residual_uv_px": [
+            5.23,
+            -1.28,
+            -3.2,
+            -7.15
+          ],
+          "omit_each_control_building_m": {
+            "fansun": [
+              15.84,
+              16.3,
+              15.44,
+              14.43
+            ],
+            "boling": [
+              16.07,
+              16.44,
+              15.67,
+              14.69
+            ],
+            "ruiting": [
+              15.8,
+              16.25,
+              15.55,
+              14.64
+            ],
+            "xiangyu": [
+              14.25,
+              14.6,
+              14.16,
+              13.51
+            ]
+          },
+          "median_m": 15.76
+        },
+        "profile": {
+          "source_ids": [
+            "gate-jw",
+            "gate-aerial-front",
+            "north-yun3",
+            "north-space17"
+          ],
+          "east_end_v_px": {
+            "north-cel2": [
+              97,
+              303
+            ],
+            "gate-jw": [
+              230,
+              416
+            ]
+          },
+          "tall_ends_h_m": 22.9,
+          "connectors_h_m": 14.68,
+          "lower_center": "north-yun3图中后楼连续沿北侧顶脊转向西侧，主体中央上方另见一排七个深窗；gate-aerial-front u495–647,v15–65。中央后院橙顶的顶面标高无直接依据。",
+          "uncertainty": "高翼独立取点内部高度分散约3m，低廊约2m；以正面校庆照弱透视值作图，后楼仅取连续可见檐线，仅在可见处刻窗。"
+        }
+      },
+      "terminal_axes": {
+        "south": {
+          "way": 315909335,
+          "nodes": [
+            3220368253,
+            12803378651
+          ],
+          "origin_EN_m": [
+            -155.7539,
+            -27.6274
+          ],
+          "end_EN_m": [
+            -151.2831,
+            -9.7414
+          ],
+          "x_unit_EN": [
+            0.242499,
+            0.970152
+          ],
+          "normal_out_EN": [
+            0.970152,
+            -0.242499
+          ],
+          "normal_azimuth_deg": 104.03,
+          "span_m": 18.4363
+        },
+        "south_arcade": {
+          "way": 315909335,
+          "nodes": [
+            12803378650,
+            6387322232
+          ],
+          "origin_EN_m": [
+            -155.0793,
+            -8.7828
+          ],
+          "end_EN_m": [
+            -151.3692,
+            4.4076
+          ],
+          "x_unit_EN": [
+            0.27076,
+            0.962647
+          ],
+          "normal_out_EN": [
+            0.962647,
+            -0.27076
+          ],
+          "normal_azimuth_deg": 105.71,
+          "span_m": 13.7023
+        },
+        "north_arcade": {
+          "way": 315909335,
+          "nodes": [
+            6387322228,
+            6387322229
+          ],
+          "origin_EN_m": [
+            -145.708,
+            37.9098
+          ],
+          "end_EN_m": [
+            -142.1823,
+            52.5981
+          ],
+          "x_unit_EN": [
+            0.23341,
+            0.972379
+          ],
+          "normal_out_EN": [
+            0.972379,
+            -0.23341
+          ],
+          "normal_azimuth_deg": 103.5,
+          "span_m": 15.1055
+        },
+        "north": {
+          "way": 315909335,
+          "nodes": [
+            6387322226,
+            3220368250
+          ],
+          "origin_EN_m": [
+            -135.922,
+            51.1779
+          ],
+          "end_EN_m": [
+            -132.3541,
+            66.4543
+          ],
+          "x_unit_EN": [
+            0.227434,
+            0.973794
+          ],
+          "normal_out_EN": [
+            0.973794,
+            -0.227434
+          ],
+          "normal_azimuth_deg": 103.15,
+          "span_m": 15.6876
+        }
+      },
+      "arcades": {
+        "source_id": "north-space17",
+        "right_u_visible": [
+          585,
+          717
+        ],
+        "second_third_arch_u_px": [
+          638,
+          691
+        ],
+        "outer_ring_width_px": [
+          45,
+          46
+        ],
+        "inner_width_px": [
+          35,
+          36
+        ],
+        "base_to_crown_reference": "north-cel2 u566–609: v303 foot, 282 spring, 264 inner crown, 259 outer, 252 band",
+        "right_window_u_px": [
+          [
+            619,
+            653
+          ],
+          [
+            671,
+            703
+          ]
+        ],
+        "v_px": [
+          [
+            258,
+            238
+          ],
+          [
+            228,
+            206
+          ]
+        ],
+        "left_axes_visible_u_px": [
+          148,
+          203
+        ],
+        "width_method": "右侧两道可辨拱心距53px，按元件跨度15.11m与津云图3右廊3跨约5.04m/跨，故净宽3.33–3.42m。左廊图17仅两道清楚，内侧第三拱另由profile-1、23交叉确认，见facade_constraints。图17前墙宽324px，连廊后退，按前墙比例直接乘53px约5.53m，有约10%系统差。",
+        "clear_width_m": [
+          3.33,
+          3.42
+        ],
+        "z_from_cel2_m": [
+          0.0,
+          2.33,
+          4.34,
+          4.89,
+          5.67
+        ],
+        "source_ids": [
+          "north-space17",
+          "north-cel2",
+          "north-yun3",
+          "gate-jw"
+        ]
+      },
+      "terminal_window_heights": {
+        "source_ids": [
+          "north-space17",
+          "north-yun3",
+          "gate-jw"
+        ],
+        "v_from_north_space17": [
+          [
+            126,
+            140
+          ],
+          [
+            162,
+            183
+          ],
+          [
+            192,
+            214
+          ],
+          [
+            227,
+            253
+          ],
+          [
+            267,
+            300
+          ]
+        ],
+        "roof_ground_v_px": [
+          98,
+          317
+        ],
+        "sample_u_px": 777,
+        "z_m": [
+          [
+            19.97,
+            18.51
+          ],
+          [
+            16.21,
+            14.01
+          ],
+          [
+            13.07,
+            10.77
+          ],
+          [
+            9.41,
+            6.69
+          ],
+          [
+            5.23,
+            1.78
+          ]
+        ],
+        "note": "右翼端部白带窗、外柱附近局部受树遮；南端图3 u168–217,v130–184能辨白带下三排、底层左窗和首层上方横带；其余树后不补。北端广场脚受人遮挡，±6px。"
+      },
+      "entrance_color_detail": {
+        "source_ids": [
+          "profile-1",
+          "north-flag1"
+        ],
+        "column_pick_px": {
+          "profile-1": {
+            "left_inner_shaft_u_px": [
+              512,
+              568
+            ],
+            "flutes_visible_u_px": [
+              521,
+              530,
+              538,
+              547,
+              554,
+              560
+            ],
+            "v_px": 650
+          },
+          "north-flag1": {
+            "second_axis_u_px": 348,
+            "capital_u_px": [
+              331,
+              366
+            ],
+            "beam_lower_v_px": 134,
+            "neck_lower_v_px": 151
+          }
+        },
+        "interpretation": "前半柱身可辨约六条竖向暗槽，背后数量未知。取正面可辨节奏，仅正面半圈作竖槽。"
+      }
+    },
+    "north-xizhai": {
+      "source_ids": [
+        "osm-map",
+        "north",
+        "north-sina36",
+        "north-cnr3",
+        "north-cns15",
+        "north-cnr"
+      ],
+      "orientation_evidence": "沿两排向西看，左为南排（一排），右为北排（二排），右排内侧有独立圆门，背后是翔宇楼一翼。通过巷口、廊下柱列、踏线和两排之间的投影宽复核。",
+      "unknown": "两排完整坡面、连续廊深、转角和前置横廊是否为独立构筑物，背巷立面、屋脊高度和现状门扇位置。",
+      "facades": {
+        "second_east": {
+          "way": 682064895,
+          "nodes": [
+            6387322264,
+            6387322265
+          ],
+          "origin_EN_m": [
+            -116.1152,
+            -42.1487
+          ],
+          "end_EN_m": [
+            -114.3807,
+            -35.8422
+          ],
+          "x_unit_EN": [
+            0.265189,
+            0.964197
+          ],
+          "normal_out_EN": [
+            0.964197,
+            -0.265189
+          ],
+          "normal_azimuth_deg": 105.38,
+          "span_m": 6.5407,
+          "source_id": "north-sina36",
+          "method": "front",
+          "baseline_u_px": [
+            358,
+            614
+          ],
+          "v0_px": 409,
+          "datum": "二排门下地面，非人行沿",
+          "m_per_px": 0.0255494,
+          "locator": "巷口右转角至右侧门洞外墙尽端。右缘下部树前可辨，上部遮挡。",
+          "features": {
+            "arch": {
+              "u_px": [
+                384,
+                421
+              ],
+              "x_m": [
+                0.66,
+                1.61
+              ],
+              "v_px": [
+                409,
+                349,
+                331
+              ],
+              "z_m": [
+                0.0,
+                1.53,
+                1.99
+              ],
+              "labels": [
+                "地面",
+                "起拱",
+                "弧顶"
+              ],
+              "note": "深色门洞，后期照片可核弧形及色彩，不能沿照片做字形粘贴。"
+            },
+            "tile": {
+              "v_px": [
+                409,
+                297,
+                280,
+                266
+              ],
+              "z_m": [
+                0.0,
+                2.86,
+                3.3,
+                3.65
+              ],
+              "labels": [
+                "墙脚",
+                "檐下深梁",
+                "瓦口",
+                "浅棕瓦面高缘"
+              ]
+            },
+            "post_axes_projected": {
+              "u_px": [
+                379,
+                523
+              ],
+              "x_m": [
+                0.54,
+                4.22
+              ],
+              "v_px": [
+                418,
+                296
+              ],
+              "z_m": [
+                -0.23,
+                2.89
+              ],
+              "note": "在墙前一排，进深不明，横向投影。"
+            }
+          },
+          "crosscheck": {
+            "gap_u_px": [
+              220,
+              358
+            ],
+            "gap_width_m": 3.46,
+            "gap_by_photo_m": 3.53,
+            "source_id": "north-cnr3",
+            "arch_u_px": [
+              695,
+              1220
+            ],
+            "spring_v_px": 790,
+            "crown_v_px": 537,
+            "rise_width_ratio": 0.48,
+            "note": "实拍门拱矢跨比0.48；图36约18/37=0.49。新近近照左右边缘之外不补。"
+          },
+          "uncertainty": {
+            "pick_px": 10,
+            "sensitivity": "端墙跨度约6.54m，±10px选点约0.26m；门洞只约37px宽，两端非全然共面，巷口对侧开间和墙高取约±0.6m。"
+          }
+        },
+        "first_east": {
+          "way": 682064896,
+          "nodes": [
+            6387322268,
+            6387322269
+          ],
+          "origin_EN_m": [
+            -120.8789,
+            -51.0352
+          ],
+          "end_EN_m": [
+            -119.1613,
+            -44.8953
+          ],
+          "x_unit_EN": [
+            0.269388,
+            0.963032
+          ],
+          "normal_out_EN": [
+            0.963032,
+            -0.269388
+          ],
+          "normal_azimuth_deg": 105.63,
+          "span_m": 6.3757,
+          "source_id": "north-sina36",
+          "method": "front",
+          "baseline_u_px": [
+            -34.289977591636585,
+            220
+          ],
+          "v0_px": 411,
+          "datum": "一排东头墙根",
+          "m_per_px": 0.0250725,
+          "locator": "左角裁去，u220对准右端，横尺借相邻巷口u220..358沿端墙轴投影宽3.46m，负u为计算原点，不是原图选点。",
+          "features": {
+            "window": {
+              "u_px": [
+                75,
+                120
+              ],
+              "x_m": [
+                2.74,
+                3.87
+              ],
+              "v_px": [
+                377,
+                299
+              ],
+              "z_m": [
+                0.85,
+                2.81
+              ],
+              "note": "可见红褐格窗，檐影遮上沿。"
+            },
+            "tile": {
+              "v_px": [
+                411,
+                290,
+                268,
+                247
+              ],
+              "z_m": [
+                0.0,
+                3.03,
+                3.59,
+                4.11
+              ]
+            },
+            "stepped_gable": {
+              "uv_px": [
+                [
+                  1,
+                  178
+                ],
+                [
+                  59,
+                  178
+                ],
+                [
+                  59,
+                  157
+                ],
+                [
+                  101,
+                  157
+                ],
+                [
+                  101,
+                  178
+                ],
+                [
+                  142,
+                  178
+                ],
+                [
+                  142,
+                  196
+                ],
+                [
+                  166,
+                  196
+                ],
+                [
+                  202,
+                  216
+                ],
+                [
+                  218,
+                  216
+                ],
+                [
+                  218,
+                  246
+                ]
+              ],
+              "xz_m": [
+                [
+                  0.88,
+                  5.84
+                ],
+                [
+                  2.34,
+                  5.84
+                ],
+                [
+                  2.34,
+                  6.37
+                ],
+                [
+                  3.39,
+                  6.37
+                ],
+                [
+                  3.39,
+                  5.84
+                ],
+                [
+                  4.42,
+                  5.84
+                ],
+                [
+                  4.42,
+                  5.39
+                ],
+                [
+                  5.02,
+                  5.39
+                ],
+                [
+                  5.92,
+                  4.89
+                ],
+                [
+                  6.33,
+                  4.89
+                ],
+                [
+                  6.33,
+                  4.14
+                ]
+              ],
+              "note": "u166..202为树干遮挡，跨区不连。左端超框，不外推山花。"
+            }
+          },
+          "uncertainty": {
+            "scale": "u220左侧见约5.5m，受透视和跨平面标尺影响，约0.8m误差，山墙左端缺失。"
+          }
+        }
+      },
+      "axes": {
+        "first": {
+          "way": 682064896,
+          "nodes": [
+            6387322268,
+            6387322269
+          ],
+          "origin_EN_m": [
+            -120.8789,
+            -51.0352
+          ],
+          "end_EN_m": [
+            -119.1613,
+            -44.8953
+          ],
+          "x_unit_EN": [
+            0.269388,
+            0.963032
+          ],
+          "normal_out_EN": [
+            0.963032,
+            -0.269388
+          ],
+          "normal_azimuth_deg": 105.63,
+          "span_m": 6.3757
+        },
+        "second": {
+          "way": 682064895,
+          "nodes": [
+            6387322264,
+            6387322265
+          ],
+          "origin_EN_m": [
+            -116.1152,
+            -42.1487
+          ],
+          "end_EN_m": [
+            -114.3807,
+            -35.8422
+          ],
+          "x_unit_EN": [
+            0.265189,
+            0.964197
+          ],
+          "normal_out_EN": [
+            0.964197,
+            -0.265189
+          ],
+          "normal_azimuth_deg": 105.38,
+          "span_m": 6.5407
+        }
+      },
+      "roof": {
+        "spans_check": [
+          {
+            "source_id": "north",
+            "uv_px": [
+              [
+                977,
+                1017
+              ],
+              [
+                1171,
+                1073
+              ]
+            ],
+            "length_px": 201.92,
+            "length_m": 42.07,
+            "compared_osm_length_m": 40.31,
+            "difference_m": 1.76,
+            "locator": "南排暗瓦边，树冠掩映"
+          },
+          {
+            "source_id": "north",
+            "uv_px": [
+              [
+                995,
+                961
+              ],
+              [
+                1161,
+                1009
+              ]
+            ],
+            "length_px": 172.8,
+            "length_m": 36.0,
+            "compared_osm_length_m": 35.18,
+            "difference_m": 0.82,
+            "locator": "北排北侧暗边"
+          }
+        ],
+        "note": "南北排等高关系不能只由地图推断，东端瓦口分别量取。"
+      }
+    },
+    "north-hanying": {
+      "source_ids": [
+        "osm-map",
+        "north",
+        "north-yun3",
+        "north-martyr2",
+        "north-martyr7",
+        "north-architect1",
+        "north-architect3",
+        "north-architect6",
+        "north-architect7",
+        "north-cel2"
+      ],
+      "orientation_evidence": "图3中桥北与范孙楼之间，转折屋顶平面与西侧连翼、东侧外伸体均可对应；纪念活动背景仅局部，不能定位每扇。",
+      "unknown": "现状各层通窗序列、门、底足外立面、北侧折入深度与OSM不完全闭合；不推内廊。",
+      "facades": {},
+      "roof": {
+        "mask": "图3主要可见为浅灰平顶，白色突起、阴影、绿荫内缺口不拟合屋面设备。",
+        "transfer": {
+          "source_id": "north-yun3",
+          "node_ids": [
+            6387322247,
+            6387322248,
+            6387322251,
+            6387322252,
+            6387322253,
+            6387322238,
+            6387322241,
+            6387322242,
+            6387322245
+          ],
+          "uv_px": [
+            [
+              216,
+              243
+            ],
+            [
+              303,
+              331
+            ],
+            [
+              376,
+              303
+            ],
+            [
+              373,
+              300
+            ],
+            [
+              410,
+              285
+            ],
+            [
+              386,
+              268
+            ],
+            [
+              327,
+              222
+            ],
+            [
+              308,
+              208
+            ],
+            [
+              238,
+              230
+            ]
+          ],
+          "h_m": [
+            13.61,
+            13.68,
+            13.95,
+            13.84,
+            13.92,
+            13.85,
+            14.3,
+            14.17,
+            13.74
+          ],
+          "residual_uv_px": [
+            -1.39,
+            -0.93,
+            3.8,
+            2.72,
+            0.53,
+            1.86,
+            5.42,
+            5.41,
+            6.14
+          ],
+          "omit_each_control_building_m": {
+            "fansun": [
+              13.08,
+              12.54,
+              13.1,
+              13.01,
+              13.24,
+              13.27,
+              13.9,
+              13.83,
+              13.21
+            ],
+            "boling": [
+              13.6,
+              13.66,
+              13.79,
+              13.67,
+              13.68,
+              13.65,
+              14.19,
+              14.08,
+              13.7
+            ],
+            "ruiting": [
+              13.75,
+              13.86,
+              14.22,
+              14.11,
+              14.24,
+              14.17,
+              14.56,
+              14.38,
+              13.87
+            ],
+            "xiangyu": [
+              12.49,
+              13.14,
+              13.42,
+              13.3,
+              13.37,
+              13.2,
+              13.34,
+              13.14,
+              12.71
+            ]
+          },
+          "median_m": 13.85
+        },
+        "span_check": {
+          "source_id": "north",
+          "uv_px": [
+            [
+              1229,
+              1033
+            ],
+            [
+              1444,
+              1052
+            ]
+          ],
+          "length_px": 215.84,
+          "length_m": 44.97,
+          "compared_osm_length_m": 45.11,
+          "difference_m": -0.14,
+          "locator": "南向长边"
+        },
+        "uncertainty": "同面9角反算13.6–14.3m，中位数约13.9m；逐楼留一12.5–14.6m。树和阴影掩映，竖向约±2m，整体平面误差按地图5m量级。"
+      },
+      "axis": {
+        "way": 682064892,
+        "nodes": [
+          6387322247,
+          6387322248
+        ],
+        "origin_EN_m": [
+          -98.615,
+          -40.763
+        ],
+        "end_EN_m": [
+          -53.6967,
+          -44.9205
+        ],
+        "x_unit_EN": [
+          0.995744,
+          -0.092162
+        ],
+        "normal_out_EN": [
+          -0.092162,
+          -0.995744
+        ],
+        "normal_azimuth_deg": 185.29,
+        "span_m": 45.1103
+      }
+    },
+    "north-dining": {
+      "source_ids": [
+        "osm-map",
+        "north",
+        "north-yun3",
+        "north-yun7",
+        "north-architect1",
+        "north-architect3",
+        "north-architect6",
+        "north-architect7",
+        "north-cel2"
+      ],
+      "orientation_evidence": "W682064889/890四角圆转，西楼和食堂身份未闭合，同址不重复。津云图3上部低台在尖角红墙东侧，图7北楼廊尽头红砖浅格窗。",
+      "unknown": "楼名对应、内环是否露天、两侧上层及其屋面转折、各面开窗位置和底层高度。",
+      "facades": {},
+      "axis": {
+        "way": 682064889,
+        "nodes": [
+          6387322205,
+          6387322200
+        ],
+        "origin_EN_m": [
+          -109.413,
+          70.1026
+        ],
+        "end_EN_m": [
+          -89.0388,
+          64.1692
+        ],
+        "x_unit_EN": [
+          0.960115,
+          -0.279605
+        ],
+        "normal_out_EN": [
+          -0.279605,
+          -0.960115
+        ],
+        "normal_azimuth_deg": 196.24,
+        "span_m": 21.2206
+      },
+      "roof": {
+        "transfer": {
+          "source_id": "north-yun3",
+          "node_ids": [
+            6387322205,
+            6387322200
+          ],
+          "uv_px": [
+            [
+              522,
+              100
+            ],
+            [
+              552,
+              121
+            ]
+          ],
+          "h_m": [
+            14.13,
+            15.31
+          ],
+          "residual_uv_px": [
+            10.8,
+            13.53
+          ],
+          "omit_each_control_building_m": {
+            "fansun": [
+              14.2,
+              15.49
+            ],
+            "boling": [
+              14.26,
+              15.33
+            ],
+            "ruiting": [
+              14.53,
+              15.87
+            ],
+            "xiangyu": [
+              13.21,
+              14.24
+            ]
+          },
+          "median_m": 14.72
+        },
+        "spans_check": [
+          {
+            "source_id": "north",
+            "uv_px": [
+              [
+                1214,
+                405
+              ],
+              [
+                1285,
+                426
+              ]
+            ],
+            "length_px": 74.04,
+            "length_m": 15.43,
+            "compared_osm_length_m": 15.45,
+            "difference_m": -0.02,
+            "locator": "内侧长边"
+          },
+          {
+            "source_id": "north",
+            "uv_px": [
+              [
+                1214,
+                405
+              ],
+              [
+                1198,
+                471
+              ]
+            ],
+            "length_px": 67.91,
+            "length_m": 14.15,
+            "compared_osm_length_m": 13.75,
+            "difference_m": 0.4,
+            "locator": "内侧短边"
+          }
+        ],
+        "note": "仅南侧低屋面两角u522..552，向东与北分级抬高，屋顶内缘下折，不能封死天井或复制一层。两角横向误差11–14px（约4–5m）大于其它建筑，单照片量级约±3m，转角和檐深未知，名称另核。",
+        "higher_north": {
+          "source_id": "north-yun3",
+          "node_ids": [
+            6387322194,
+            6387322195,
+            6387322196,
+            6387322209,
+            6387322648
+          ],
+          "uv_px": [
+            [
+              608,
+              77
+            ],
+            [
+              602,
+              75
+            ],
+            [
+              596,
+              75
+            ],
+            [
+              589,
+              75
+            ],
+            [
+              568,
+              78
+            ]
+          ],
+          "h_m": [
+            16.99,
+            17.15,
+            16.85,
+            16.77,
+            17.39
+          ],
+          "residual_uv_px": [
+            10.96,
+            11.06,
+            10.17,
+            9.31,
+            5.95
+          ],
+          "omit_each_control_building_m": {
+            "fansun": [
+              17.12,
+              17.26,
+              16.94,
+              16.83,
+              17.4
+            ],
+            "boling": [
+              17.29,
+              17.47,
+              17.16,
+              17.07,
+              17.64
+            ],
+            "ruiting": [
+              17.59,
+              17.74,
+              17.41,
+              17.3,
+              17.88
+            ],
+            "xiangyu": [
+              15.79,
+              15.91,
+              15.67,
+              15.61,
+              16.17
+            ]
+          },
+          "median_m": 16.99
+        },
+        "break_line": {
+          "source_id": "north",
+          "uv_px": [
+            [
+              1177,
+              429
+            ],
+            [
+              1218,
+              439
+            ],
+            [
+              1278,
+              456
+            ],
+            [
+              1323,
+              472
+            ]
+          ],
+          "note": "横向交界可见，内侧有较暗凹区。只区分两条屋面可见带；中间口上方不判断是否有采光顶。"
+        }
+      }
+    }
+  }
+}

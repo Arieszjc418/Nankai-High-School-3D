@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "campus_identity": "天津市南开中学本部",
+  "address": "天津市南开区南开四马路22号",
+  "south_entrance": "南开四马路36号",
+  "observations_through": "2026-12-14",
+  "frame": {
+    "crs": "EPSG:32650", "origin_lonlat": [117.1661091, 39.1304601],
+    "origin": "OSM node 6387322624 · 北院东门地面相对零点，非海拔或测量控制桩",
+    "blender": "E,N,H", "gltf": "E,H,-N", "unit": "m"
+  },
+  "entry": "outputs/rebuild/current",
+  "interpretation": {
+    "sources": ["prior-campus", "archive", "alumni-walk-02"],
+    "reference_version": "8ab5a051df62486161dd89bb7044ca4e5055f8bee30170bc9408f443966c0822",
+    "scope": "实景与配准优先。旧工程仅用于局部推定补全；推定项不计为现场观测。"
+  },
+  "historical_only": ["archive/pre-rebuild-20261214T125448Z.tar", "Beiyuan-011", "Nankai-Xiangyu-v011.html", "Nankai-Campus.html", "outputs/Nankai-Campus.blend", "outputs/Nankai-Campus.glb"]
+}
