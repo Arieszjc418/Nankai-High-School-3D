@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f5f0">
+<title>天津南开中学 · 双院建筑图志</title>
+<!-- styles -->
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/></symbol>
+  <symbol id="i-places" viewBox="0 0 24 24"><path d="M4 5h16M4 12h11M4 19h16"/><circle cx="19" cy="12" r="1.5"/></symbol>
+  <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="M5 14l2-5 5-1 4 5 4 1m-8-6-2 7 5 2 1 5m-6-7-5 6"/></symbol>
+  <symbol id="i-tour" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="6" r="2.5"/><path d="M7.5 18H17a3 3 0 000-6H7a3 3 0 010-6h9.5"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 16l5-5 5 5 3-3 5 5"/><circle cx="15" cy="9" r="1.5"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6M15 5h6v14h-6M3 16l5-5 1 1m6 2 2-2 4 4"/></symbol>
+  <symbol id="i-options" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.3"/><circle cx="15" cy="17" r="2.3"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></symbol>
+  <symbol id="i-clean" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+</svg>
+<main id="stage" aria-label="校园三维场景">
+  <div id="frame">
+    <canvas id="campus" tabindex="0" aria-label="三维模型，拖动环绕，滚轮缩放，右键平移，双击聚焦"></canvas>
+    <div id="plate" hidden>
+      <img id="photograph" alt="">
+      <span>实拍</span><span>模型</span><i></i>
+      <input type="range" min="0" max="100" value="50" id="split" aria-label="实拍与模型分界">
+    </div>
+  </div>
+</main>
+<div id="chrome" hidden>
+  <header>
+    <button id="home" title="返回双院总览 · Esc" aria-label="天津南开中学，返回双院总览">
+      <svg class="mark" viewBox="0 0 64 48" aria-hidden="true">
+        <path d="M17 17V7H47V17M15 7H49M16 4H48M21 4V2H26V4M38 4V2H43V4M21 10V13M26.5 10V13M32 10V13M37.5 10V13M43 10V13"/>
+        <path d="M2 17H62L60 20H4ZM6 20V43H11V20M17 20V43H22V20M42 20V43H47V20M53 20V43H58V20M22 25H42M2 43H62M8 46H56"/>
+        <path stroke-width="2.5" d="M6 40H11M17 40H22M42 40H47M53 40H58"/>
+      </svg>
+      <span><strong>天津南开中学</strong><small>双院建筑图志 <b>/</b> <span lang="en">Nankai Atlas</span></small></span>
+    </button>
+    <nav aria-label="校园范围" id="zones">
+      <button data-view="campus">双院总览</button><button data-view="north">北院</button><button data-view="south">南院</button>
+    </nav>
+    <div class="tools">
+      <button data-panel="map" title="地图 · M" aria-label="地图"><svg><use href="#i-map"/></svg><span>地图</span></button>
+      <button id="capture" title="保存模型截图" aria-label="保存模型截图"><svg><use href="#i-camera"/></svg></button>
+      <button id="hide" title="净屏 · H" aria-label="净屏"><svg><use href="#i-clean"/></svg></button>
+      <button data-panel="options" title="显示与操作" aria-label="显示与操作"><svg><use href="#i-options"/></svg></button>
+    </div>
+  </header>
+  <section id="legend" aria-label="当前视点">
+    <div><i></i><span id="mode"></span><span id="lighting" hidden>展示光照 · 非历史实景</span></div>
+    <h1 id="view-title"></h1>
+  </section>
+  <aside id="scale" aria-label="相机控制">
+    <div class="compass" aria-label="北向"><div id="north"><b>N</b><svg viewBox="0 0 24 36"><path d="M12 2L18 19H6Z"/><path d="M12 34L18 19H6Z"/></svg></div></div>
+    <div class="zoom"><button id="zoom-in" aria-label="放大"><svg><use href="#i-plus"/></svg></button><button id="zoom-out" aria-label="缩小"><svg><use href="#i-minus"/></svg></button></div>
+  </aside>
+  <nav id="dock" aria-label="浏览工具">
+    <button data-panel="places"><svg><use href="#i-places"/></svg>地点</button>
+    <button id="walk" title="步行 · F"><svg><use href="#i-walk"/></svg><span id="walk-label">步行</span></button>
+    <button data-panel="routes"><svg><use href="#i-tour"/></svg>路线</button>
+    <button id="compare" title="实拍对照 · B"><svg><use href="#i-compare"/></svg>对照</button>
+    <button id="gallery" title="渲染图册 · G"><svg><use href="#i-photo"/></svg>图册</button>
+  </nav>
+  <footer><button data-panel="evidence">天津本部 · 含推定复原 <span>资料说明 ↗</span></button><span id="hint">拖动环绕　滚轮缩放　双击聚焦</span></footer>
+  <div id="player" hidden>
+    <button id="pause"></button><input id="seek" aria-label="路线进度" type="range" min="0" max="10000" value="0">
+    <output id="percent"></output><button id="takeover">接管</button><button id="stop" aria-label="结束路线"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div id="pad" aria-label="步行方向" hidden>
+    <button data-key="w" aria-label="前进"><svg><use href="#i-up"/></svg></button>
+    <button data-key="a" aria-label="左移"><svg><use href="#i-up"/></svg></button>
+    <button data-key="s" aria-label="后退"><svg><use href="#i-up"/></svg></button>
+    <button data-key="d" aria-label="右移"><svg><use href="#i-up"/></svg></button>
+  </div>
+  <section id="comparison" hidden>
+    <div><strong id="photo-title">照片对照</strong><small id="photo-credit"></small></div>
+    <button id="next-photo">切换机位</button><button id="exit-compare">退出对照</button>
+  </section>
+  <aside id="sheet" hidden>
+    <div class="bar"><h2 id="panel-title"></h2><button id="close" aria-label="关闭面板"><svg><use href="#i-close"/></svg></button></div>
+    <section id="places" hidden><input type="search" aria-label="搜索地点" id="filter" placeholder="搜索地点或视角"><div class="rows" id="view-list"></div></section>
+    <section id="routes" hidden><p>按模型内连续地面和碰撞检查开放，非现场导航。</p><div class="rows" id="route-list"></div></section>
+    <section id="map" hidden><div class="map-title"><span>↑ 北</span><output id="coordinates"></output></div><svg id="plan" aria-label="校园地图"></svg><p>箭头为观察中心或步行位置。点选轮廓查看地点。虚线为待核范围，不作通行依据。</p><small id="map-credit"></small></section>
+    <section id="options" hidden>
+      <div class="rows"><button id="light">光照 <span>中性日景</span></button><button id="fast">流畅模式 <span>关</span></button>
+        <button id="layout">平面与庭院 <kbd>C</kbd></button><button id="save">保存模型截图 <svg><use href="#i-camera"/></svg></button><button id="clean">净屏 <kbd>H</kbd></button>
+        <button data-panel="evidence">资料与覆盖范围 <span>↗</span></button></div>
+      <h3>操作</h3><p>拖动环绕，右键或双指平移，滚轮或捏合缩放。双击模型聚焦。步行时拖动转向，方向键或 WASD 移动，按住 Shift 加速。</p>
+      <p>F 步行　M 地图　B 对照　G 图册<br>L 光照　1–7 翔宇楼视角　Esc 返回<br>空格暂停或继续，移动键接管路线。</p>
+      <p>步行不限地图边界，实体墙和立柱会挡路。靠近校门会自动开门，走远后复位。可在廊下或桥下的近景按 F 原地起步。</p>
+      <h3>本机绘制数据</h3><output id="metrics"></output>
+    </section>
+    <section id="evidence" hidden>
+      <p id="notice"></p><p id="geography"></p><p id="attribution"></p>
+      <small>校名以马善政楷书排印，非原笔迹。图志采用 Noto Serif CJK SC 与 Noto Sans CJK SC 字体子集，依 SIL OFL 1.1 授权。</small>
+      <h3>资产记录</h3><div id="coverage"></div>
+    </section>
+  </aside>
+</div>
+<button id="restore" hidden aria-label="恢复界面" title="恢复界面 · H"><svg><use href="#i-clean"/></svg></button>
+<dialog id="album" aria-label="渲染图册">
+  <div class="bar"><h2 id="caption"></h2><button id="close-gallery" aria-label="关闭图册"><svg><use href="#i-close"/></svg></button></div>
+  <img id="print" alt=""><small id="print-credit"></small>
+  <div class="controls"><button id="prev">上一张</button><span id="folio"></span><button id="next">下一张</button><button id="visit">前往视点</button></div>
+</dialog>
+<div id="status" role="status">正在打开双院建筑图志…</div>

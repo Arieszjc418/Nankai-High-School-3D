@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+id = "nankai_studio"
+version = "1.2.0"
+name = "Nankai Studio"
+tagline = "Review evidence and edit Tianjin Nankai campus assets"
+maintainer = "Campus Studio"
+type = "add-on"
+tags = ["3D View", "Object"]
+blender_version_min = "5.3.1"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read project evidence and save validated asset sources"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", "*.zip", "/.git/"]

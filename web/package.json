@@ -1,0 +1,6 @@
+{
+  "name": "campus-viewer", "private": true, "type": "module",
+  "scripts": {"check":"tsc --noEmit", "build":"node tools/build.mjs", "test:unit":"node --test tests/*.test.ts", "test:browser":"playwright test"},
+  "dependencies": {"three":"0.187.0", "ajv":"8.20.0"},
+  "devDependencies": {"@types/three":"0.187.0", "esbuild":"0.28.2", "typescript":"7.0.2", "@playwright/test":"1.66.0", "gltf-validator":"2.0.0-dev.3.10", "json-schema-to-typescript":"16.0.0"}
+}
