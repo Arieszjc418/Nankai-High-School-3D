@@ -11,7 +11,7 @@ import subprocess
 import tempfile
 from .core import ROOT, BUILD, STUDIO, Failure, ToolResult, atomic, confined, digest, locked, read, sha
 from .build import build_all, version
-from .blender_runner import invoke
+from .blender_runner import export_device, invoke
 from .review import asset_review
 from .evidence import catalog, coverage_report
 from .manifest import CampusManifest
@@ -34,7 +34,7 @@ def project_digest():
               'pyproject.toml','uv.lock','web/*.json','web/src/*','web/tools/*.mjs','web/tests/*.ts',
               'web/playwright.config.ts','.omp/skills/blender-*/scripts/*.py')
     files={str(p.relative_to(ROOT)):sha(p) for pattern in patterns for p in ROOT.glob(pattern) if p.is_file()}
-    return digest({'schema':1,'files':files,'blender':version()})
+    return digest({'schema':1,'files':files,'blender':version(),'cycles':export_device()})
 
 
 def checksums(folder):

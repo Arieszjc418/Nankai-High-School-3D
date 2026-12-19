@@ -15,6 +15,8 @@ npm --prefix web ci
 uv run --locked campus preview
 ```
 
+出图优先用显卡，没有兼容显卡的机器可用 CPU。要限定设备，在构建命令前加 `CAMPUS_CYCLES_DEVICE=ONEAPI`（Intel）、`OPTIX` / `CUDA`（NVIDIA）、`HIP`（AMD）或 `METAL`（Apple）。指定显卡后若找不到设备，或光追、降噪回退到 CPU，构建会报错。实际设备见日志中的 `Path tracing on` 和 `Denoising on`。Intel 显卡在 Linux 上需要带 SYCL 降噪的 Blender 和 [Level Zero 光追库](https://github.com/intel/level-zero-raytracing-support)。
+
 用支持 WebGL 2 的浏览器打开 `.build/preview/Nankai-Campus.html`。模型、图册、字体和程序已嵌入，复制这一个文件即可离线游览。同目录的 `.blend` 可用 Blender 编辑，`.glb` 可导入其他三维工具。预览会在后台构建模型并渲染八张图，重新运行时请将手工编辑的成品另存。
 
 - 首页默认从北院正门向校内步行。左右滑动或按方向键换地点后，可从所选地点出发或环看。点「双院全景」进入沙盘，点地标查看建筑，点罗盘复位，点左上角校徽回首页。比例尺只表示模型距离。
