@@ -21,7 +21,7 @@ const data: CampusManifest = {
   ],
 };
 
-test('manual approach opens all trim, holds the gate during passage and closes after leaving from either side', () => {
+test('the north grille and crest slide together, clear the wicket and close after travel in either direction', () => {
   const asset_id = 'north-east-gate';
   const view = { ...data.views[0], id: 'gate', asset_id };
   const portal: CampusManifest = { ...data, views: [view], routes: [], navigation: { surfaces: [
@@ -64,16 +64,25 @@ test('manual approach opens all trim, holds the gate during passage and closes a
     assert.ok(state.walk());
     assert.ok(visibleBounds(rail).equals(closedRail));
     travel('w', 8);
-    const opening = visibleBounds(rail).min.z;
-    assert.ok(opening < -.1 && opening > -2.8);
-    // Releasing the key must not stop rendering midway through the swing.
-    for (let i = 0; i < 10; i++) state.step(.1);
-    assert.ok(visibleBounds(rail).min.z < -2.9);
-    assert.ok(visibleBounds(badge).min.x > 2.5);
+    const opening = visibleBounds(rail);
+    const dx = opening.min.x - closedRail.min.x;
+    assert.ok(dx < -.1 && opening.max.x > 1.5);
+    assert.equal(opening.min.z, closedRail.min.z);
+    assert.equal(opening.max.z, closedRail.max.z);
+    assert.ok(Math.abs(visibleBounds(badge).getCenter(new Vector3()).x - (.5 + dx)) < 1e-6);
+    assert.ok(visibleBounds(wicket).max.x > -3.3);
+    // At one second the main gate is still sliding, with the wicket parked.
+    for (let i = 0; i < 6; i++) state.step(.1);
+    assert.ok(visibleBounds(rail).max.x < opening.max.x && visibleBounds(rail).max.x > -2);
+    assert.ok(visibleBounds(wicket).max.x > -3.3);
+    for (let i = 0; i < 19; i++) state.step(.1);
+    assert.ok(visibleBounds(rail).max.x < -4.5);
+    assert.equal(visibleBounds(rail).min.z, closedRail.min.z);
+    assert.ok(visibleBounds(badge).max.x < -4.5);
     assert.ok(visibleBounds(wicket).max.x < -4.2);
     assert.ok(visibleBounds(pier).equals(staticPier));
-    travel('w', 25);
-    assert.ok(Math.abs(state.foot.z) < .1);
+    travel('w', 15);
+    assert.ok(Math.abs(state.foot.z) < .2);
     const crossing = state.foot.clone(), openRail = visibleBounds(rail);
     state.comparison = viewPose(view, 1);
     state.step(60);
@@ -81,25 +90,70 @@ test('manual approach opens all trim, holds the gate during passage and closes a
     state.comparison = null;
     state.step(0);
     assert.ok(state.foot.equals(crossing) && visibleBounds(rail).equals(openRail));
-    travel('w', 6);
-    // The swung panel itself is solid, not a disabled collision proxy.
-    travel('d', 16);
-    assert.ok(state.foot.x > 2 && state.foot.x < 2.75);
-    travel('a', 11);
-    travel('w', 36);
-    assert.ok(state.foot.z < -8);
-    for (let i = 0; i < 10; i++) state.step(.1);
+    travel('w', 9);
+    // Go past the tip of the open wicket before crossing the courtyard.
+    // The old swing is free, while the parked grille is still solid.
+    travel('d', 12);
+    assert.ok(state.foot.x > 3.4);
+    travel('a', 29);
+    travel('s', 10);
+    assert.ok(state.foot.x < -5 && state.foot.z < -.24 && state.foot.z > -.45, state.foot.toArray().join());
+    travel('w', 8);
+    travel('d', 17);
+    travel('w', 38);
+    assert.ok(state.foot.z < -13);
+    for (let i = 0; i < 28; i++) state.step(.1);
     assert.ok(visibleBounds(rail).equals(closedRail));
-    travel('s', 18, true);
-    assert.ok(state.foot.z > -2 && visibleBounds(rail).equals(openRail));
     travel('s', 24, true);
-    assert.ok(state.foot.z > 8);
-    for (let i = 0; i < 10; i++) state.step(.1);
+    assert.ok(state.foot.z > -2 && state.foot.z < 0);
+    assert.ok(visibleBounds(rail).max.x > 0);
+    travel('s', 30, true);
+    assert.ok(state.foot.z > 13);
+    for (let i = 0; i < 28; i++) state.step(.1);
     assert.ok(visibleBounds(rail).equals(closedRail));
     state.orbit();
     state.step(0);
     assert.ok(rail.visible && badge.visible && wicket.visible && pier.visible);
     assert.ok(state.pose.camera.position.equals(new Vector3(...view.position)));
+  } finally {
+    state.gates.dispose();
+    state.navigation.dispose();
+  }
+});
+
+test('analog walk is proportional, follows yaw not pitch and cannot stack speed with strafe or sprint', () => {
+  const view = data.views[0];
+  const state = new ViewerState(data, view, viewPose(view, 1));
+  try {
+    assert.ok(state.walk());
+    const start = state.foot.clone();
+    state.eye.rotation.set(1.4, -Math.PI / 2, 0);
+    state.stick.set(.3, -.4);
+    state.step(.1);
+    assert.ok(Math.abs(state.foot.x - start.x - .256) < 1e-6);
+    assert.ok(Math.abs(state.foot.z - start.z - .192) < 1e-6);
+    start.copy(state.foot);
+    state.keys.add('w');
+    state.keys.add('d');
+    state.step(.1);
+    assert.ok(Math.abs(state.foot.distanceTo(start) - .64) < 1e-6);
+    start.copy(state.foot);
+    state.keys.add('shift');
+    state.step(.1);
+    assert.ok(Math.abs(state.foot.distanceTo(start) - 1.28) < 1e-6);
+    state.stop();
+    start.copy(state.foot);
+    state.stick.set(0, -1);
+    state.sprint = .5;
+    state.step(.1);
+    assert.ok(Math.abs(state.foot.distanceTo(start) - .96) < 1e-6);
+    start.copy(state.foot);
+    state.stop();
+    assert.equal(state.step(.1), false);
+    assert.ok(start.equals(state.foot));
+    state.keys.add('w');
+    state.step(.1);
+    assert.ok(Math.abs(state.foot.distanceTo(start) - .64) < 1e-6);
   } finally {
     state.gates.dispose();
     state.navigation.dispose();

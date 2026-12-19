@@ -22,13 +22,13 @@ const web = resolve(import.meta.dirname, '..');
 //   subset() { uv run --locked --with fonttools==4.69.1 --with brotli==1.2.1 pyftsubset "$@" --flavor=woff2 --name-IDs=0,1,2,3,4,5,6,13,14; }
 //   subset assets/fonts/MaShanZheng-Regular.ttf --text=天津南开中学 --output-file=assets/fonts/AtlasWordmark.woff2
 //   titles() { cat studio/{cameras,inventory,plate-key,routes}.json src/campus_studio/plates.py; }
-//   panels='双院总览北南地点索引漫游路线地图显示与操作资料范围本机绘制数据资产记录'
-//   { titles; echo "$panels"; } | subset "$OTC/NotoSerifCJK-SemiBold.ttc" --font-number=2 --text-file=/dev/stdin --unicodes=20-7E --output-file=assets/fonts/AtlasSerif.woff2
+//   { titles; cat web/src/index.html web/src/{ui,catalogue,collection,landmarks}.ts; } | subset "$OTC/NotoSerifCJK-SemiBold.ttc" --font-number=2 --text-file=/dev/stdin --unicodes=20-7E --output-file=assets/fonts/AtlasSerif.woff2
 //   { titles; cat studio/project.json src/campus_studio/presentation.py web/src/index.html web/src/*.ts; } | subset "$OTC/NotoSansCJK-Medium.ttc" --font-number=2 --text-file=/dev/stdin --unicodes=20-7E --output-file=assets/fonts/AtlasSans.woff2
 const fonts = resolve(web, '../assets/fonts');
-const faces = [['Wordmark', 400], ['Serif', 600], ['Sans', 500]];
-const [glb, template, css, script, threeLicense, ajvLicense, fontLicense, fontStyles] = await Promise.all([
+const faces = [['Serif', 600], ['Sans', 500]];
+const [glb, template, css, inscription, script, threeLicense, ajvLicense, fontLicense, fontStyles] = await Promise.all([
   readFile(input), readFile(resolve(web, 'src/index.html'), 'utf8'), readFile(resolve(web, 'src/style.css'), 'utf8'),
+  readFile(resolve(web, 'src/inscription.svg'), 'utf8'),
   build({
     absWorkingDir: web, entryPoints: ['src/main.ts'], format: 'iife', platform: 'browser', bundle: true,
     minify: true, legalComments: 'inline', target: 'es2022', write: false, charset: 'utf8',
@@ -50,7 +50,8 @@ const manifest = publicManifest(glb);
 const stage = `${out}.${process.pid}.tmp`;
 const html = await open(stage, 'wx');
 try {
-  await html.writeFile(template.replace('<!-- styles -->', () => `<style>${fontStyles.join('\n')}\n${css}</style>`));
+  await html.writeFile(template.replace('<!-- inscription -->', () => inscription)
+    .replace('<!-- styles -->', () => `<style>${fontStyles.join('\n')}\n${css}</style>`));
   if (values.external) {
     await html.writeFile(`<meta id="campus-source" content="${encodeURIComponent(basename(input))}">`);
   } else {
@@ -74,6 +75,10 @@ try {
     await html.writeFile(await readFile(file, 'base64'));
     await html.writeFile('</script>\n');
   }
+  // Browsable while the much larger 3D scene is in flight. Only released
+  // render metadata goes here; the actual bytes stay in their single block.
+  const prints = JSON.stringify(manifest.media.filter(item => item.kind === 'render')).replaceAll('<', '\\u003c');
+  await html.writeFile(`<script type="application/json" id="prints-data">${prints}</script>\n`);
   await html.writeFile(`<script>/*! three.js\n${threeLicense}\nAjv\n${ajvLicense}\n${fontLicense.join('\n')} */\n${script.outputFiles[0].text}</script>\n</body></html>\n`);
   await html.close();
   await rename(stage, out);

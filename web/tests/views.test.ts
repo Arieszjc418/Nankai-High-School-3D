@@ -1,7 +1,7 @@
 import { strict as assert } from 'node:assert';
 import { test } from 'node:test';
 import { Box3, Vector3 } from 'three';
-import { frameOverview, heading, viewPose } from '../src/views.ts';
+import { fitOrbitDepth, frameOverview, heading, viewPose } from '../src/views.ts';
 import type { CameraSpec } from '../src/schema.d.ts';
 
 const photo: CameraSpec = {
@@ -16,6 +16,29 @@ test('an east-facing calibrated camera maps up and south to the correct shifted 
   assert.ok(Math.abs(800 * (1 + ndc.x) - 954) < 1e-6);
   assert.ok(Math.abs(450 * (1 - ndc.y) - 374) < 1e-6);
   assert.ok(Math.abs(heading(camera) - 90) < 1e-6);
+});
+
+test('distant paint retains depth without cropping corner rays or shifting the lens on approach', () => {
+  for (const aspect of [390 / 844, 1440 / 810]) {
+    const { camera } = viewPose(photo, aspect);
+    const floor = new Box3(new Vector3(65, -10, -10), new Vector3(95, 20, 30));
+    const lane = new Vector3(91, 2, 14);
+    const before = lane.clone().project(camera);
+    fitOrbitDepth(camera, [floor]);
+    const ndc = lane.clone().project(camera);
+    const paint = new Vector3(90.996, 2, 14).project(camera);
+    assert.ok((ndc.z - paint.z) * 2 ** 23 > 2);
+    assert.ok(Math.abs(ndc.x - before.x) < 1e-9 && Math.abs(ndc.y - before.y) < 1e-9);
+    assert.ok(ndc.unproject(camera).distanceTo(lane) < 1e-7);
+    const corner = new Vector3(-.99, .99, 0).unproject(camera).sub(camera.position)
+      .setLength(5).add(camera.position);
+    fitOrbitDepth(camera, [floor, new Box3(corner, corner)]);
+    assert.ok(corner.project(camera).z > -1);
+    camera.position.set(90.7, 2, 14);
+    camera.updateMatrixWorld();
+    fitOrbitDepth(camera, [floor]);
+    assert.ok(lane.project(camera).z > -1);
+  }
 });
 
 const plan: CameraSpec = {

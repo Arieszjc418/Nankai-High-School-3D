@@ -10,9 +10,9 @@ from campus_studio.detail import Detail
 from campus_studio.evidence import load
 
 if __package__:
-    from . import field_edge
+    from . import field_edge, garden_walks
 else:
-    import field_edge
+    import field_edge, garden_walks
 
 
 def xiangyu_axis(t,h):
@@ -22,7 +22,8 @@ def xiangyu_axis(t,h):
 
 INV = read(STUDIO/'inventory.json')
 NORTH = [(1.31,3.37),(-.18,3.50),(-2.18,3.68),(-4.67,3.90),(-6.04,.78),(-10.02,.14),
-         (-15,.58),(-19.98,1.03),(-24.96,1.47),(-26.6,-2.2),(-30.6,-5.5),(-43,-6),
+         (-15,.58),(-19.98,1.03),(-24.96,1.47),(-26.93,-7.3),(-28.34,-10.02),
+         (-31.24,-11.02),(-36.66,-9.94),(-43.68,-8.25),
          (-57,-5.6),(-67,-7),(-78,-4.8),(-92,-1.4),(-108,5.4),(-116,12.9),
          *(xiangyu_axis(t,0)[:2] for t in (-17.8,-7.88,-7.56))]
 LANDING = [xiangyu_axis(t,2.11)[:2] for t in (-1.67,.986,2.075,3.17,9.21)]
@@ -486,25 +487,33 @@ def gardens(zone):
     mass=sh.union_all(buildings)
     corridors=gallery_clearance(zone)
     ids,loc,unc=paths.observation
-    paths.basis(ids+['alumni-walk-02']+(['nk-walk-2452','tour24-60','tour24-61','tour25-26'] if north
+    garden_ids=[*garden_walks.ENTRY_SOURCES,'f3-trees-bark','alumni-walk-06','alumni-walk-07',
+                'f3-bili-apr-64','f3-bili-apr-88','f3-bili-apr-138',
+                'f3-bili-apr-594','f3-bili-choir-1609','f3-trees-slabs','f3-trees-autumn']
+    garden_note=(' 据现场勘误06、4月航拍6.4及13.8秒与合唱160.9秒，校训石草地连到铜像主路，背后不设分隔路缘。'
+                 ' 林间单列与双列石板的错缝、尺寸和树位参照春秋照片推定。'+garden_walks.FORK_NOTE+garden_walks.ENTRY_NOTE)
+    paths.basis(ids+['alumni-walk-02']+(['nk-walk-2452','tour24-60','tour24-61','tour25-26',*garden_ids] if north
                 else ['nk-flight-635','nk-flight-908','sky22-125','sky22-600','south-spring-04']),
-                loc+(' 按西斋巷道及北楼与礼堂间折廊衔接。' if north else
+                loc+(' 按西斋巷道及北楼与礼堂间折廊衔接。'+garden_note if north else
                 ' 西南弯道外的热身草皮接实墙，标绘操场侧通廊及教学楼前铺面。'),unc)
     if north:
         garden.omit('visible-canopy','lighter-leaf')
-        extra=[NORTH,[(-96,-2),(-89,13),(-84,24)],[(-55,14),(-35,5),(-30,3)],
-               [(-36,-5),(-33,8),(-44,22)],[(-54,15),(-57,-5)],[(-92,-45),(-92,-54)],
+        extra=[NORTH,[(-96,-2),(-89,13),(-84,24)],
+               [way(682064917)[-1],(-56.8,19.8)],[(-92,-45),(-92,-54)],
                [(-114.7,-43.79),(-158.04,-31.67),(-165.49,-41.84)],
                [(-147.7,-25.30),(-115.08,-34.32)]]
-        reserve=sh.union_all([footprint('north-basketball-court'),
-            outline(next(p for p in load('north-plaza')[0].components if p.id=='square-grade')),
+        _,central=garden_walks.perimeter(paths)
+        lanes=garden_walks.lanes(garden_walks.CENTRAL)
+        seats=[(-66.27,4.56,-62.94,3.56),(-57.78,9.92,-61.09,10.92)]
+        bays=sh.union_all([sweep((x,y),(u,v),1.27).buffer(.45,quad_segs=2) for x,y,u,v in seats])
+        statue=structure_envelope('north-statue')
+        plaza=outline(next(p for p in load('north-plaza')[0].components if p.id=='square-grade'))
+        reserve=sh.union_all([footprint('north-basketball-court'),statue.buffer(.36),bays,plaza,
             sweep((-121,-6),(-104,-10),2),sweep((-103,-52),(-82,-54),4),
-            *[Point(x,y).buffer(r) for x,y,r in [(-9,12,3),(-31,3,4.3),(-56.8,19.8,6),(-87.7,6.9,4.5),
+            *[Point(x,y).buffer(r) for x,y,r in [(-9,12,3),(-56.8,19.8,6),(-87.7,6.9,4.5),
               (-110,28,4),(-122,-6,3.3),(-76,-50,5.5),(-5,0,10),(4,37,5),(-47,-60,5)]]])
-        beds=sh.union_all([Polygon(way(682064894)),
-            Polygon([(-80,-2),(-74,26),(-61,24),(-68,-3)]),Polygon([(-65,-3),(-58,15),(-36,9),(-37,-3)]),
+        beds=sh.union_all([Polygon(way(682064894)),sweep((-37.65,-16.77),(-14.65,-18.43),1.21),
             Polygon([(-153,85),(-171,89),(-165,109),(-133,101),(-137,87)]),
-            Polygon([(-45,-3),(-37,21),(-24,17),(-28,-4)]),
             Polygon([(-27,17),(-18,16),(-5,62),(-18,65)]),
             Polygon([(-51,-59),(-102,-54),(-99,-48),(-52,-52)])])
     else:
@@ -521,7 +530,11 @@ def gardens(zone):
              Polygon([(-88,-313),(-63,-315),(-63,-319),(-88,-317)])])
     street=sh.union_all([LineString(way(i)).buffer(1.97,quad_segs=3) for i in INV[paths.id][2:]]+
                          [LineString(x).buffer(2.25,quad_segs=3) for x in extra]).intersection(site)
-    lawn=beds.difference(sh.union_all([reserve,street.buffer(.27),mass.buffer(.48),corridors.buffer(.36)])).buffer(-.35,quad_segs=2).buffer(.35,quad_segs=2).simplify(.11)
+    hardscape=sh.union_all([reserve,street.buffer(.27),mass.buffer(.48),corridors.buffer(.36)])
+    lawn=beds.difference(hardscape).buffer(-.35,quad_segs=2).buffer(.35,quad_segs=2).simplify(.11)
+    if north:
+        wall_bed=garden_walks.fansun_verge(*way(INV['north-boundary'][2])[12:14])
+        lawn=sh.union_all([lawn,central.difference(hardscape),wall_bed])
     pavement(paths,'yard',courtyard,site,-.044)
     pavement(paths,'footways',paths_mat,street,-.022)
     if not north:
@@ -542,16 +555,23 @@ def gardens(zone):
                     strokes.append(sweep(xy(t,-4.35*sign),xy(t,.31*sign),.039))
                 strokes.append(sweep(xy(side*8.16,-4.35*sign),xy(side*21.01,-4.35*sign),.039))
             pavement(paths,'stalls-'+str(sign+1),chalk,sh.union_all(strokes).intersection(patio),.018)
-    pavement(paths,'lawn',turf,lawn,.042)
-    pavement(paths,'edging',rim,lawn.buffer(.20,quad_segs=2).difference(lawn),.068)
-    for part in members(lawn.buffer(.2,quad_segs=2)):
+    pavement(paths,'lawn',turf,lawn.segmentize(5) if north else lawn,.042)
+    outer=lawn.buffer(.20,quad_segs=2)
+    edging=outer.difference(lawn)
+    if north:
+        garden_walks.steppers(paths,garden_walks.CENTRAL,lawn,plaza,-.044)
+        pavement(paths,'garden-grade',None,lawn.intersection(central),.042,'walkable')
+        edging=edging.difference(lanes)
+        for run in sh.get_parts(sh.orient_polygons(lawn).boundary.intersection(lanes)):
+            for a,b in zip(run.coords,run.coords[1:]):
+                if dist(a,b)>.005:paths.face(turf,[(*a,-.048),(*b,-.048),(*b,.042),(*a,.042)],'sod')
+    pavement(paths,'edging',rim,edging,.068)
+    for part in members(sh.orient_polygons(edging,exterior_cw=True) if north else outer):
         for ring in (part.exterior,*part.interiors):
             for a,b in zip(ring.coords,ring.coords[1:]):
                 if dist(a,b)>.005:paths.face(rim,[(*a,-.048),(*a,.068),(*b,.068),(*b,-.048)],'kerb')
     # Preserve entrance and stair sheets as the only walkable faces inside the footprints.
     pavement(paths,'circulation',None,site.buffer(-.15).difference(mass.buffer(-.1,join_style='mitre')),0,'walkable')
-    seats=([(-69,11),(-65,23),(-50,11),(-44,9),(-96,23),(-118,29),(-133,-.1)] if north else
-           [(-43,-254),(-69,-252),(-77,-251),(-67,-242),(-77,-241),(-44,-245),(-74,-285),(-43,-286)])
     # Keep the two actual open courts, not the map's solid building rectangle.
     walls=mass
     if north:
@@ -568,13 +588,23 @@ def gardens(zone):
                 if c.id=='fx-masts-fx-aluminium' for a,_,r,_ in c.geometry['rods']]
         walls=sh.union_all([mass,corridors,structure_envelope('south-east-gate'),*shafts])
     sources,locator,uncertainty=garden.observation
-    garden.basis(sources+(['north','gate-aerial-front','gate-aerial-wide','nk-walk-5611','tour24-68','tour25-26'] if north else ['south']),
-                 locator+' 对照两院卫星图的冠斑，依现场反馈补高大梧桐及杂树；按场地和屋面轮廓避让，株高与树种分布为推定。',uncertainty)
+    garden.basis(sources+(['north','gate-aerial-front','gate-aerial-wide','nk-walk-5611','tour24-68','tour25-26',*garden_ids] if north else ['south']),
+                 locator+' 对照两院卫星图的冠斑，依现场反馈补高大梧桐及杂树；按场地和屋面轮廓避让，株高与树种分布为推定。'+(garden_note if north else ''),uncertainty)
     p=Planting(garden,317 if north else 701,walls)
     boundary=load(zone+'-boundary')[0]
     road=outline(next(c for c in boundary.components if c.id=='fx-streets')).buffer(.45)
     schedule=list(tree_sites(zone,lawn,road,canopies,walls))
     if north:
+        clear=sh.union_all([LineString(NORTH).buffer(1.85),lanes.buffer(1.13),statue.buffer(.97),bays.buffer(.76),
+                            LineString(way(682064917)).buffer(3.22),
+                            LineString([(-63.12,-5.72),(-56.57,20.37)]).buffer(3.48),
+                            structure_envelope('north-stone').buffer(.83)])
+        schedule=[tree for tree in schedule if not sh.contains_xy(clear,*tree[:2])]
+        # The outer spires and inner pair in the choir shot frame the inscription.
+        schedule.extend([(-20.73,-5.02,8.65,'column'),(-18.16,6.85,9.26,'column'),
+                         (-33.30,-3.79,15.7,'vase'),(-29.15,11.30,16.4,'vase'),
+                         (-14.83,-46.05,5.6,'column')])
+        garden_walks.fansun_bamboo(paths,p,rim,-.022)
         for i,(x,y) in enumerate([(-122.75,-42.86),(-130.45,-40.71),(-138.15,-38.55),(-145.86,-36.39)]):
             schedule.append((x,y,9.5+i*.46,'column'))
             paths.block(rim,(x,y,-.046),(1.14,1.14,.079),-.273,'tree-well')
@@ -583,10 +613,11 @@ def gardens(zone):
     print(garden.id,len(schedule),'trees; design height range',min(t[2] for t in schedule),max(t[2] for t in schedule))
     if north:
         planter_borders(p)
-        for x,y in [(-17,-1.9),(-38,-9.1),(-54,-8.8),(-67,-11.9),(-93,-5.1),(-105,-2.8),
+        for x,y in [(-41.18,-2.22),(-54.22,-2.3),(-67,-11.9),(-93,-5.1),(-105,-2.8),
                     (-124,1.4),(-124,30.7),(-103,25.3),(-77,28),(-68,33),(-49,28),(-31,24)]:p.lamp(x,y,-.25)
-        for x,y in seats:p.bench(x,y,-.25)
+        for x,y,u,v in seats:p.bench(x,y,atan2(u-x,y-v))
     else:
+        seats=[(-43,-254),(-69,-252),(-77,-251),(-67,-242),(-77,-241),(-44,-245),(-74,-285),(-43,-286)]
         for x,y in [(-45,-246.2),(-68,-243.5),(-79,-242.9),(-47,-252.4),(-69,-250.7),(-79,-249.9),
                     (-74,-229),(-45,-231),(-79,-277),(-46,-277),(-64,-180)]:p.lamp(x,y,-.095)
         for x,y in seats:p.bench(x,y,-.095)
@@ -603,6 +634,7 @@ def gardens(zone):
     for part in members(lawn.buffer(-.44)):
         for i in range(0,int(part.length/1.6),2):
             q=part.exterior.interpolate(i*1.6)
+            if north and (central.covers(q) or wall_bed.covers(q)):continue
             p.shrub(q.x,q.y,.044,p.rng.uniform(.67,.96))
     p.prune(zone)
     p.finish()
@@ -617,6 +649,6 @@ def routes():
 
 
 if __name__=='__main__':
+    routes()
     for zone in ('north','south'):
         base(zone);gardens(zone)
-    routes()

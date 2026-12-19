@@ -8,7 +8,9 @@ type Route = CampusManifest['routes'][number];
 type Surface = CampusManifest['navigation']['surfaces'][number];
 
 const RADIUS = 0.25, EYE = 1.68, STEP = 0.22;
-const MAX_SPEED = 9, HZ = 60, MAX_STEPS = 6;
+export const RUN_SPEED = 12.8;
+// Keep collision sampling independent of the player's pace, even at low FPS.
+const MAX_STRIDE = .15;
 const EPS = 1e-6, SEAM = 1e-5, CONTACT = 0.002;
 const NO_GROUND = '缺少连续可步行地面，或高差超过 22 厘米';
 const BLOCKED = '有障碍物或通行净空不足';
@@ -272,9 +274,9 @@ export class Navigation {
   move(foot: Vector3, velocity: Vector3, dt: number, world?: WalkGeometry): void {
     const speed = Math.hypot(velocity.x, velocity.z);
     if (dt <= 0 || !speed || (!world && !this.supported(foot))) return;
-    const elapsed = Math.min(dt, MAX_STEPS / HZ);
-    const steps = Math.ceil(elapsed * HZ);
-    const scale = Math.min(1, MAX_SPEED / speed) * elapsed / steps;
+    const distance = Math.min(speed, RUN_SPEED) * Math.min(dt, .1);
+    const steps = Math.ceil(distance / MAX_STRIDE);
+    const scale = distance / (speed * steps);
     const dx = velocity.x * scale, dz = velocity.z * scale;
     for (let i = 0; i < steps; i++) {
       this.next.set(foot.x + dx, foot.y, foot.z + dz);
@@ -311,7 +313,7 @@ export class Navigation {
     if (!this.supported(this.previous)) return '起点没有可安全站立的地面或净空不足';
     for (let i = 1; i < lengths.length; i++) {
       const length = lengths[i] - lengths[i - 1];
-      const count = Math.ceil(length / (MAX_SPEED / HZ));
+      const count = Math.ceil(length / MAX_STRIDE);
       for (let j = 1; j <= count; j++) {
         interpolate(route, i, j / count, this.next);
         const expected = this.next.y;
