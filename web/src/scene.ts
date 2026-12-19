@@ -7,6 +7,7 @@ import type { Group } from 'three';
 import type { Camera } from './views.ts';
 import type { MapFeature } from './schema.d.ts';
 import { CourtyardLight } from './courtyard-light.ts';
+import { Foliage } from './foliage.ts';
 
 function daylight() {
   const sky = document.createElement('canvas');
@@ -30,6 +31,7 @@ function daylight() {
 
 export class Studio {
   readonly bounds: Box3[] = [];
+  readonly courtyards: Record<'north' | 'south', Box3[]> = { north: [], south: [] };
   readonly renderer: WebGLRenderer;
   readonly scene = new Scene();
   readonly meshes: Mesh[] = [];
@@ -43,6 +45,7 @@ export class Studio {
   private readonly paper = new Color(0xf6f5f0);
   private readonly distanceHaze = new Fog(0xdbe6ed, 64, 470);
   private readonly courtyard = new CourtyardLight();
+  private readonly foliage = new Foliage(this.scene, this.courtyard);
   private readonly extent = new Box3();
   private readonly tile = new Vector3();
   private readonly sunDirection = new Vector3();
@@ -53,7 +56,7 @@ export class Studio {
 
   readonly boundaries: Line[] = [];
   constructor(canvas: HTMLCanvasElement, model: Group, map: MapFeature[]) {
-    this.renderer = new WebGLRenderer({ canvas, antialias: true });
+    this.renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true });
     this.renderer.toneMapping = NeutralToneMapping;
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = PCFShadowMap;
@@ -72,13 +75,16 @@ export class Studio {
       object.receiveShadow = true;
       object.castShadow = box.max.y > 0.08;
       if (!box.isEmpty()) {
-        this.courtyard.include(object, box);
+        if (!this.foliage.add(object)) this.courtyard.include(object, box);
         if (object.userData.component_id === 'fx-portrait-fx-face') {
           // Local plaza bounce under the canopy; no extra fill on distant façades.
           this.bronzeBounce = box.getCenter(new Vector3()).add(new Vector3(1.46, 1.32, 2.46));
         }
         bounds.union(box);
         this.bounds.push(box);
+        const asset = object.userData.asset_id;
+        if (asset?.startsWith('north-')) this.courtyards.north.push(box);
+        if (asset?.startsWith('south-')) this.courtyards.south.push(box);
       }
       if (Array.isArray(object.material)) object.material.forEach(m => this.materials.add(m));
       else this.materials.add(object.material);
@@ -99,15 +105,7 @@ export class Studio {
     }
     const anisotropy = Math.min(this.renderer.capabilities.getMaxAnisotropy(), matchMedia('(pointer: coarse)').matches ? 2 : 4);
     for (const material of this.materials) {
-      if (material instanceof MeshStandardMaterial) {
-        this.courtyard.shade(material);
-        // Depth-test overlapping sprays and use their actual cutout for sun shadows.
-        if (material.name.includes('-fx-leaves-')) {
-          material.alphaTest = .35;
-          material.transparent = false;
-          material.depthWrite = true;
-        }
-      }
+      if (material instanceof MeshStandardMaterial) this.courtyard.shade(material);
       for (const value of Object.values(material)) {
         if (value instanceof Texture && !this.textures.has(value)) {
           this.textures.add(value);
@@ -121,7 +119,9 @@ export class Studio {
     this.sun.castShadow = true;
     this.sun.shadow.mapSize.set(2048, 2048);
     this.scene.onBeforeRender = (renderer, _scene, camera) => {
-      if (!renderer.getRenderTarget()) this.fitShadow(camera.position);
+      if (renderer.getRenderTarget()) return;
+      this.fitShadow(camera.position);
+      this.foliage.update(camera, this.fast);
     };
     this.light(false);
   }
@@ -157,7 +157,7 @@ export class Studio {
 
   atmosphere(camera: Camera, roomTarget?: Vector3) {
     const outdoor = camera.type === 'PerspectiveCamera' && !roomTarget;
-    this.scene.background = outdoor ? this.horizon : this.paper;
+    this.scene.background = outdoor ? this.horizon : roomTarget ? this.paper : null;
     this.scene.fog = outdoor ? this.distanceHaze : null;
     this.sun.intensity = this.cinematic ? 3.7 : outdoor ? 3.26 : 2.65;
     this.sky.color.setHex(this.cinematic ? 0xd6e1ff : outdoor ? 0xd2e5ff : 0xe4f1ff);
@@ -192,6 +192,7 @@ export class Studio {
 
   dispose() {
     this.sun.shadow.dispose();
+    this.foliage.dispose();
     this.courtyard.dispose();
     this.horizon.dispose();
     const geometries = new Set(this.meshes.map(mesh => mesh.geometry));

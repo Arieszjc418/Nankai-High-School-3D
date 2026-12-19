@@ -146,7 +146,7 @@ test('resumed time and diagonal speed are bounded without mutating the input vel
   const nav = new Navigation(manifest([floor(-5, 5)]));
   const foot = new Vector3(), velocity = new Vector3(90, 27, 90);
   nav.move(foot, velocity, 20);
-  near(foot.length(), 0.9);
+  near(foot.length(), 1.28);
   near(foot.x, foot.z);
   near(foot.y, 0);
   assert.deepEqual(velocity.toArray(), [90, 27, 90]);

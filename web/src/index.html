@@ -3,111 +3,268 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f6f5f0">
-<title>天津南开中学 · 双院建筑图志</title>
+<meta name="theme-color" content="#6f2d91">
+<title>天津市南开中学 · 校园漫游</title>
 <!-- styles -->
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-  <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/></symbol>
-  <symbol id="i-places" viewBox="0 0 24 24"><path d="M4 5h16M4 12h11M4 19h16"/><circle cx="19" cy="12" r="1.5"/></symbol>
-  <symbol id="i-walk" viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="M5 14l2-5 5-1 4 5 4 1m-8-6-2 7 5 2 1 5m-6-7-5 6"/></symbol>
-  <symbol id="i-tour" viewBox="0 0 24 24"><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="6" r="2.5"/><path d="M7.5 18H17a3 3 0 000-6H7a3 3 0 010-6h9.5"/></symbol>
-  <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 16l5-5 5 5 3-3 5 5"/><circle cx="15" cy="9" r="1.5"/></symbol>
-  <symbol id="i-compare" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6M15 5h6v14h-6M3 16l5-5 1 1m6 2 2-2 4 4"/></symbol>
-  <symbol id="i-options" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.3"/><circle cx="15" cy="17" r="2.3"/></symbol>
-  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></symbol>
-  <symbol id="i-clean" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></symbol>
-  <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
-  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
-  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+  <symbol id="seal" viewBox="0 0 180 180">
+    <path stroke-width="10" d="M90 6 114 30H150V66L174 90 150 114V150H114L90 174 66 150H30V114L6 90 30 66V30H66Z"/>
+    <path stroke-width="8" stroke-linejoin="miter" stroke-linecap="butt" d="M45 139V45H59V79H45M45 62H59M84 139V45H70V79H84M70 62H84M45 90H84M45 108H84M59 90V139M70 90V139M94 52H139M116.5 41V67M98 139V67H135V139M102 67 116.5 91 131 67M98 91H135M98 109H135M116.5 91V139"/>
+  </symbol>
+  <symbol id="orbit" viewBox="0 0 24 24"><path d="M7 14.5V6.4l5-2.8 5 2.8v8.1m-10-8 5 2.8 5-2.8M12 9.3V16M4 11c-7 4 1 8 8 8s15-4 8-8m-6 5.5L11.5 19l2.5 2.5"/></symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.8"/><path d="m16.3 16.3 5.2 5.2"/></symbol>
+  <symbol id="contents" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+  <symbol id="exit" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="ahead" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+  <symbol id="return" viewBox="0 0 24 24"><path d="M22 12H3m7-7-7 7 7 7"/></symbol>
+  <symbol id="visit-icon" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="model" viewBox="0 0 24 24"><path d="m12 1.8 9.3 5.1-9.3 5.2-9.3-5.2zM2.7 7v10.1l9.3 5.1 9.3-5.1V7M12 12v10M7.3 4.3l9.4 5.2"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M19.8 9.4c0 4.7-5.2 10.6-7.8 12.9C9.4 20 4.2 14.1 4.2 9.4a7.8 7.8 0 1 1 15.6 0Z"/><circle cx="12" cy="9.5" r="2.8"/></symbol>
+  <symbol id="walker" viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="m5 14 2-4 5-2.6 3.5 4 4 1.5M12 7.5l-2 6.6 5.1 3.2 1.3 4.8M9 17l-4 5"/></symbol>
+  <symbol id="atlas" viewBox="0 0 24 24"><path d="m2 5 6.5-2.5 7 2.5L22 2.5V19l-6.5 2.5-7-2.5L2 21.5zM8.5 2.5V19m7-14v16.5"/></symbol>
+  <symbol id="path" viewBox="0 0 24 24"><circle cx="5" cy="18.5" r="2.6"/><circle cx="19" cy="5.5" r="2.6"/><path d="M7.6 18.5H18a3.25 3.25 0 0 0 0-6.5H6a3.25 3.25 0 0 1 0-6.5h10.4"/></symbol>
+  <symbol id="prints" viewBox="0 0 24 24"><path d="M2.5 7.5h16V21h-16zM6 3.5h16V17M3 18l4.5-4.5 3.5 3 3-2.5 4.5 4"/><circle cx="13.7" cy="11.6" r="1.25"/></symbol>
+  <symbol id="split-icon" viewBox="0 0 24 24"><path d="M9 5H3v14h6M15 5h6v14h-6M12 2v20M6.5 9v6m11-6v6"/></symbol>
+  <symbol id="adjust" viewBox="0 0 24 24"><path d="M2 7h11m4 0h5M2 17h5m4 0h11"/><circle cx="15" cy="7" r="2.4"/><circle cx="9" cy="17" r="2.4"/></symbol>
+  <symbol id="source" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 4v15q6-.8 10 1.8 4-2.6 10-1.8V4c-3 0-7 0-10 2v14"/></symbol>
+  <symbol id="capture-icon" viewBox="0 0 24 24"><path d="M2 6.8h5L9 4h6l2 2.8h5V20H2z"/><circle cx="12" cy="13" r="4.2"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+  <symbol id="shrink" viewBox="0 0 24 24"><path d="M9 3v6H3m18 0h-6V3M3 15h6v6m6 0v-6h6"/></symbol>
+  <symbol id="lens" viewBox="0 0 24 24"><path d="M2 4h20v16H2zm0 4h20m0 8H2M7 4v4m5-4v4m5-4v4M7 16v4m5-4v4m5-4v4"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+  <symbol id="eye" viewBox="0 0 24 24"><path d="M1.7 12c5.9-9 14.7-9 20.6 0-5.9 9-14.7 9-20.6 0Z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="m12 2 10 5.5L12 13 2 7.5zM2 12l10 5.5L22 12M2 16.5 12 22l10-5.5"/></symbol>
+  <symbol id="start-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4 20 12 7 20Z"/></symbol>
+  <symbol id="pause-icon" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14m8-14v14"/></symbol>
+  <symbol id="jump" viewBox="0 0 24 24"><path d="M2 21h20M11.9 2l8.5 14.6-8.5-3.5-8.3 3.5z"/></symbol>
+  <symbol id="door" viewBox="0 0 24 24"><path d="M3 21h18M5 21V3h14v18M9 21V7l10-4M12 14h.1"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3M20 4l-2.3 2.3M4 20l2.3-2.3M20 20l-2.3-2.3"/></symbol>
 </svg>
-<main id="stage" aria-label="校园三维场景">
-  <div id="frame">
-    <canvas id="campus" tabindex="0" aria-label="三维模型，拖动环绕，滚轮缩放，右键平移，双击聚焦"></canvas>
-    <div id="plate" hidden>
-      <img id="photograph" alt="">
-      <span>实拍</span><span>模型</span><i></i>
-      <input type="range" min="0" max="100" value="50" id="split" aria-label="实拍与模型分界">
+<main id="world" inert>
+  <div id="stage">
+    <div id="frame">
+      <canvas id="campus" tabindex="0" aria-label="三维校园，拖动旋转，滚轮缩放，双击聚焦，按 F 步行"></canvas>
+      <div id="landmarks" role="group" aria-label="前往建筑" hidden></div>
+      <div id="plate" hidden>
+        <img id="photograph" alt="" draggable="false">
+        <div class="seam"><svg viewBox="0 0 24 24"><path d="m9 7-5 5 5 5m6-10 5 5-5 5"/></svg></div>
+        <input type="range" id="split" min="0" max="100" value="50" aria-label="左侧实拍占比">
+      </div>
     </div>
   </div>
-</main>
-<div id="chrome" hidden>
-  <header>
-    <button id="home" title="返回双院总览 · Esc" aria-label="天津南开中学，返回双院总览">
-      <svg class="mark" viewBox="0 0 64 48" aria-hidden="true">
-        <path d="M17 17V7H47V17M15 7H49M16 4H48M21 4V2H26V4M38 4V2H43V4M21 10V13M26.5 10V13M32 10V13M37.5 10V13M43 10V13"/>
-        <path d="M2 17H62L60 20H4ZM6 20V43H11V20M17 20V43H22V20M42 20V43H47V20M53 20V43H58V20M22 25H42M2 43H62M8 46H56"/>
-        <path stroke-width="2.5" d="M6 40H11M17 40H22M42 40H47M53 40H58"/>
-      </svg>
-      <span><strong>天津南开中学</strong><small>双院建筑图志 <b>/</b> <span lang="en">Nankai Atlas</span></small></span>
-    </button>
-    <nav aria-label="校园范围" id="zones">
-      <button data-view="campus">双院总览</button><button data-view="north">北院</button><button data-view="south">南院</button>
+  <div id="chrome" hidden>
+    <div id="orbit-tools">
+      <nav id="origin" aria-label="校园导航">
+        <button id="frontispiece" aria-label="回首页" title="首页"><svg class="crest"><use href="#seal"/></svg></button>
+        <button data-panel="places" aria-label="搜索地点" title="搜索地点 · /"><svg><use href="#find"/></svg><span>找地点</span><kbd>/</kbd></button>
+      </nav>
+      <div id="scene-tools" role="group" aria-label="画面工具">
+        <button class="round" id="capture" title="保存模型截图" aria-label="保存模型截图"><svg><use href="#capture-icon"/></svg></button>
+        <button class="round screen" aria-label="全屏" title="全屏"><svg><use href="#expand"/></svg></button>
+        <button data-panel="chapters"><svg><use href="#contents"/></svg>目录</button>
+      </div>
+      <div id="legend">
+        <div id="zones" role="group" aria-label="选择区域"><button id="home" data-view="campus">双院</button><button data-view="north">北院</button><button data-view="south">南院</button></div>
+        <div id="context"><button id="back"><svg><use href="#return"/></svg><span></span></button><button id="related"><svg><use href="#lens"/></svg><span>换个角度</span></button></div>
+        <h1 id="view-title"></h1>
+      </div>
+      <nav id="dock" aria-label="游览方式">
+        <button id="walk" class="action" title="步行 · F"><svg><use href="#walker"/></svg>步行<kbd>F</kbd></button>
+        <button data-panel="routes"><svg><use href="#path"/></svg>路线</button>
+        <button data-panel="map"><svg><use href="#atlas"/></svg>地图</button>
+      </nav>
+      <div id="scale" role="group" aria-label="控制视角">
+        <button id="reset-view" class="round" aria-label="复位视角" title="复位视角">
+          <svg viewBox="0 0 52 52"><path d="M26 3v3M26 46v3M3 26h3M46 26h3M10 10l1.5 1.5M40.5 40.5 42 42M10 42l1.5-1.5M40.5 11.5 42 10"/><g id="north"><text x="26" y="14">N</text><path class="needle" d="M26 17 32 33 26 30Z"/><path d="M26 17 20 33 26 30Z"/></g></svg>
+        </button>
+        <div class="zoom"><button id="zoom-in" title="放大" aria-label="放大"><svg><use href="#plus"/></svg></button><button id="zoom-out" title="缩小" aria-label="缩小"><svg><use href="#minus"/></svg></button></div>
+        <button id="toggle-landmarks" class="round" aria-label="地标" aria-pressed="true" title="开关地标"><svg><use href="#pin"/></svg></button>
+        <button id="hide" class="round" aria-label="隐藏界面" title="隐藏界面 · H"><svg><use href="#eye"/></svg></button>
+      </div>
+      <div id="ruler" hidden><span id="distance"></span></div>
+      <button id="disclosure" data-panel="evidence" title="模型含推定部分，查看资料和出处"><span id="lighting" hidden>模拟夕照</span>资料来源<svg><use href="#source"/></svg></button>
+    </div>
+    <div id="walk-tools" hidden>
+      <button id="minimap" data-panel="map" aria-label="查看当前位置和地图" title="地图 · M">
+        <svg id="radar" viewBox="-53 -53 106 106" aria-hidden="true">
+          <circle r="25" class="radar-ring"/><g id="bearing"><path d="M0 0-20-38Q0-49 20-38Z"/><path d="M0-8 6 6 0 3-6 6Z"/></g>
+        </svg><span>N</span>
+      </button>
+      <div id="walk-actions"><button data-panel="travel"><svg><use href="#jump"/></svg>传送<kbd>T</kbd></button><button class="round" id="menu" aria-label="步行菜单"><svg><use href="#pause-icon"/></svg></button></div>
+      <div id="reticle" aria-hidden="true"></div>
+      <div id="pad" aria-hidden="true"><i id="thumb"></i></div>
+      <div id="walk-hint"><span id="mouse-hint">单击锁定鼠标</span><kbd>WASD</kbd>移动<kbd>Shift</kbd>跑步<kbd>Esc</kbd>菜单</div>
+      <button id="enter" class="action" hidden><svg><use href="#door"/></svg><span></span><kbd>E</kbd></button>
+    </div>
+    <nav id="walk-menu" aria-label="步行菜单" hidden>
+      <h1 id="walk-place"></h1>
+      <button id="resume" class="action"><svg><use href="#start-icon"/></svg>继续步行</button>
+      <div class="directory">
+        <button data-panel="travel"><svg><use href="#jump"/></svg>传送<kbd>T</kbd></button>
+        <button data-panel="map"><svg><use href="#atlas"/></svg>地图<kbd>M</kbd></button>
+        <button data-panel="options"><svg><use href="#adjust"/></svg>设置</button>
+        <button data-panel="chapters"><svg><use href="#contents"/></svg>目录</button>
+        <button id="leave-walk"><svg><use href="#return"/></svg>退出步行<kbd>F</kbd></button>
+      </div>
     </nav>
-    <div class="tools">
-      <button data-panel="map" title="地图 · M" aria-label="地图"><svg><use href="#i-map"/></svg><span>地图</span></button>
-      <button id="capture" title="保存模型截图" aria-label="保存模型截图"><svg><use href="#i-camera"/></svg></button>
-      <button id="hide" title="净屏 · H" aria-label="净屏"><svg><use href="#i-clean"/></svg></button>
-      <button data-panel="options" title="显示与操作" aria-label="显示与操作"><svg><use href="#i-options"/></svg></button>
+    <div id="player" hidden>
+      <div class="tour-label"><button class="round" id="stop" title="结束路线" aria-label="结束路线"><svg><use href="#exit"/></svg></button><span id="tour-title"></span></div>
+      <button class="round" data-panel="map" aria-label="查看路线地图"><svg><use href="#atlas"/></svg></button>
+      <div class="transport">
+        <button id="pause" class="round" title="暂停或继续 · 空格"><svg><use href="#pause-icon"/></svg><span class="sr"></span></button>
+        <input id="seek" type="range" min="0" max="10000" value="0" aria-label="路线进度"><span id="percent"></span>
+        <button id="takeover"><svg><use href="#walker"/></svg>自己走</button>
+      </div>
     </div>
+    <section id="comparison" aria-label="同机位实拍对照" hidden>
+      <div class="photo-heading"><h1 id="photo-title"></h1><button class="round" id="exit-compare" aria-label="退出对照" title="退出对照 · Esc"><svg><use href="#exit"/></svg></button></div>
+      <div class="photo-footer"><div class="compare-tools">
+        <div class="segments"><button data-split="100">实拍</button><button data-split="50"><svg><use href="#split-icon"/></svg>分屏</button><button data-split="0">模型</button></div>
+        <button id="next-photo">下一张<svg><use href="#ahead"/></svg></button>
+      </div><small id="photo-credit"></small></div>
+    </section>
+  </div>
+  <button id="restore" class="round" hidden aria-label="恢复界面" title="恢复界面 · H"><svg><use href="#eye"/></svg></button>
+</main>
+<section id="cover" aria-label="校园漫游" hidden>
+  <header class="masthead">
+    <div class="school"><svg class="crest" aria-hidden="true"><use href="#seal"/></svg><!-- inscription --></div>
+    <nav aria-label="导航" inert>
+      <button data-panel="places" aria-label="搜索地点" title="搜索地点 · /"><svg><use href="#find"/></svg></button>
+      <button data-panel="chapters" aria-label="目录" title="目录"><svg><use href="#contents"/></svg></button>
+    </nav>
   </header>
-  <section id="legend" aria-label="当前视点">
-    <div><i></i><span id="mode"></span><span id="lighting" hidden>展示光照 · 非历史实景</span></div>
-    <h1 id="view-title"></h1>
-  </section>
-  <aside id="scale" aria-label="相机控制">
-    <div class="compass" aria-label="北向"><div id="north"><b>N</b><svg viewBox="0 0 24 36"><path d="M12 2L18 19H6Z"/><path d="M12 34L18 19H6Z"/></svg></div></div>
-    <div class="zoom"><button id="zoom-in" aria-label="放大"><svg><use href="#i-plus"/></svg></button><button id="zoom-out" aria-label="缩小"><svg><use href="#i-minus"/></svg></button></div>
-  </aside>
-  <nav id="dock" aria-label="浏览工具">
-    <button data-panel="places"><svg><use href="#i-places"/></svg>地点</button>
-    <button id="walk" title="步行 · F"><svg><use href="#i-walk"/></svg><span id="walk-label">步行</span></button>
-    <button data-panel="routes"><svg><use href="#i-tour"/></svg>路线</button>
-    <button id="compare" title="实拍对照 · B"><svg><use href="#i-compare"/></svg>对照</button>
-    <button id="gallery" title="渲染图册 · G"><svg><use href="#i-photo"/></svg>图册</button>
+  <div class="story">
+    <div id="story-title" aria-live="polite" aria-atomic="true">
+      <span id="story-region"></span>
+      <h1 id="story-name"></h1>
+    </div>
+    <div class="invitation" inert>
+      <button id="begin" class="action"><svg><use href="#walker"/></svg>开始步行</button>
+      <button id="explore" title="进入三维，拖动旋转"><svg><use href="#orbit"/></svg>环看</button>
+    </div>
+  </div>
+  <svg class="plate-art" aria-hidden="true" viewBox="0 0 800 308" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+    <defs>
+      <pattern id="grille" patternUnits="userSpaceOnUse" width="8" height="64"><path d="M2 0V64"/></pattern>
+      <pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><path d="M0 5 5 0" stroke-width="1"/></pattern>
+      <g id="east-pier">
+        <path d="M72 294H0V288H72ZM6 288V228H66V288M3 228V223H69V228ZM8 223V76H64V223M4 76V70H68V76ZM10 70V30H62V70"/>
+        <path d="M1 288V232H5V288M8 76H64V83H8ZM62 31H10V39H62ZM9 230H63V286H9Z" fill="url(#hatch)" stroke="none"/>
+      </g>
+      <g id="gate-side">
+        <use href="#east-pier" x="96"/><use href="#east-pier" x="208"/>
+        <path d="M121 134H142L139 176H125ZM123 131H140L132 123ZM132 115V123M132 177V187M128 135V175M136 135V175"/>
+        <path d="M157 76H219M157 71H219M163 42H212V69H163Z M163 42 212 69M212 42 163 69M179 55l9-7 9 7-9 7Z"/>
+        <path d="M231 92H257V216H231ZM234 95H254V213H234Z"/>
+        <path d="M244 105V203" stroke-width="8" stroke-dasharray="7 6"/>
+        <path d="M160 190H216V276H160ZM160 199H216M160 264H216M161 207 215 220V259H161Z" fill="url(#grille)"/>
+        <path d="M14 296H100M46 300H155M168 292H202M272 291H397M0 282H94V180H0M0 188H94M0 230H94M0 241H94M13 192V224M19 192V224M25 192V224M31 192V224M37 192V224M43 192V224M49 192V224M55 192V224M61 192V224M67 192V224M73 192V224M79 192V224M85 192V224"/>
+      </g>
+    </defs>
+    <path d="M54 6H746L739 15H61ZM66 15H734V23H66ZM74 23H726V32H74ZM105 32H695V77H105ZM220 38H580V71H220Z"/>
+    <path d="M69 16H731V22H69ZM78 24H722V28H78ZM225 39H575V43H225Z" stroke="none" fill="url(#hatch)"/>
+    <use href="#gate-name" x="287" y="42" width="226" height="29"/>
+    <use href="#gate-side"/><use href="#gate-side" transform="translate(800 0) scale(-1 1)"/>
+    <path fill="url(#grille)" d="M273 189H527V282H273Z"/>
+    <path d="M273 194H527M273 268H527M395 189V280M405 189V280M272 286H528M218 301H582"/>
+    <svg x="387" y="223" width="26" height="26" fill="var(--paper)"><use href="#seal"/></svg>
+  </svg>
+  <nav class="shortcuts" aria-label="游览" inert>
+    <button id="panorama" data-view="campus"><svg><use href="#model"/></svg>双院全景</button>
+    <button data-panel="routes"><svg><use href="#path"/></svg>路线</button>
+    <button id="print-link"><svg><use href="#prints"/></svg>图册</button>
   </nav>
-  <footer><button data-panel="evidence">天津本部 · 含推定复原 <span>资料说明 ↗</span></button><span id="hint">拖动环绕　滚轮缩放　双击聚焦</span></footer>
-  <div id="player" hidden>
-    <button id="pause"></button><input id="seek" aria-label="路线进度" type="range" min="0" max="10000" value="0">
-    <output id="percent"></output><button id="takeover">接管</button><button id="stop" aria-label="结束路线"><svg><use href="#i-close"/></svg></button>
+  <div class="picture">
+    <div id="panes"></div>
+    <div class="sequence">
+      <div id="stills" role="group" aria-label="切换地点"></div>
+      <div class="turn">
+        <button id="previous-scene" aria-label="上一处"><svg><use href="#return"/></svg></button>
+        <button id="next-scene" aria-label="下一处"><svg><use href="#ahead"/></svg></button>
+      </div>
+    </div>
   </div>
-  <div id="pad" aria-label="步行方向" hidden>
-    <button data-key="w" aria-label="前进"><svg><use href="#i-up"/></svg></button>
-    <button data-key="a" aria-label="左移"><svg><use href="#i-up"/></svg></button>
-    <button data-key="s" aria-label="后退"><svg><use href="#i-up"/></svg></button>
-    <button data-key="d" aria-label="右移"><svg><use href="#i-up"/></svg></button>
-  </div>
-  <section id="comparison" hidden>
-    <div><strong id="photo-title">照片对照</strong><small id="photo-credit"></small></div>
-    <button id="next-photo">切换机位</button><button id="exit-compare">退出对照</button>
-  </section>
-  <aside id="sheet" hidden>
-    <div class="bar"><h2 id="panel-title"></h2><button id="close" aria-label="关闭面板"><svg><use href="#i-close"/></svg></button></div>
-    <section id="places" hidden><input type="search" aria-label="搜索地点" id="filter" placeholder="搜索地点或视角"><div class="rows" id="view-list"></div></section>
-    <section id="routes" hidden><p>按模型内连续地面和碰撞检查开放，非现场导航。</p><div class="rows" id="route-list"></div></section>
-    <section id="map" hidden><div class="map-title"><span>↑ 北</span><output id="coordinates"></output></div><svg id="plan" aria-label="校园地图"></svg><p>箭头为观察中心或步行位置。点选轮廓查看地点。虚线为待核范围，不作通行依据。</p><small id="map-credit"></small></section>
+</section>
+<dialog id="sheet" aria-labelledby="panel-title">
+  <div class="leaf">
+    <div class="spine">
+      <button class="round" id="parent" aria-label="返回上级" hidden><svg><use href="#return"/></svg></button>
+      <h1 id="panel-title"></h1>
+      <button class="round" id="close" aria-label="关闭" title="关闭 · Esc" autofocus><svg><use href="#exit"/></svg></button>
+    </div>
+    <p id="panel-note" role="status" hidden></p>
+    <section id="chapters" hidden>
+      <div class="directory">
+        <button id="to-cover"><svg><use href="#seal"/></svg>首页</button>
+        <button data-panel="places"><svg><use href="#find"/></svg>找地点<kbd>/</kbd></button>
+        <button data-view="campus"><svg><use href="#model"/></svg>双院全景</button>
+        <button data-panel="map"><svg><use href="#atlas"/></svg>地图<kbd>M</kbd></button>
+        <button data-panel="routes"><svg><use href="#path"/></svg>路线</button>
+        <button id="gallery"><svg><use href="#prints"/></svg>图册<kbd>G</kbd></button>
+        <button id="compare"><svg><use href="#split-icon"/></svg>实拍对照<kbd>B</kbd></button>
+        <button data-panel="options"><svg><use href="#adjust"/></svg>设置</button>
+        <button data-panel="evidence"><svg><use href="#source"/></svg>资料来源</button>
+      </div>
+      <p class="motto">允公允能　日新月异</p>
+    </section>
+    <section id="places" hidden>
+      <label class="search"><svg><use href="#find"/></svg><input id="filter" type="search" autocomplete="off" spellcheck="false" placeholder="试试「翔宇楼」或「天桥」" aria-label="搜索地点"></label>
+      <div class="facets"><div id="topics" role="group" aria-label="筛选主题"></div><span id="count" class="sr" aria-live="polite"></span></div>
+      <div id="view-list" tabindex="-1"></div>
+      <div id="no-views" hidden>没找到这个地点。<button id="clear-search">显示全部</button></div>
+    </section>
+    <section id="atlas-page" hidden>
+      <div id="drawing"><svg id="plan" role="group" aria-label="双院地图，选择建筑前往"></svg><span class="pole">N</span><span id="coordinates"></span></div>
+      <div id="map" hidden>
+        <p id="map-help"></p>
+        <div id="districts"><button data-view="north">北院<svg><use href="#visit-icon"/></svg></button><button data-view="bridge">二纬路天桥<svg><use href="#visit-icon"/></svg></button><button data-view="south">南院<svg><use href="#visit-icon"/></svg></button></div>
+        <button id="from-map" class="action"><svg><use href="#find"/></svg><span>找地点</span></button>
+        <small id="map-credit">地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap 贡献者</a> · ODbL 1.0</small>
+      </div>
+      <div id="routes" hidden><div id="route-list"></div></div>
+    </section>
+    <section id="travel" hidden><div id="landings"></div></section>
     <section id="options" hidden>
-      <div class="rows"><button id="light">光照 <span>中性日景</span></button><button id="fast">流畅模式 <span>关</span></button>
-        <button id="layout">平面与庭院 <kbd>C</kbd></button><button id="save">保存模型截图 <svg><use href="#i-camera"/></svg></button><button id="clean">净屏 <kbd>H</kbd></button>
-        <button data-panel="evidence">资料与覆盖范围 <span>↗</span></button></div>
-      <h3>操作</h3><p>拖动环绕，右键或双指平移，滚轮或捏合缩放。双击模型聚焦。步行时拖动转向，方向键或 WASD 移动，按住 Shift 加速。</p>
-      <p>F 步行　M 地图　B 对照　G 图册<br>L 光照　1–7 翔宇楼视角　Esc 返回<br>空格暂停或继续，移动键接管路线。</p>
-      <p>步行不限地图边界，实体墙和立柱会挡路。靠近校门会自动开门，走远后复位。可在廊下或桥下的近景按 F 原地起步。</p>
-      <h3>本机绘制数据</h3><output id="metrics"></output>
+      <div id="touch-help">左手推摇杆，右手滑动转向。推到底就能跑。点右上角暂停或退出步行。</div>
+      <div class="preference"><label for="sensitivity">转向灵敏度</label><input type="range" min="25" max="200" value="100" step="5" id="sensitivity"><output id="sensitivity-value" for="sensitivity">100%</output></div>
+      <div class="directory">
+        <button id="light"><svg><use href="#sun"/></svg>光照<span></span><kbd>L</kbd></button>
+        <button id="fast" role="switch" aria-checked="false"><svg><use href="#layers"/></svg>流畅模式<i></i></button>
+        <button id="layout"><svg><use href="#model"/></svg>平面与庭院<kbd>C</kbd></button>
+        <button id="save"><svg><use href="#capture-icon"/></svg>保存模型截图</button>
+        <button class="screen"><svg><use href="#expand"/></svg><span>全屏</span></button>
+        <button id="clean"><svg><use href="#eye"/></svg>隐藏界面<kbd>H</kbd></button>
+      </div>
+      <details><summary>操作说明</summary>
+        <p>首页左右滑动或按方向键换景。环看时拖动旋转，双指或右键平移，滚轮或捏合缩放。双击放大，点罗盘复位。数字键 1–7 切换翔宇楼视角。</p>
+        <p>按 F 进出步行，WASD 或方向键移动，按住 Shift 跑步。鼠标转向，Esc 暂停。浏览器不支持锁定鼠标时，按住左键拖动转向。沿路线游览时，按空格暂停，按移动键改为步行。</p>
+        <p>M 看地图，T 传送，E 进出。小地图上方是北，箭头指向你面对的方向，菱形标出入口。</p>
+        <p>流畅模式降低画面分辨率。实拍对照始终使用日光。</p>
+      </details>
+      <details><summary>渲染数据</summary><output id="metrics"></output></details>
     </section>
     <section id="evidence" hidden>
       <p id="notice"></p><p id="geography"></p><p id="attribution"></p>
-      <small>校名以马善政楷书排印，非原笔迹。图志采用 Noto Serif CJK SC 与 Noto Sans CJK SC 字体子集，依 SIL OFL 1.1 授权。</small>
-      <h3>资产记录</h3><div id="coverage"></div>
+      <p>青莲紫和八角徽心参照<a href="https://nkzx.tj.edu.cn/show.jsp?classid=202303151510131502&amp;id=202304181145578897" target="_blank" rel="noopener noreferrer">南开中学的校史介绍</a>。页面用色取自<a href="https://nkzx.tj.edu.cn/portalsiteStyle/images/index/logo/school_logo.png" target="_blank" rel="noopener noreferrer">学校官网徽图</a>，徽心为简绘。</p>
+      <p>首页校名和线描据<a href="https://commons.wikimedia.org/wiki/File:East_Gate_of_Tianjin_Nankai_Middle_School_North_Campus_20260620.jpg" target="_blank" rel="noopener noreferrer">北院东门斜照</a>及<a href="https://commons.wikimedia.org/wiki/File:East_Gate_of_Tianjin_Nankai_Middle_School_North_Campus_20260707.jpg" target="_blank" rel="noopener noreferrer">正照</a>校正、描摹和重新上色。照片 © 1969社论，改编图沿用 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>。</p>
+      <small>标题和正文使用思源宋体与思源黑体的 Noto CJK 版本（SIL OFL 1.1）。</small>
+      <h2>建筑与场地</h2>
+      <p>部分尺寸和材质依据照片、旧模型推定。树冠的枝叶由程序生成。校门开合和室内通道仅供模拟游览。</p>
+      <div id="coverage"></div>
     </section>
-  </aside>
-</div>
-<button id="restore" hidden aria-label="恢复界面" title="恢复界面 · H"><svg><use href="#i-clean"/></svg></button>
-<dialog id="album" aria-label="渲染图册">
-  <div class="bar"><h2 id="caption"></h2><button id="close-gallery" aria-label="关闭图册"><svg><use href="#i-close"/></svg></button></div>
-  <img id="print" alt=""><small id="print-credit"></small>
-  <div class="controls"><button id="prev">上一张</button><span id="folio"></span><button id="next">下一张</button><button id="visit">前往视点</button></div>
+  </div>
 </dialog>
-<div id="status" role="status">正在打开双院建筑图志…</div>
+<dialog id="album" aria-labelledby="album-title">
+  <div class="lightbox">
+    <div class="album-heading"><h1 id="album-title"></h1><span id="folio"></span><button id="close-gallery" class="round" aria-label="关闭图册" autofocus><svg><use href="#exit"/></svg></button></div>
+    <div class="projection"><img id="print" alt="" draggable="false"><button id="prev" class="round" aria-label="上一张"><svg><use href="#return"/></svg></button><button id="next" class="round" aria-label="下一张"><svg><use href="#ahead"/></svg></button></div>
+    <div class="print-info"><small id="print-credit"></small><button id="visit" class="action">去这里<svg><use href="#visit-icon"/></svg></button></div>
+    <div id="strip" role="group" aria-label="图册底片"></div>
+  </div>
+</dialog>
+<div id="opening"><svg class="crest"><use href="#seal"/></svg><progress id="loading" aria-label="加载校园" max="100"></progress></div>
+<div id="status" role="status">正在加载校园…</div>

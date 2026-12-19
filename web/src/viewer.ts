@@ -3,7 +3,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { Comparison } from './compare.ts';
 import { Studio } from './scene.ts';
 import { ViewerState } from './state.ts';
-import { frameOverview, viewPose } from './views.ts';
+import { fitOrbitDepth, frameOverview, viewPose } from './views.ts';
 import type { CampusManifest, CameraSpec } from './schema.d.ts';
 import type { Group } from 'three';
 
@@ -22,6 +22,7 @@ export class Viewer extends EventTarget {
   private pending = 0;
   private last = 0;
   private ratio = 0;
+  private resizePending = true;
   private capturing = false;
 
   constructor(model: Group, manifest: CampusManifest) {
@@ -61,11 +62,21 @@ export class Viewer extends EventTarget {
     this.changed();
   }
 
+  teleport(view: CameraSpec) {
+    if (!this.state.teleport(view)) return false;
+    this.setPose();
+    this.changed();
+    return true;
+  }
+
   private setPose() {
     const { state, orbit } = this;
-    const portrait = state.view.id === 'campus' && this.ratio < 1 && this.portrait;
+    const { id } = state.view;
+    const bounds = id === 'campus' ? this.studio.bounds :
+      id === 'north' || id === 'south' ? this.studio.courtyards[id] : null;
+    const portrait = bounds?.length && this.ratio < 1 && this.portrait;
     const pose = viewPose(portrait || state.view, this.ratio);
-    if (state.view.id === 'campus') frameOverview(pose, this.studio.bounds);
+    if (bounds?.length) frameOverview(pose, bounds);
     if (state.modified) {
       pose.camera.position.copy(state.pose.camera.position);
       pose.camera.quaternion.copy(state.pose.camera.quaternion);
@@ -82,6 +93,11 @@ export class Viewer extends EventTarget {
   }
 
   resize() {
+    this.resizePending = true;
+    this.request();
+  }
+
+  private fitFrame() {
     const { stage, state, frame } = this;
     let width = stage.clientWidth, height = stage.clientHeight;
     if (!width || !height) return;
@@ -99,17 +115,20 @@ export class Viewer extends EventTarget {
       state.eye.aspect = ratio;
       state.eye.updateProjectionMatrix();
     }
-    frame.style.width = `${width}px`;
-    frame.style.height = `${height}px`;
+    frame.style.width = state.comparison ? `${width}px` : '';
+    frame.style.height = state.comparison ? `${height}px` : '';
     this.studio.resize(width, height);
-    this.request();
+  }
+
+  get overview() {
+    return this.state.mode === 'orbit' && ['campus', 'campus-portrait', 'plan', 'north', 'south', 'layout'].includes(this.state.view.id);
   }
 
   changed() {
     const { state, studio } = this;
     this.last = 0;
     this.orbit.enabled = state.mode === 'orbit';
-    const atlas = state.mode === 'orbit' && ['campus','campus-portrait','plan','north','south','layout'].includes(state.view.id);
+    const atlas = this.overview;
     for (const line of studio.boundaries) line.visible = atlas;
     const cinematic = state.mode !== 'compare' && state.cinematic;
     if (studio.cinematic !== cinematic) studio.light(cinematic);
@@ -142,6 +161,13 @@ export class Viewer extends EventTarget {
     this.zoom(0.5);
   }
 
+  look(dx: number, dy: number, radiansPerPixel: number) {
+    const { rotation } = this.state.eye;
+    rotation.set(MathUtils.clamp(rotation.x - dy * radiansPerPixel, -1.48, 1.48),
+      rotation.y - dx * radiansPerPixel, 0);
+    this.request();
+  }
+
   capture() {
     this.capturing = true;
     this.request();
@@ -154,6 +180,12 @@ export class Viewer extends EventTarget {
   private draw = (now: number) => {
     this.pending = 0;
     const { state, studio, metrics } = this;
+    // Resizing clears WebGL. Do it in the draw's animation frame, never in
+    // the ResizeObserver callback between a rendered frame and its paint.
+    if (this.resizePending) {
+      this.resizePending = false;
+      this.fitFrame();
+    }
     const elapsed = this.last ? now - this.last : 0;
     if (state.mode === 'tour' && state.playing && elapsed > 0) {
       metrics.routeFrames++;
@@ -165,6 +197,7 @@ export class Viewer extends EventTarget {
       state.gates.dirty = false;
     }
     this.last = continuous ? now : 0;
+    if (state.mode === 'orbit' && !state.comparison) fitOrbitDepth(state.camera, studio.bounds);
     studio.renderer.render(studio.scene, state.camera);
     const { calls, triangles } = studio.renderer.info.render;
     metrics.calls = calls;
@@ -175,7 +208,18 @@ export class Viewer extends EventTarget {
     }
     if (this.capturing) {
       this.capturing = false;
-      this.canvas.toBlob(blob => {
+      // Keep exported plates opaque, without the interactive grid or labels.
+      let plate = this.canvas;
+      if (!studio.scene.background) {
+        plate = document.createElement('canvas');
+        plate.width = this.canvas.width;
+        plate.height = this.canvas.height;
+        const ctx = plate.getContext('2d')!;
+        ctx.fillStyle = '#f6f5f0';
+        ctx.fillRect(0, 0, plate.width, plate.height);
+        ctx.drawImage(this.canvas, 0, 0);
+      }
+      plate.toBlob(blob => {
         if (!blob) { this.dispatchEvent(new Event('captureerror')); return; }
         const link = document.createElement('a');
         link.href = URL.createObjectURL(blob);
