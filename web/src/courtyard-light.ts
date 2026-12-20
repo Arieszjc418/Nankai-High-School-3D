@@ -2,7 +2,7 @@ import {
   Color, CubeCamera, DoubleSide, HemisphereLight, LinearMipmapLinearFilter, MeshDepthMaterial, MeshStandardMaterial, ShaderChunk,
   OrthographicCamera, RedFormat, Vector3, Vector4, WebGLCubeRenderTarget, WebGLRenderTarget,
 } from 'three';
-import type { Box3, Mesh, Scene, WebGLRenderer } from 'three';
+import type { Box3, Mesh, MeshLambertMaterial, Scene, WebGLRenderer } from 'three';
 
 // Reserved layers are only seen by the bake cameras. No geometry is duplicated.
 const contactLayer = 1;
@@ -24,22 +24,25 @@ export class CourtyardLight {
   private readonly exterior = { value: false };
   private baked = false;
 
+  includeSpray(mesh: Mesh) {
+    // The depth override has no alpha texture; only capture sprays in reflections.
+    mesh.layers.enable(reflectionLayer);
+  }
+
   include(mesh: Mesh, box: Box3) {
     const { min, max } = box;
-    const spray = !Array.isArray(mesh.material) && mesh.material.name.includes('-fx-leaves-');
-    // The depth override has no alpha texture: never rasterize a solid leaf card.
-    if (!spray && max.y > .14 && min.y < 7) mesh.layers.enable(contactLayer);
+    if (max.y > .14 && min.y < 7) mesh.layers.enable(contactLayer);
     // The probes only need the major silhouettes, paved surfaces and tree sprays.
     // Exclude all probe users: reading from the active cube creates a feedback loop.
     if (!(mesh.material instanceof MeshStandardMaterial) || mesh.material.metalness > 0 || glazing.test(mesh.material.name)) return;
     const span = Math.max(max.x - min.x, max.z - min.z);
-    if (span > 6 && (max.y < .25 || (min.y < 1 && max.y > 4) || spray)) mesh.layers.enable(reflectionLayer);
+    if (span > 6 && (max.y < .25 || (min.y < 1 && max.y > 4))) mesh.layers.enable(reflectionLayer);
   }
 
-  shade(material: MeshStandardMaterial) {
+  shade(material: MeshStandardMaterial | MeshLambertMaterial) {
     const glass = glazing.test(material.name);
     const probe = material.name.startsWith('south-') ? this.south : this.north;
-    const metal = material.metalness > 0;
+    const metal = material instanceof MeshStandardMaterial && material.metalness > 0;
     material.customProgramCacheKey = () => glass ? 'campus-glass' : metal ? 'campus-metal' : 'campus-ground';
     material.onBeforeCompile = shader => {
       shader.uniforms.exterior = this.exterior;

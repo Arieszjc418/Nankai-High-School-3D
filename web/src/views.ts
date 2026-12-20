@@ -4,6 +4,8 @@ import type { CameraSpec } from './schema.d.ts';
 export type Camera = PerspectiveCamera | OrthographicCamera;
 export type Pose = { camera: Camera; target: Vector3 };
 
+const nearLimit = 0.14;
+
 // World-from-camera rows in the public frame. Store the calibrated projection, not a guessed FOV.
 export function viewPose(view: CameraSpec, aspect: number): Pose {
   const { rotation: [x, y, z], width, height, intrinsics: k, ortho_scale: scale } = view;
@@ -17,7 +19,7 @@ export function viewPose(view: CameraSpec, aspect: number): Pose {
     const sx = Math.min(1, frameAspect / aspect);
     const sy = Math.min(1, aspect / frameAspect);
     const fov = Math.atan(height / (2 * sy * k[1][1])) * 360 / Math.PI;
-    camera = new PerspectiveCamera(fov, aspect, 0.14, 4000);
+    camera = new PerspectiveCamera(fov, aspect, nearLimit, 4000);
     const m = camera.projectionMatrix.elements;
     m[0] = 2 * sx * k[0][0] / width;
     m[4] = -2 * sx * k[0][1] / width;
@@ -32,6 +34,28 @@ export function viewPose(view: CameraSpec, aspect: number): Pose {
   )).normalize();
   camera.updateMatrixWorld();
   return { camera, target: new Vector3(...view.target) };
+}
+
+// A street-level near plane cannot resolve 4 mm of paint from an aerial view.
+// Fit the empty space in front of the lens, including the longest corner ray.
+export function fitOrbitDepth(camera: Camera, bounds: readonly Box3[]) {
+  if (!(camera instanceof PerspectiveCamera)) return;
+  const m = camera.projectionMatrix.elements;
+  const dy = (1 + Math.abs(m[9])) / m[5];
+  const dx = (1 + Math.abs(m[8]) + dy * Math.abs(m[4])) / m[0];
+  const ray = Math.sqrt(1 + dx * dx + dy * dy);
+  let distance = camera.far;
+  for (const box of bounds) {
+    distance = Math.min(distance, box.distanceToPoint(camera.position));
+    if (distance <= nearLimit * ray) break;
+  }
+  const near = Math.max(nearLimit, .9 * distance / ray);
+  if (near === camera.near) return;
+  // updateProjectionMatrix() would discard calibrated shift and skew.
+  camera.near = near;
+  m[10] = -(camera.far + near) / (camera.far - near);
+  m[14] = -2 * camera.far * near / (camera.far - near);
+  camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert();
 }
 
 // Fit only the interactive overview. All photo views keep their original centre and scale.

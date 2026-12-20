@@ -5,13 +5,10 @@ import type { Mode } from './state.ts';
 const SWING = 1.49;
 const OPEN = 6.25, CLOSE = 8;
 
-type Leaf = {
-  pivot: Vector3;
-  angle: number;
-  folded: boolean;
-  parent?: Leaf;
-  motion: Matrix4;
-};
+type Leaf = { motion: Matrix4 } & (
+  | { travel: Vector3; track: Vector3 }
+  | { pivot: Vector3; angle: number; folded: boolean; parent?: Leaf }
+);
 
 // A closed GLB can have continuous rails (even a single triangle) spanning
 // several leaves. Cut only the walking copies at the seams, interpolating the
@@ -92,6 +89,8 @@ class Gate {
   private opening = false;
   private progress = 0;
   private readonly clearance: number;
+  private slideEnd = 0;
+  approachOffset = 0;
 
   constructor(id: string, a: Vector3, b: Vector3, clearance: number) {
     this.id = id;
@@ -103,6 +102,15 @@ class Gate {
 
   leaf(pivot: Vector3, angle: number, folded = false, parent?: Leaf) {
     const leaf = { pivot, angle, folded, parent, motion: new Matrix4() };
+    this.leaves.push(leaf);
+    return leaf;
+  }
+
+  slider(distance: number, track: Vector3) {
+    // The adjacent wicket can swing only after the sash clears its jamb.
+    // On closing, reverse that sequence before running back along the rail.
+    this.slideEnd = .76;
+    const leaf = { track, travel: this.axis.clone().multiplyScalar(distance), motion: new Matrix4() };
     this.leaves.push(leaf);
     return leaf;
   }
@@ -127,8 +135,7 @@ class Gate {
   approach(point: Vector3, direction: Vector3) {
     direction.set(this.axis.z, 0, -this.axis.x);
     point.copy(this.center).addScaledVector(direction, -7.2);
-    // The 22号 bollards are offset from the span midpoint. Aim through a gap.
-    if (this.id === 'north-east-gate') point.addScaledVector(this.axis, -.14);
+    point.addScaledVector(this.axis, this.approachOffset);
   }
 
   update(mode: Mode, foot: Vector3, dt: number, changed: boolean) {
@@ -141,16 +148,26 @@ class Gate {
       const dx = foot.x - this.center.x, dz = foot.z - this.center.z;
       const excess = Math.max(0, Math.abs(dx * this.axis.x + dz * this.axis.z) - this.half);
       const distance = Math.hypot(excess, dx * this.axis.z - dz * this.axis.x);
-      this.opening = Math.abs(foot.y - this.center.y) < 2 && distance < (this.opening ? CLOSE : OPEN);
-      // Keep the full swept area clear even on a sprint, spawn or tour seek.
-      const minimum = this.opening ? MathUtils.clamp((OPEN - distance) / (OPEN - this.clearance), 0, 1) : 0;
-      const step = Math.min(.14, dt) * 1.4;
+      // Start the long north slide earlier. A sprint must not fast-forward
+      // it: walkers meet the moving grille until the centre actually clears.
+      const trigger = this.slideEnd ? 11 : OPEN;
+      this.opening = Math.abs(foot.y - this.center.y) < 2 && distance < trigger + (this.opening ? CLOSE - OPEN : 0);
+      const minimum = this.opening && (!this.slideEnd || mode === 'tour')
+        ? MathUtils.clamp((OPEN - distance) / (OPEN - this.clearance), 0, 1) : 0;
+      const step = Math.min(.14, dt) * (this.slideEnd ? .36 : 1.4);
       this.progress = MathUtils.clamp(this.progress + (this.opening ? step : -step), minimum, 1);
     }
     this.changed = changed || previous !== this.progress;
     if (this.changed) {
-      const t = MathUtils.smoothstep(this.progress, 0, 1);
-      for (const { pivot, angle, motion, folded, parent } of this.leaves) {
+      const t = MathUtils.smoothstep(this.progress, this.slideEnd, 1);
+      for (const leaf of this.leaves) {
+        if ('travel' in leaf) {
+          const slide = MathUtils.smoothstep(this.progress, 0, this.slideEnd);
+          const { x, y, z } = leaf.travel;
+          leaf.motion.makeTranslation(leaf.track.x + x * slide, y * slide, leaf.track.z + z * slide);
+          continue;
+        }
+        const { pivot, angle, motion, folded, parent } = leaf;
         motion.makeRotationY(angle * (folded ? 1 - t : t));
         motion.setPosition(pivot.x - motion.elements[0] * pivot.x - motion.elements[8] * pivot.z, 0,
           pivot.z - motion.elements[2] * pivot.x - motion.elements[10] * pivot.z);
@@ -191,11 +208,40 @@ export class Gates {
       if (id === 'north-east-gate') {
         const a = vertex('stop-main', 0), b = vertex('stop-main', 1);
         gate = new Gate(id, a, b, 3.6);
-        const pair = [gate.leaf(a, SWING), gate.leaf(b, -SWING)];
-        const wicket = gate.leaf(vertex('stop-south', 0), SWING);
+        // The photo-derived row of rising posts is offset from the portal.
+        // Aim for the gap straddling the axis, without hiding any obstacle.
+        let left = -Infinity, right = Infinity;
+        const corner = new Vector3(), box = new Box3();
+        for (const s of surfaces) {
+          if (s.asset_id !== id || !/^fx-steel-\d+$/.test(s.component_id)) continue;
+          box.makeEmpty();
+          for (let i = 0; i < s.positions.length; i += 3) box.expandByPoint(corner.fromArray(s.positions, i));
+          const x = box.getCenter(corner).sub(gate.center).dot(gate.axis);
+          if (x < 0) left = Math.max(left, x);
+          else right = Math.min(right, x);
+        }
+        if (isFinite(left) && isFinite(right)) gate.approachOffset = (left + right) / 2;
+        const jamb = vertex('stop-south', 0);
+        // One rigid door, including the crest, retracts behind the south
+        // return. The pedestrian lane north of the portal stays open.
+        // This edition's survey has a full-depth guide post. Set the walking
+        // track just behind its back face; orbit and photo poses stay fixed.
+        const inward = new Vector3(gate.axis.z, 0, -gate.axis.x);
+        const face = (s: Surface, sign: number) => {
+          let end = -Infinity;
+          for (let i = 0; i < s.positions.length; i += 3) {
+            end = Math.max(end, sign * corner.fromArray(s.positions, i).dot(inward));
+          }
+          return end;
+        };
+        const guide = surfaces.find(s => s.asset_id === id && s.component_id === 'stop-post-south');
+        const rail = surfaces.find(s => s.asset_id === id && s.component_id === 'stop-main')!;
+        const clearance = guide ? Math.max(0, face(guide, 1) + face(rail, -1) + .02) : 0;
+        const panel = gate.slider(jamb.clone().sub(b).dot(gate.axis) - .16, inward.multiplyScalar(clearance));
+        const wicket = gate.leaf(jamb, SWING);
         for (const mesh of parts) {
           const name = mesh.userData.component_id;
-          if (/^(main-gate-|tracery-|monogram-)/.test(name)) gate.bind(mesh, pair, [gate.center]);
+          if (/^(main-gate-|tracery-|monogram-)/.test(name)) gate.bind(mesh, [panel]);
           if (name === 'south-gate' || name === 'south-tracery') gate.bind(mesh, [wicket]);
         }
       } else if (id === 'north-old-gate') {

@@ -30,22 +30,30 @@ export async function loadCampus() {
     if (!/^(blob:|data:)/.test(url)) throw new Error('模型含外部资源');
     return url;
   });
-  const { scene } = await new GLTFLoader(manager).parseAsync(await modelBytes(), '');
+  const bytes = await modelBytes();
+  document.getElementById('status')!.textContent = '正在加载材质…';
+  const { scene } = await new GLTFLoader(manager).parseAsync(bytes, '');
   const root = scene.getObjectByName('CampusRoot');
   if (!root || typeof root.userData.campus_manifest !== 'string') throw new Error('缺少校园数据');
   const manifest: unknown = JSON.parse(root.userData.campus_manifest);
   delete root.userData.campus_manifest;
   if (!validate(manifest)) throw new Error(`校园数据格式错误：${validate.errors?.[0].instancePath}`);
-  const urls = new Map<string, string>();
-  function image(media: Media): string {
-    if (document.getElementById('campus-source')) return `./${encodeURIComponent(media.file)}`;
-    const existing = urls.get(media.id);
-    if (existing) return existing;
-    const block = document.querySelector<HTMLScriptElement>(`#media-${media.id}`);
-    if (!block) throw new Error('缺少已发布图像');
-    const url = URL.createObjectURL(new Blob([consume(block)], { type: block.type }));
-    urls.set(media.id, url);
-    return url;
-  }
-  return { scene, manifest, image, dispose: () => urls.forEach(url => URL.revokeObjectURL(url)) };
+  return { scene, manifest };
+}
+
+const urls = new Map<string, string>();
+export function image(media: Media): string {
+  if (document.getElementById('campus-source')) return `./${encodeURIComponent(media.file)}`;
+  const existing = urls.get(media.id);
+  if (existing) return existing;
+  const block = document.getElementById(`media-${media.id}`);
+  if (!(block instanceof HTMLScriptElement)) throw new Error('缺少已发布图像');
+  const url = URL.createObjectURL(new Blob([consume(block)], { type: block.type }));
+  urls.set(media.id, url);
+  return url;
+}
+
+export function releaseImages() {
+  urls.forEach(url => URL.revokeObjectURL(url));
+  urls.clear();
 }
